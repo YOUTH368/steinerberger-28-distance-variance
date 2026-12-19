@@ -27,6 +27,13 @@ For each dimension `d ≥ 5` and prescribed positive finite volume, the infimum 
 
 For every positive finite prescribed volume and every positive dimension, a compact convex region attains the minimum of the same extended distance variance among measurable convex regions. The [Lean convex-attainment proof and exact replay](steinerberger-28-convex-attainment/) establish existence, not the shape or value of the convex optimum. Together with the separate gap for `d ≥ 5`, both minima are attained and the convex one is strictly larger.
 
+## Quantitative interval stability
+
+In dimension one, the excess over the sharp variance of an interval
+controls both the mean absolute and mean squared displacement in the
+explicit coupling to the same-mean interval. See the [strict Lean
+rank-coupling proof](steinerberger-28-line-stability/).
+
 ## Local behavior at the ball
 
 The [Lean annular local-optimality result](steinerberger-28-local-annulus/)

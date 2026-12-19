@@ -38,6 +38,11 @@ This is not a global optimization result among convex sets. The separate
 [boundary derivative and bulk identity](steinerberger-28-ball-boundary/)
 are the geometric inputs.
 
+The [strict Hausdorff-local theorem](steinerberger-28-hausdorff-local/)
+extends the local result to compact convex sets of the same volume in
+a Hausdorff neighborhood of a ball of any positive radius. Only translated
+balls of the same radius attain equality there. This does not identify the global convex optimizer.
+
 ## Source snapshot
 
 Imported without changing the Lean sources from [the public staging revision](https://github.com/YOUTH368/wowii-solved-problems/tree/c2815cf8d0e56983de0e44f5ffafdc4e0b74037b). AI assistance is disclosed above.

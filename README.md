@@ -50,6 +50,14 @@ extends the local result to compact convex sets of the same volume in
 a Hausdorff neighborhood of a ball of any positive radius. Only translated
 balls of the same radius attain equality there. This does not identify the global convex optimizer.
 
+## High-dimensional angular estimate
+
+The [angular asymptotics package](steinerberger-28-angular-asymptotics/)
+certifies the first three even moments of the dot product of two independent
+uniform directions and a two-term expansion with an explicit error bound for
+the normalized angular variance factor. It is an ingredient of the shell
+analysis, not a high-dimensional expansion of the optimized shell variance.
+
 ## Source snapshot
 
 Imported without changing the Lean sources from [the public staging revision](https://github.com/YOUTH368/wowii-solved-problems/tree/c2815cf8d0e56983de0e44f5ffafdc4e0b74037b). AI assistance is disclosed above.

@@ -4,11 +4,14 @@ cd "$(dirname "$0")"
 here=$(pwd)
 repo=$(git rev-parse --show-toplevel)
 pin=f38815bd10adf2fbd94ca605d636e46217411673
+donor=https://raw.githubusercontent.com/YOUTH368/wowii-solved-problems/$pin/manuscripts/audit
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' 0
 trap 'exit 1' HUP INT TERM
 for f in Steinerberger28Shell.lean PaperCompact.lean PaperAttain.lean BandBase.lean GeFiveAll.lean; do
-  git -C "$repo" show "$pin:manuscripts/audit/$f" > "$tmp/$f"
+  if ! GIT_NO_LAZY_FETCH=1 git -C "$repo" show "$pin:manuscripts/audit/$f" > "$tmp/$f" 2>/dev/null; then
+    curl --fail --silent --show-error --location --retry 2 "$donor/$f" > "$tmp/$f"
+  fi
 done
 cp "$here/Steinerberger28ConvexGap.leanpart" "$tmp/"
 (cd "$tmp" && sha256sum -c "$here/SHA256SUMS")

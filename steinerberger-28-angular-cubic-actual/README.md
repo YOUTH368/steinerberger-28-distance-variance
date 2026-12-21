@@ -55,5 +55,18 @@ R = (u+1)^(1/d),
 
 The denominator cutoff in the approximation is inactive on the
 integration window. The estimate is O(d^-4) for bounded u. It does not
-include u=0 or prove an expansion of the shell variance, an evaluation of
-the resulting polynomial integrals, or a statement about optimizers.
+include u=0 or evaluate the resulting polynomial integrals.
+
+## Approximating the actual shell variance (positive inner radius)
+
+[ShellVarianceCubic.lean](ShellVarianceCubic.lean) proves
+`VarianceRadialError.shell_variance_cubic_error` for d >= 3 and u > 0.
+For the same independent uniform X,Y in the solid shell, retain the
+exact squared-distance moment and define A = E[||X-Y||^2] - P^2. Then
+
+    0 <= Var(||X-Y||) - A <= 210 R^2 / (d(d+2)(d+4)(d+6)).
+
+The proof uses 0 <= M <= P <= 2R and the identity
+`Var(||X-Y||) - A = (P-M)(P+M)`. This bounds the remainder for a
+solid-shell variance approximation; it does not evaluate A, include
+the zero-inner-radius case, or establish an optimized asymptotic.

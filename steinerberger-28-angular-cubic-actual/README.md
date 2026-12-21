@@ -84,3 +84,19 @@ The second moment formula includes u=0 (the ball). The theorem
 `shell_variance_cubic_error_explicit_second` substitutes it into the
 variance estimate above, whose separate condition u>0 is unchanged.
 The double integral P of the mean approximation is not evaluated here.
+
+## Including the solid ball
+
+[ShellBallCompanion.lean](ShellBallCompanion.lean) extends the same
+one-sided variance estimate with explicit second moment to **all
+u >= 0** in d >= 3. In particular, u=0 gives a ball of radius one,
+with exact squared-distance expectation 2d/(d+2) and upper error
+210/(d(d+2)(d+4)(d+6)).
+
+The cutoff in the cubic mean can vanish with both radii at zero.
+[ShellKernelBoundary.lean](ShellKernelBoundary.lean) proves continuity
+even there: the angular ratio is bounded by one in absolute value,
+and the prefactor tends to zero. Shifting both volume integrations
+to [0,1] gives continuity down to u=0. The double integral for the
+approximate mean remains unevaluated. Neither an asymptotic expansion
+of the optimized value nor a result about optimizers is proved here.

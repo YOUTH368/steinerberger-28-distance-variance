@@ -41,3 +41,19 @@ uses warnings as errors. The checked endpoints depend only on
 Lean sources MIT; this explanation CC BY 4.0. AI assisted the proof and
 formalization. Independent replay is not peer review. This work relates
 to [Steinerberger's distance variance problem](https://faculty.washington.edu/steinerb/openproblems.pdf).
+
+## Integrating the actual shell mean (positive inner radius)
+
+[ShellRadialCubic.lean](ShellRadialCubic.lean) proves
+`VarianceRadialError.shell_mean_cubic_error`. For d >= 3 and u > 0,
+let M be the actual mean distance of two independent uniform points of
+the shell with volume coordinates [u,u+1]. Let P be the integral of the
+fixed-radii cubic mean approximation over both volume coordinates. With
+R = (u+1)^(1/d),
+
+    0 <= P-M <= 105 R / (2 d(d+2)(d+4)(d+6)).
+
+The denominator cutoff in the approximation is inactive on the
+integration window. The estimate is O(d^-4) for bounded u. It does not
+include u=0 or prove an expansion of the shell variance, an evaluation of
+the resulting polynomial integrals, or a statement about optimizers.

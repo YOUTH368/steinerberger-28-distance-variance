@@ -100,3 +100,20 @@ and the prefactor tends to zero. Shifting both volume integrations
 to [0,1] gives continuity down to u=0. The double integral for the
 approximate mean remains unevaluated. Neither an asymptotic expansion
 of the optimized value nor a result about optimizers is proved here.
+
+## Relative logarithmic coordinates
+
+For v,w in (u,u+1], put x=-log((u+1)/v)/d and
+y=-log((u+1)/w)/d. The two radii are R exp(x), R exp(y),
+and the angular argument is 1/cosh(x-y). The approximation
+kernel is therefore
+
+    R sqrt(exp(2x) + exp(2y)) cubic(d, 1/cosh(x-y)).
+
+[ShellLogKernel.lean](ShellLogKernel.lean) proves the pointwise
+identity, including cancellation of the cutoff on the volume
+window. [ShellLogIntegral.lean](ShellLogIntegral.lean) substitutes
+it into both volume integrals, and proves the same actual-variance
+error bound in the resulting representation, including the ball.
+This is a change of variables in the integrand, not yet an evaluation
+of radial log moments or an expansion of the optimized value.

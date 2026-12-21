@@ -1,0 +1,43 @@
+# Steinerberger §28: the cubic angular estimate for two sphere directions
+
+Let C be the inner product of two independently sampled uniform sphere
+directions in real dimension d >= 3 (n+1 in Lean), and let
+m = E[sqrt(1 - B C)] for |B| <= 1. This package proves
+E[C^8] = 105 / (d (d+2) (d+4) (d+6)). Put
+
+    p = 1 - B^2/(8d) - 15 B^4/(128d(d+2))
+          - 315 B^6/(1024d(d+2)(d+4)).
+    E = 105 B^8/(4d(d+2)(d+4)(d+6)).
+
+The actual angular mean satisfies 0 <= p-m <= E. The angular variance
+factor consequently satisfies 0 <= (1-m^2)-(1-p^2) <= 2E.
+
+Lean endpoints in [ActualAngleCubicVariance.lean](ActualAngleCubicVariance.lean):
+`ActualSphereAngle.angleLaw_eighth`, `angular_factor_mean_cubic`, and
+`angular_variance_from_cubic_mean`. This is an angular result, not a
+third-order expansion for the variance of a full shell, and does not give
+an asymptotic formula for an optimizing shell.
+
+For two fixed positive radii r,s, [FixedRadiiCubic.lean](FixedRadiiCubic.lean)
+instantiates the approximation for the actual mean distance between
+independent points on the two concentric spheres. Both the approximation
+and the error are multiplied by sqrt(r^2+s^2). This still does not
+integrate over the shell's radii.
+
+[IntegratedCubicMean.lean](IntegratedCubicMean.lean) also gives a
+standalone theorem transferring a uniform pointwise approximation of a
+mean to its squared weighted integral. It is conditional on the supplied
+weight and pointwise approximation and does not build the radial law.
+
+## Replay
+
+Lean 4.33.1; Mathlib commit `0df444a360eaa60ab8c11dca51a86af692955474`.
+In this directory run `lake update && lake exe cache get`, then
+`sh replay.sh`. The script assembles and checks the explicitly hashed
+source closure from this checkout; it compiles fresh project oleans and
+uses warnings as errors. The checked endpoints depend only on
+`propext`, `Classical.choice`, and `Quot.sound`.
+
+Lean sources MIT; this explanation CC BY 4.0. AI assisted the proof and
+formalization. Independent replay is not peer review. This work relates
+to [Steinerberger's distance variance problem](https://faculty.washington.edu/steinerb/openproblems.pdf).

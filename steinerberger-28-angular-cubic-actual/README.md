@@ -70,3 +70,17 @@ The proof uses 0 <= M <= P <= 2R and the identity
 `Var(||X-Y||) - A = (P-M)(P+M)`. This bounds the remainder for a
 solid-shell variance approximation; it does not evaluate A, include
 the zero-inner-radius case, or establish an optimized asymptotic.
+
+## Exact squared-distance moment
+
+[ShellSecondMoment.lean](ShellSecondMoment.lean) evaluates the
+squared-distance moment in the volume coordinates. For u >= 0,
+
+    E[||X-Y||^2] = 2 ((u+1)^(1+2/d) - u^(1+2/d)) / (1+2/d).
+
+This follows from centering, which cancels the mixed term, and from
+integrating the squared radius against the uniform volume coordinate.
+The second moment formula includes u=0 (the ball). The theorem
+`shell_variance_cubic_error_explicit_second` substitutes it into the
+variance estimate above, whose separate condition u>0 is unchanged.
+The double integral P of the mean approximation is not evaluated here.

@@ -197,3 +197,20 @@ The exact 21136-byte source (SHA-256
 691455d019636bb74d609356f3c597d364ad012327cd8ef85703acc725bcf0e8)
 passed strict author and independent source-first mathematical replay;
 all seven printed checkpoints use only the standard axioms.
+
+## Unit-width volume-window instance
+
+[ShellMeanProduct.lean](ShellMeanProduct.lean) contains the same
+pointwise normalization ingredient as the first part of the standalone
+joined mean module. [ShellMeanWindow.lean](ShellMeanWindow.lean)
+imports it and proves the integrated estimate and integrability
+for a width-one Lebesgue volume window, for measurable nonnegative
+L on that window with the required moments. This preserves the
+explicit 68*t^3 remainder while removing the separate kernel
+integrability assumption for the window instance.
+The actual relative-log specialization, angular-to-mean bridge and
+geometric variance expansion are still separate. These modules
+each passed exact independent strict replay, with the product
+dependency rebuilt independently. Do not co-import the standalone
+ShellMeanIntegral module with this modular pair (overlapping
+declarations); replay checks them as separate modules.

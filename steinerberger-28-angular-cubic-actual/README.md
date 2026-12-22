@@ -117,3 +117,29 @@ it into both volume integrals, and proves the same actual-variance
 error bound in the resulting representation, including the ball.
 This is a change of variables in the integrand, not yet an evaluation
 of radial log moments or an expansion of the optimized value.
+
+## Exact first radial logarithmic moment
+
+[ShellLogFirstMoment.lean](ShellLogFirstMoment.lean) evaluates
+the first moment of log((u+1)/v) over the unit-width volume
+window [u,u+1], for every u >= 0:
+
+    1 + u (log u - log(u+1)).
+
+At u=0 the integral is exactly 1. The exact module was independently
+source-reviewed and strictly replayed in Lean with only the standard
+axioms. Higher radial moments, and hence the optimized variance
+asymptotic, are not established by this module.
+
+## Recurrence for positive-hole shells
+
+[ShellLogMomentRec.lean](ShellLogMomentRec.lean) proves, for
+every u > 0 and every natural k, the exact recurrence
+
+    J_(k+1) = (k+1) J_k - u log((u+1)/u)^(k+1),
+
+where J_k integrates the kth power of the relative logarithm
+over the shell volume window. Both derivative and integral
+identities were independently source-reviewed and strictly
+replayed, with only the standard axioms. The recurrence excludes
+u=0; the first moment above covers that endpoint.

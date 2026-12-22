@@ -143,3 +143,15 @@ over the shell volume window. Both derivative and integral
 identities were independently source-reviewed and strictly
 replayed, with only the standard axioms. The recurrence excludes
 u=0; the first moment above covers that endpoint.
+
+## Ball endpoint and uniform bound
+
+[ShellLogBallMoments.lean](ShellLogBallMoments.lean) computes
+the actual ball logarithmic volume-radius moments, J_k(0)=k!,
+using the exponential change of variable and the Gamma integral.
+[ShellLogMomentBounds.lean](ShellLogMomentBounds.lean) combines
+the recurrence and ball endpoint to obtain 0 <= J_k(u) <= k!
+for all u >= 0 and all natural k. Thus bounds on the logarithmic
+radial moments need no restriction on the hole-volume parameter.
+These results alone do not evaluate the full variance kernel
+or optimize its high-dimensional expansion.

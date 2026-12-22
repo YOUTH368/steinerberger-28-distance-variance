@@ -154,3 +154,24 @@ final specialization, not assumed to have been proved internally here.
 The two named checkpoints passed exact author and independent strict
 Lean replay; the abstract scalar and measure-theory dependencies are
 the independently verified preceding files.
+
+## Actual geometric wiring (conditional specialization)
+
+[ConvexActualWiringConditional.lean](ConvexActualWiringConditional.lean)
+is a deduplicated self-contained development of the geometry, probability
+and normalization layers. It proves the centered closed-star comparison
+against an actual equal-volume ball, including equality of normalized
+laws in the equality case, conditional on the explicit
+ActualRadiusComparison E proposition and positivity of the genuine
+reference-ball variance. Its output fills CenteredStarComparison E
+and the earlier arbitrary finite-volume convex transport.
+
+Both conditions are stated rather than silently assumed as new
+axioms. The actual distance-potential specialization discharging the
+interface is a separate final step. This source alone is not an
+unconditional proof of the convex-class optimum. All forty-five
+checkpoints passed exact author and independent strict Lean replay,
+standard axioms only. The combined file has a single canonical ball
+definition and other independently verified geometry ingredients;
+compile separately from the standalone sources with duplicate
+declaration names.

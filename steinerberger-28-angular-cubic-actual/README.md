@@ -294,3 +294,60 @@ ratio satisfies
 This does not assert a stronger O(d^-2) ratio remainder or a rate
 for parameter convergence. The exact joined source passed seven
 standard-axiom checks in independent strict replay.
+
+## Arbitrary positive finite volume: actual global optimum
+
+[ShellVarianceArbitraryVolume.lean](ShellVarianceArbitraryVolume.lean)
+formalizes the positive dilation of uniform measures, Haar volume,
+and extended pair-distance variance, including infinite-moment
+competitors. It transfers the normalized Borel theorem to
+**every positive finite prescribed volume v**. Write
+
+rho = (v/|B_d|)^(1/d) for the radius of a ball of that volume
+(the file uses the positive real root of the volume ratio);
+the actual attained optimum is exactly rho² times the normalized
+shell infimum, attained by a positive-inner-radius shell for d>=5.
+
+For d>=1440 it proves the actual optimized value bound
+
+    |V_min(d,v) - rho²*(1/(2d)+c*/d²)| <= 5000*rho²/d³,
+
+where rho=(v/|B_d|)^(1/d) and c*=z²−log(2 sinh z)−5/16,
+with z>0 the unique solution z coth z=3/2.
+The bound is not limited to fixed bounded radial competitors.
+It covers all measurable sets of the prescribed volume; infinite
+variance competitors cannot improve the finite attained value.
+
+The exact 10798-byte source (SHA-256 82b9cb6d64295e6396f2383f4f4c3fed08d2938adf985c8697d0f0567012df13)
+passed author and separate independent source-first strict replay,
+all eight endpoints standard axioms. No numerical sharpness for
+the explicit 5000 error constant is asserted.
+
+[ShellHighDimQuadraticGrowth.lean](ShellHighDimQuadraticGrowth.lean)
+proves local quadratic growth of the actual scalar hyperbolic
+coefficient about its unique positive minimizer: some k>0 satisfies
+c(z)-c(r) >= k*(z-r)^2 for z in [r/2,2r]. The exact independently
+replayed lemma is a scalar stability result; finite-dimensional
+optimizer rates use additional geometric estimates.
+
+[ShellVarianceOptimizerRate.lean](ShellVarianceOptimizerRate.lean)
+combines this quadratic scalar stability with the explicit objective
+gap and the earlier actual parameter convergence. For eventual
+exact globally minimizing shell sequences, both the logarithmic
+parameter z_d and inner-volume parameter u_d satisfy a squared-error
+bound C/d for some finite C>0: in particular their distance from
+their limits is O(d^(-1/2)). The constant is existential, and this
+does not assert a faster O(d^-1) parameter rate or finite-d
+uniqueness. Exact independent strict replay passed.
+
+[ShellVarianceRadiusRate.lean](ShellVarianceRadiusRate.lean) gives a
+further exact optimizer consequence: for any eventual exact global
+shell minimizer sequence, the squared normalized radius-gap error
+[d(1-a_d/R_d)-2z]^2 is bounded by C/d eventually, for some C>0.
+Equivalently the squared error in
+a_d/R_d = 1-2z/d is bounded by C/d³. In ordinary asymptotic notation,
+
+    a_d/R_d = 1 - 2z/d + O(d^(-3/2)).
+
+No stronger O(d^-2) remainder or finite-d uniqueness is asserted.
+Both checks passed exact source-first independent strict replay.

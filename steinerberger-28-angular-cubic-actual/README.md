@@ -214,3 +214,83 @@ each passed exact independent strict replay, with the product
 dependency rebuilt independently. Do not co-import the standalone
 ShellMeanIntegral module with this modular pair (overlapping
 declarations); replay checks them as separate modules.
+
+## Actual high-dimensional mean, variance and optimized value
+
+The next modules complete the actual (rather than abstract angular)
+mean expansion for every dimension d>=3 and every inner
+volume-coordinate parameter u>=0, including the solid ball.
+Use t=1/d, R=(1+u)^(1/d) and logarithmic moments
+J_k(u)=integral_u^(u+1) log((1+u)/v)^k dv.
+
+- [ShellCubicLogTaylor.lean](ShellCubicLogTaylor.lean) and
+  [ShellMeanActualWindow.lean](ShellMeanActualWindow.lean) connect
+  the actual shell cubic kernel to the relative-log volume window.
+- [ShellMeanBallCompanion.lean](ShellMeanBallCompanion.lean) extends
+  the one-sided true mean/cubic comparison to u=0 by continuity.
+- [ShellMeanActualTaylor.lean](ShellMeanActualTaylor.lean) verifies
+  the actual normalized iid mean-distance expansion with error
+  <=100 t^3 around
+  1-t(J1+1/8)+t²(3J2/4-J1²/4+J1/8-15/128).
+- [VarianceSecondAlgebra.lean](VarianceSecondAlgebra.lean) and
+  [ShellVarianceActualTaylor.lean](ShellVarianceActualTaylor.lean)
+  prove the actual normalized variance satisfies
+
+      |V_d(u)/R² - [t/2+t²(J2-J1²-J1+7/16)]| <= 1440 t³.
+
+  This bound is uniform in u>=0, not only over bounded holes.
+
+[ShellHighDimScalar.lean](ShellHighDimScalar.lean),
+[ShellHighDimCoefficient.lean](ShellHighDimCoefficient.lean), and
+[ShellHighDimCoefficientContinuity.lean](ShellHighDimCoefficientContinuity.lean)
+solve the actual scalar coefficient
+c(u)=log(1+u)+J2-J1²-J1+7/16 on u>=0. It is continuous, tends
+to infinity, and has a unique positive minimizing parameter
+u*=(exp(2r)-1)^(-1), with r>0 the unique solution r*coth(r)=3/2.
+The minimum is c*=r²-log(2 sinh r)-5/16, strictly below c(0)=7/16.
+
+[ShellVarianceLocalization.lean](ShellVarianceLocalization.lean)
+proves that every shell competitive with the ball in d>=1440
+has log(1+u)<=10. [ShellVarianceScaleTaylor.lean](ShellVarianceScaleTaylor.lean)
+then proves the uniform *unnormalized* shell expansion on that
+compact parameter range, error <=5000 t³ around t/2+c(u)t².
+[ShellVarianceOptimalValue.lean](ShellVarianceOptimalValue.lean)
+uses the competitive bound and scalar minimizer to prove
+
+    |inf_{u>=0} V_d(u) - [1/(2d)+c*/d²]| <= 5000/d³, d>=1440.
+
+[ShellVarianceBorelOptimal.lean](ShellVarianceBorelOptimal.lean)
+links this exact optimized value to the attained minimum extended
+pair-distance variance over ALL measurable sets whose Euclidean volume
+equals the volume of the unit ball. It uses the prior exact global
+positive-hole shell minimizer theorem; the minimizing shell has
+positive inner parameter, and the inequality includes competitors
+with infinite variance. This is not merely an upper bound or a
+restricted radial ansatz. The normalization is unit-ball volume;
+arbitrary physical volume uses homogeneity by squared length in the
+mathematics, and is a distinct formal wrapper.
+
+All these new modules and their exact donor dependency closure
+were independently rebuilt/replayed strictly (warnings as errors)
+with source-first scope review and standard axioms only. No numerical
+optimality of the coarse error constants is claimed.
+
+## Actual optimizing shell parameters and radius ratio
+
+[ShellVarianceOptimizerRadius.lean](ShellVarianceOptimizerRadius.lean)
+proves convergence of every sequence of eventually globally minimizing
+actual shells to the unique positive parameter u*. It also proves
+parameter convergence for competitive near-minimizers with objective
+gap o(d^-2) relative to the scalar minimizing parameter's actual
+shell. The compactness and separation argument uses the actual uniform
+variance estimates, not an assumed convergence of parameters.
+
+For these exact shell optimizer sequences the inner-to-outer radius
+ratio satisfies
+
+    d*(1-a_d/R_d) -> 2*r,
+    a_d/R_d = 1 - 2*r/d + o(1/d).
+
+This does not assert a stronger O(d^-2) ratio remainder or a rate
+for parameter convergence. The exact joined source passed seven
+standard-axiom checks in independent strict replay.

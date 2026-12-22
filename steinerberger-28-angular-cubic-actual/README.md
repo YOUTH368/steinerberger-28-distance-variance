@@ -351,3 +351,48 @@ a_d/R_d = 1-2z/d is bounded by C/d³. In ordinary asymptotic notation,
 
 No stronger O(d^-2) remainder or finite-d uniqueness is asserted.
 Both checks passed exact source-first independent strict replay.
+
+## Actual angular Taylor remainder: global Lipschitz control
+
+[AngularDerivativeActual.lean](AngularDerivativeActual.lean) proves
+a pointwise derivative cancellation specific to the true contrast
+a=sech(z). For the symmetric square-root mean
+phi(w)=(sqrt(1+w)+sqrt(1-w))/2 and its degree-six Taylor polynomial
+P(w)=1-w²/8-5w⁴/128-21w⁶/1024, the error
+
+    R(z,c) = phi(sech(z)c)-P(sech(z)c)
+
+satisfies |R(x,c)-R(y,c)| <= 2 |c|^8 |x-y| for all real x,y and
+|c|<=1, including the endpoints by continuity. The derivative
+singularity is canceled by the derivative of the hyperbolic contrast.
+
+Integrating against the actual spherical angle law in every d>=3,
+the difference between the true angular square-root mean and its
+cubic (in the even moments) approximation is globally Lipschitz
+in z with explicit constant
+
+    210 / [d(d+2)(d+4)(d+6)].
+
+The exact eighth moment gives this constant. This is a genuine
+angular integral theorem, not a density-shift or purely scalar
+assumption; the full improved optimizer rate needs additional
+radial and variance estimates. Exact independent strict replay
+passed all nine standard-axiom checkpoints.
+
+## Cubic radial-mean Taylor remainder: scaled logarithmic box
+
+[RadialDerivative.lean](RadialDerivative.lean) proves a first
+partial derivative residual bound for the explicit normalized
+cubic mean kernel K(t,a,b) minus its quadratic Taylor polynomial.
+For a,b>=0, s=a+b<=1/2, and 0<=t<=1, its absolute derivative
+in a is bounded by 12(s²+t s+t²). Symmetry gives the other
+coordinate. In particular for L,L',M,M' in [0,B] and tB<=1/4,
+the residual at (tL,tM) is Lipschitz with bound
+
+    12(4B²+2B+1)t³ (|L-L'|+|M-M'|).
+
+The analogous squared-radius residual for exp(-2tL) has
+Lipschitz constant 4B²t³. These are pointwise normalized
+radial kernel estimates; integrating the compact positive
+volume window and applying outer scaling are separate steps.
+All eleven independent strict replay checkpoints standard axioms.

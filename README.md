@@ -64,7 +64,7 @@ The [actual optimized shell variance expansion](steinerberger-28-angular-cubic-a
 
 The [actual third-order normalized mean and squared moments](steinerberger-28-angular-cubic-actual/ShellMeanThirdTaylor.lean) now have independently verified fourth-order errors away from the ball endpoint. The [optimizer transfer](steinerberger-28-angular-cubic-actual/ShellThirdOptimalBridge.lean) is conditional on an actual third-order compact variance expansion; the full globally optimized third-order value is not asserted by these ingredients alone.
 
-The [actual unnormalized third-order variance](steinerberger-28-angular-cubic-actual/ShellActualThirdVarianceTaylor.lean) now has an independently verified fourth-order error on every positive compact shell parameter interval, with [exact root coefficient](steinerberger-28-angular-cubic-actual/ShellThirdRootCoefficient.lean). The final global Borel third-order endpoint remains a separate assembly.
+The [actual unnormalized third-order variance](steinerberger-28-angular-cubic-actual/ShellActualThirdVarianceTaylor.lean) now has an independently verified fourth-order error on every positive compact shell parameter interval, with [exact root coefficient](steinerberger-28-angular-cubic-actual/ShellThirdRootCoefficient.lean). The **[final actual global third-order optimum](steinerberger-28-angular-cubic-actual/ShellThirdGlobalOptimal.lean)** now proves the attained unrestricted value with an explicit third coefficient and O(d^-4) normalized error uniform over prescribed positive finite volumes, among equal-volume Borel competitors.
 
 ## Source snapshot
 

@@ -556,3 +556,33 @@ conditional minimizing-shell transfer are now separately proved;
 the final single unconditional arbitrary-volume Borel third-order
 endpoint remains to be assembled and independently replayed. No ball
 endpoint u=0 or explicit best remainder constant is asserted.
+
+## Final actual unrestricted optimum: explicit third order
+
+**[ShellThirdGlobalOptimal.lean](ShellThirdGlobalOptimal.lean)** now
+establishes the actual attained unrestricted minimum over every
+Borel region of prescribed positive finite volume v in Euclidean
+dimension d=n+1 (including infinite second moment competitors). With
+ρ=(v/ω_d)^(1/d), r>0 the unique solution r coth r=3/2, and H=log(2sinh r),
+there exist C>0 and N such that for d≥N+1 and every v,
+
+    |V_min(d,v) - ρ²[1/(2d)+(r²-H-5/16)/d²
+                    +(H²-2H r²+5H/8-15r²/4+455/64)/d³]|
+       <= C ρ²/d⁴.
+
+The minimizing shell in this theorem is actual, measurable, has the
+prescribed volume and positive inner radius, and beats every equal-volume
+Borel competitor in the extended variance ordering. C,N are uniform in
+v. It combines the independently verified actual positive-compact third
+expansion, exact root coefficient, actual optimizer convergence,
+[ShellThirdBorelBridge.lean](ShellThirdBorelBridge.lean) and exact volume
+scaling. The separate actual parameter result gives
+r_d=r+O(d^-1) and inner/outer radius ratio 1-2r/d+O(d^-2).
+Both final exact modules passed independent strict source-first checks
+and Lean replay with all five checkpoints using only standard axioms.
+No explicit numerical fourth-order constant or global all-minimizer
+classification follows from this asymptotic wrapper alone; see the
+separate geometric classification/uniqueness packages. Earlier matching
+second-order coefficients in fixed bounded radial-profile work (Antoine
+Lavault, Hexagon 2612.04687v1, Theorem 5) are acknowledged; this is the
+third-order expansion of the actual attained unrestricted optimum.

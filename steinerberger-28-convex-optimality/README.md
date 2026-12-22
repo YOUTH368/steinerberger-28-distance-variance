@@ -49,3 +49,22 @@ strict Lean replay, with only the three standard axioms. This module
 contains the earlier polar-law proofs rather than importing
 DirectionRadiusProduct.lean; the two files are compiled separately and
 should not be co-imported under the same declaration namespace.
+
+## Actual squared-scale probability law
+
+[StarBodySquaredScale.lean](StarBodySquaredScale.lean) is the self-contained
+extension of StarBodyNormalized. It constructs a real probability ν
+of the squared scale s with 0<s≤1 almost everywhere, positive mean
+at most 1, integrable s and integrable inverse power s^(-d/2).
+For normalized body law α and canonical unit-ball law η, its actual
+norm distribution is
+
+    α.map(norm) = (ν.prod η).map((s,x) ↦ sqrt(s) ‖x‖),
+
+and the real inverse moment is bounded by the reciprocal of the
+body's fraction of unit-ball volume. All twenty-one checkpoints
+passed independent exact strict Lean replay. The subsequent distance-
+potential Jensen comparison, convex-class optimum and equality case
+are not asserted by this source alone. Like the preceding standalone
+normalized source, it embeds the polar-law definitions: compile
+separately, do not co-import both under the same namespace.

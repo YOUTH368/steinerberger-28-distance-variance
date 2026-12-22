@@ -72,7 +72,7 @@ The [conditional local optimizer displacement theorem](steinerberger-28-angular-
 
 ## Convex-region research ingredients
 
-[Actual direction–radius product law](steinerberger-28-convex-optimality/README.md): exact independently replayed Lean polar-law ingredient for the star-shaped/convex comparison. [Actual normalized closed star-body radius mixture](steinerberger-28-convex-optimality/StarBodyNormalized.lean) now also verifies the normalized product representation, inverse moment cap and second-moment factorization. The complete convex-class optimum is not claimed by this package yet.
+[Actual direction–radius product law](steinerberger-28-convex-optimality/README.md): exact independently replayed Lean polar-law ingredient for the star-shaped/convex comparison. [Actual normalized closed star-body radius mixture](steinerberger-28-convex-optimality/StarBodyNormalized.lean) now also verifies the normalized product representation, inverse moment cap and second-moment factorization. [Actual squared-scale norm-product law](steinerberger-28-convex-optimality/StarBodySquaredScale.lean) further certifies a positive finite squared-scale law and real inverse moment cap. The complete convex-class optimum is not claimed by this package yet.
 
 ## Source snapshot
 

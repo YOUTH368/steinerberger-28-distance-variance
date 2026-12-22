@@ -636,3 +636,51 @@ The assumptions are abstract scalar inputs; actual shell identities
 and the actual normalized-mean residual Lipschitz bound are not
 asserted by this file. All three named endpoints passed independent
 strict exact replay with only standard axioms.
+
+## Actual next-order displacement of the optimizing shell
+
+The mean-distance derivative and polynomial remainder estimates
+[ShellMeanThirdDerivativeBounds.lean](ShellMeanThirdDerivativeBounds.lean),
+[ShellMeanThirdPolynomialLipschitz.lean](ShellMeanThirdPolynomialLipschitz.lean),
+and [ShellMeanThirdResidualLipschitz.lean](ShellMeanThirdResidualLipschitz.lean)
+complete the actual normalized mean residual's Lipschitz bound.
+[ShellActualThirdResidualLipschitz.lean](ShellActualThirdResidualLipschitz.lean)
+then proves for the actual unscaled shell variance residual, on every
+compact parameter interval [ε,U] with 0<ε≤U, eventually in dimension
+d=n+1,
+
+    |residual(u) − residual(v)| ≤ K d^(-4) |u−v|.
+
+Here K is allowed to depend on the interval. This is not a bound
+uniformly down to the solid-ball endpoint. It now supplies the
+actual hypothesis needed for the previously conditional displacement
+result.
+
+[ShellActualOptimizerShift.lean](ShellActualOptimizerShift.lean)
+proves a limit for every sequence u_n that eventually consists of
+exact global minimizers of the actual shell-variance function over
+u≥0. Let r>0 solve r coth(r)=3/2, z_n=parameter(u_n), and
+u*=volumeParameter(r)=1/(exp(2r)−1). Define
+
+    A = (9−4r²)(4r²−3)/(8r²),
+    B = (3/2−r)(r²+3r/2−43/8−129/(16r)),
+    h = −B/A.
+
+Then d(z_n−r) → h.
+[ShellActualRadiusVolumeShift.lean](ShellActualRadiusVolumeShift.lean)
+proves the actual radius and volume-parameter consequences:
+
+    d² (R_in/R_out − (1−2r/d)) → 2r²−2h,
+    d(u_n−u*) → −2 exp(2r) h/(exp(2r)−1)².
+
+These are conclusions for all eventual exact minimizing-shell
+sequences, not independent existence or uniqueness statements.
+They supplement the preceding attained unrestricted shell optimum
+and its third-order minimum-value theorem.
+
+All six exact source modules passed strict author compilation and
+independent source re-elaboration, with warnings as errors and only
+the standard axioms at the printed endpoints. The independent
+replays used hash-matched compiled dependency caches where needed;
+each of the six new source files was separately re-elaborated. The
+closure manifest records a complete repeatable dependency order.

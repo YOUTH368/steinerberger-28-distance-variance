@@ -441,3 +441,52 @@ The outstanding step towards the unconditional O(1/d)
 optimizer parameter rate is combining these residuals through
 the variance algebra and non-normalized outer-radius scale.
 This module alone does not assert the final optimizer rate.
+
+## Actual optimal parameter and radius-ratio linear rates (final)
+
+[ShellActualRemainderLipschitz.lean](ShellActualRemainderLipschitz.lean)
+completes the previously pending outer-radius scaling and variance
+algebra. On each compact positive parameter interval [epsilon,U],
+there exist K>0 and N such that for all n>=N, d=n+1, and
+u,v in that interval, the remainder of the true, unnormalized
+shell variance after its first two high-dimensional terms satisfies
+
+    |R_d(u)-R_d(v)| <= K d^-3 |u-v|,
+    R_d(u)=V_d(u)-[1/(2d)+c(u)/d²].
+
+The proof expands 2(S-M²) with the real normalized first and
+second distance moments S,M, then multiplies by the exact
+outer-radius square exp(2t log(u+1)). It uses actual normalized
+moment remainder bounds, not a postulated derivative of the
+geometric optimizer.
+
+[ShellRadiusLinearBridge.lean](ShellRadiusLinearBridge.lean) gives
+the exact radius-ratio transfer once the logarithmic parameter
+has a linear error bound.
+
+**[ShellActualLinearRate.lean](ShellActualLinearRate.lean)**
+discharges the conditional premise in the earlier parameter rate
+bridge for every eventual sequence of exact minimizing shells.
+Their known convergence to the unique positive limiting
+parameter u_* puts them eventually in a fixed positive compact
+interval on which the actual remainder theorem applies. The
+actual logarithmic parameter z_d and volume parameter u_d satisfy
+
+    |z_d-r| <= C/d,    |u_d-u_*| <= C'/d,
+
+for some positive constants, where r>0 is the unique solution
+r coth(r)=3/2 and u_*=(exp(2r)-1)^(-1). Their true inner and
+outer radii satisfy
+
+    a_d/R_d = 1 - 2r/d + O(d^-2),
+
+with an eventual absolute inequality and existential constant
+proved in Lean. These replace the earlier d^-1/2 parameter
+and d^-3/2 radius-ratio rates for the same exact minimizer
+sequences. The fixed-volume scaling does not change the ratio.
+No claim of an explicit best rate constant, uniqueness for
+all finite dimensions, or a convex-class optimum is made.
+
+All three final exact modules passed separate source-first
+mathematical audit and strict identical-source independent
+replay with standard axioms only.

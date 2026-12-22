@@ -155,3 +155,20 @@ for all u >= 0 and all natural k. Thus bounds on the logarithmic
 radial moments need no restriction on the hole-volume parameter.
 These results alone do not evaluate the full variance kernel
 or optimize its high-dimensional expansion.
+
+## Uniform normalized squared-distance expansion
+
+[ShellNormalizedSecondTaylor.lean](ShellNormalizedSecondTaylor.lean)
+proves a one-sided quadratic exponential approximation under the
+actual radial-volume measure, then connects it to the actual iid
+shell squared-distance moment. For dimension d >= 1, u >= 0,
+and outer radius R=(u+1)^(1/d), it shows
+
+    0 <= [1 - 2 J_1/d + 2 J_2/d^2] - E||X-Y||^2/(2 R^2)
+       <= 8/d^3.
+
+The bound is uniform over all shell-volume parameters including
+the solid ball. This is an actual squared-distance moment result,
+not the mean-distance or full variance asymptotic. The exact
+7905-byte source was independently source-reviewed and strictly
+replayed; all four checkpoints use only the standard axioms.

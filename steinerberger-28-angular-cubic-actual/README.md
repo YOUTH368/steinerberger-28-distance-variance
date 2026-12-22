@@ -733,3 +733,30 @@ reported only the standard axioms. The full closure records the
 replay order. This supplements the related radial-profile and ball
 formula results of Lavault (Hexagon 2612.04687v1); no absolute
 priority claim is made.
+
+## Relative fourth-order improvement from optimizing the shell parameter
+
+The appended exact endpoint in
+[ShellActualOptimizerShift.lean](ShellActualOptimizerShift.lean),
+`shell_minimizer_value_gain_limit`, uses the same assumptions as the
+log-parameter displacement theorem: r>0 solves r coth(r)=3/2, and
+u_n is eventually an exact global minimizer of the actual shell
+variance over u≥0. Let u*=volumeParameter(r), and A,B be the
+curvature and third-order slope defined in the displacement section.
+Then with d=n+1,
+
+    d⁴ [ V_d(u_n) − V_d(u*) ] → −B²/(2A).
+
+Here V_d is the actual unit-ball-volume shell variance. This is the
+relative fourth-order gain compared with using the fixed limiting
+parameter u*, not an absolute fourth-order coefficient for V_d(u_n).
+The proof cancels the common remainder by its actual O(d⁻⁴)
+Lipschitz estimate and uses the previously certified next-order
+parameter displacement.
+
+The new joined source preserves the complete preceding optimizer
+file as an exact byte prefix, appending the relative-gain theorem.
+It passed strict author and independent exact source replay under
+the intended module name; the existing dependent radius/volume
+module was strictly replayed against the extended named module.
+All printed checkpoints depend only on the standard axioms.

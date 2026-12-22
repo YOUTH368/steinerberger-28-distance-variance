@@ -64,6 +64,8 @@ The [actual optimized shell variance expansion](steinerberger-28-angular-cubic-a
 
 The [actual third-order normalized mean and squared moments](steinerberger-28-angular-cubic-actual/ShellMeanThirdTaylor.lean) now have independently verified fourth-order errors away from the ball endpoint. The [optimizer transfer](steinerberger-28-angular-cubic-actual/ShellThirdOptimalBridge.lean) is conditional on an actual third-order compact variance expansion; the full globally optimized third-order value is not asserted by these ingredients alone.
 
+The [actual unnormalized third-order variance](steinerberger-28-angular-cubic-actual/ShellActualThirdVarianceTaylor.lean) now has an independently verified fourth-order error on every positive compact shell parameter interval, with [exact root coefficient](steinerberger-28-angular-cubic-actual/ShellThirdRootCoefficient.lean). The final global Borel third-order endpoint remains a separate assembly.
+
 ## Source snapshot
 
 Imported without changing the Lean sources from [the public staging revision](https://github.com/YOUTH368/wowii-solved-problems/tree/c2815cf8d0e56983de0e44f5ffafdc4e0b74037b). AI assistance is disclosed above.

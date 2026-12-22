@@ -531,3 +531,28 @@ third-order optimum, or the singular ball endpoint u=0.
 
 These exact four modules passed independent strict replays and
 source-first reviews, using only the three standard axioms.
+
+## Actual unnormalized compact third-order variance and root coefficient
+
+[ShellActualThirdVarianceTaylor.lean](ShellActualThirdVarianceTaylor.lean)
+now discharges the actual moment/outer-scale analytic work. For every
+positive compact parameter interval [epsilon,U] there are K>0 and N
+such that for all d=n+1 with n>=N and u in that interval,
+
+    |V_d(u) - [1/(2d)+c(u)/d²+b(u)/d³]| <= K/d⁴,
+
+where V_d is the actual unnormalized pair-distance variance, c is the
+previous actual second coefficient and b=b0+2Lc0+L² as above. This uses
+both actual cubic moment expansions, not a model approximation.
+[ShellThirdRootCoefficient.lean](ShellThirdRootCoefficient.lean) gives
+the exact closed value at u_*=(exp(2r)-1)^(-1), r coth r=3/2:
+
+    b(u_*) = H²-2H r²+5H/8-15r²/4+455/64,
+    H = log(2 sinh r).
+
+Both exact modules passed independent source-first review and strict
+Lean replay with standard axioms. The compact actual expansion and
+conditional minimizing-shell transfer are now separately proved;
+the final single unconditional arbitrary-volume Borel third-order
+endpoint remains to be assembled and independently replayed. No ball
+endpoint u=0 or explicit best remainder constant is asserted.

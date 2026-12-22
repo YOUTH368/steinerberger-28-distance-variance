@@ -25,3 +25,4 @@ while read -r checksum src; do
 done < CAPPED_CLOSURE_SHA256SUMS
 LEAN_PATH="$D:$lp" "$lean_bin" -j1 -DElab.async=false -DwarningAsError=true -o "$D/MixtureJensenScalar.olean" MixtureJensenScalar.lean
 LEAN_PATH="$D:$lp" "$lean_bin" -j1 -DElab.async=false -DwarningAsError=true -o "$D/ConvexLightTransport.olean" ConvexLightTransport.lean
+LEAN_PATH="$D:$lp" "$lean_bin" -j1 -DElab.async=false -DwarningAsError=true -o "$D/RadialPotentialComparison.olean" RadialPotentialComparison.lean

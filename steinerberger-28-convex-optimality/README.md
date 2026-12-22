@@ -142,3 +142,15 @@ the same product-integral expression as the prior original
 definition; final integration must use the exact bridge.
 This standalone source also embeds canonical ball definitions:
 compile independently, not together with duplicate declarations.
+
+[RadialPotentialComparison.lean](RadialPotentialComparison.lean)
+proves the actual cross integral comparison for any continuous radial
+test with concavity as a function of squared radius, under the actual
+norm-product representation and matching dilation. It then establishes
+weak and strict centered variance-objective inequalities from the
+stated self/cross negative-type inequalities. The actual distance
+potential and its negative-type properties are supplied in the separate
+final specialization, not assumed to have been proved internally here.
+The two named checkpoints passed exact author and independent strict
+Lean replay; the abstract scalar and measure-theory dependencies are
+the independently verified preceding files.

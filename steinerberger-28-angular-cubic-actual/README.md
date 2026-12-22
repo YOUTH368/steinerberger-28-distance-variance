@@ -586,3 +586,21 @@ separate geometric classification/uniqueness packages. Earlier matching
 second-order coefficients in fixed bounded radial-profile work (Antoine
 Lavault, Hexagon 2612.04687v1, Theorem 5) are acknowledged; this is the
 third-order expansion of the actual attained unrestricted optimum.
+
+## Conditional optimizer displacement at the next order
+
+[ShellShiftPerturbation.lean](ShellShiftPerturbation.lean) gives a
+general local minimizer comparison with t>0 tending to zero. Assume a
+second coefficient c with local expansion c(r+h)=c(r)+a h²+o(h²)
+where a>0, a third coefficient b with local expansion
+b(r+h)=b(r)+β h+o(h), a minimizing parameter within O(t) of r, and a
+residual difference bound of the form K t⁴ |x-y| in a fixed local window.
+Comparing with r−β t/(2a) proves that the displacement divided by t
+converges to −β/(2a). The module also provides local Taylor lemmas
+and algebraic slope/curvature identities at the critical root.
+The six checkpoints passed independent exact strict Lean replay
+with the three standard axioms. This is a conditional scalar result:
+the required Lipschitz bound for the actual third-order shell remainder
+and actual derivative identifications are not concluded here. In
+particular, this does not yet certify the next-order displacement of the
+actual minimizing shell parameter.

@@ -66,6 +66,8 @@ The [actual third-order normalized mean and squared moments](steinerberger-28-an
 
 The [actual unnormalized third-order variance](steinerberger-28-angular-cubic-actual/ShellActualThirdVarianceTaylor.lean) now has an independently verified fourth-order error on every positive compact shell parameter interval, with [exact root coefficient](steinerberger-28-angular-cubic-actual/ShellThirdRootCoefficient.lean). The **[final actual global third-order optimum](steinerberger-28-angular-cubic-actual/ShellThirdGlobalOptimal.lean)** now proves the attained unrestricted value with an explicit third coefficient and O(d^-4) normalized error uniform over prescribed positive finite volumes, among equal-volume Borel competitors.
 
+The [conditional local optimizer displacement theorem](steinerberger-28-angular-cubic-actual/ShellShiftPerturbation.lean) sharpens the scalar minimizer transfer under a fourth-order residual Lipschitz hypothesis; the actual shell displacement is not yet certified by that theorem.
+
 ## Source snapshot
 
 Imported without changing the Lean sources from [the public staging revision](https://github.com/YOUTH368/wowii-solved-problems/tree/c2815cf8d0e56983de0e44f5ffafdc4e0b74037b). AI assistance is disclosed above.

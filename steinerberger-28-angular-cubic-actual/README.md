@@ -415,3 +415,29 @@ values to the linear rate. The Lean theorem is explicitly
 conditional; the earlier uniform value bound is not enough to
 deduce the premise. Exact independent strict replay passed
 both standard-axiom checkpoints.
+
+## Actual fixed-volume-window normalized moment residual bounds
+
+[ShellActualResidualLipschitz.lean](ShellActualResidualLipschitz.lean)
+now integrates the preceding pointwise bounds against the actual
+radial volume-window distributions. For u,v>=epsilon>0, B=1/epsilon
+and t=1/d, the relative logarithm in the fixed unit window is
+nonnegative, bounded by B, and Lipschitz with constant 2B.
+Consequently J1,J2 are Lipschitz with constants 2B,4B².
+
+The true normalized mean-distance Taylor error (relative to
+the exact quadratic expression) satisfies, for d>=3,tB<=1/4,
+
+    |e_M(u)-e_M(v)| <= [12(4B²+2B+1)+300] 4B t³ |u-v|.
+
+The analogous true normalized squared-distance moment error
+satisfies |e_S(u)-e_S(v)| <= 8B³ t³ |u-v|
+without the additional tB/d condition. Both statements are
+actual moment integrals, not surrogate radial kernels or
+unproved numerical premises. The sixteen exact checkpoints
+passed independent strict replay only with standard axioms.
+
+The outstanding step towards the unconditional O(1/d)
+optimizer parameter rate is combining these residuals through
+the variance algebra and non-normalized outer-radius scale.
+This module alone does not assert the final optimizer rate.

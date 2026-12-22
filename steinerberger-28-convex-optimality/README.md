@@ -28,3 +28,24 @@ and treats warnings as errors.
 
 AI assistance was used. The Lean source is MIT; this explanatory prose
 is CC BY 4.0. See the repository research context and licensing guidance.
+
+## Actual normalized radius mixture for closed star bodies
+
+[StarBodyNormalized.lean](StarBodyNormalized.lean) is a self-contained
+verified extension of the preceding cone and product laws. For a closed
+star-convex subset K of the closed unit ball containing the origin, of
+positive normalized ball-volume, it constructs the measurable ray cutoff
+ρ, proves the actual restricted-body radius is distributed as ρ times an
+independent unit-ball radius under the direction law weighted by ρ^d, and
+proves the normalized body and weighted direction laws are probabilities.
+It also establishes the inverse-radius moment cap, almost-everywhere
+positive cutoff, canonical normalized unit ball, smaller-ball radius
+dilation, and actual second-moment factorization. The cap is stated as an
+extended integral and the full variance/equality comparison is a separate
+step, not proved by this module.
+
+All nineteen displayed checkpoints passed author and independent exact
+strict Lean replay, with only the three standard axioms. This module
+contains the earlier polar-law proofs rather than importing
+DirectionRadiusProduct.lean; the two files are compiled separately and
+should not be co-imported under the same declaration namespace.

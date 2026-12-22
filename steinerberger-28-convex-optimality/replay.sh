@@ -7,3 +7,4 @@ trap 'rm -rf "$D"' EXIT HUP INT TERM
 lp="${LEAN_DEP_PATH:-$(lake env printenv LEAN_PATH)}"
 lean_bin="${LEAN_BIN:-$(lake env which lean)}"
 LEAN_PATH="$D:$lp" "$lean_bin" -j1 -DElab.async=false -DwarningAsError=true -o "$D/DirectionRadiusProduct.olean" DirectionRadiusProduct.lean
+LEAN_PATH="$D:$lp" "$lean_bin" -j1 -DElab.async=false -DwarningAsError=true -o "$D/StarBodyNormalized.olean" StarBodyNormalized.lean

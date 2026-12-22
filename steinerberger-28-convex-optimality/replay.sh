@@ -27,3 +27,7 @@ LEAN_PATH="$D:$lp" "$lean_bin" -j1 -DElab.async=false -DwarningAsError=true -o "
 LEAN_PATH="$D:$lp" "$lean_bin" -j1 -DElab.async=false -DwarningAsError=true -o "$D/ConvexLightTransport.olean" ConvexLightTransport.lean
 LEAN_PATH="$D:$lp" "$lean_bin" -j1 -DElab.async=false -DwarningAsError=true -o "$D/RadialPotentialComparison.olean" RadialPotentialComparison.lean
 LEAN_PATH="$D:$lp" "$lean_bin" -j1 -DElab.async=false -DwarningAsError=true -o "$D/ConvexActualWiringConditional.olean" ConvexActualWiringConditional.lean
+cp ConvexUnconditionalIntegrated.lean "$D/"
+LEAN_PATH="$D:$lp" "$lean_bin" -j1 -DElab.async=false -DwarningAsError=true --root="$D" -o "$D/ConvexUnconditionalIntegrated.olean" "$D/ConvexUnconditionalIntegrated.lean"
+cp ActualRadialComparisonShort.lean "$D/"
+LEAN_PATH="$D:$lp" "$lean_bin" -j1 -DElab.async=false -DwarningAsError=true --root="$D" -o "$D/ActualRadialComparisonShort.olean" "$D/ActualRadialComparisonShort.lean"

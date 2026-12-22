@@ -175,3 +175,49 @@ standard axioms only. The combined file has a single canonical ball
 definition and other independently verified geometry ingredients;
 compile separately from the standalone sources with duplicate
 declaration names.
+
+## Unconditional convex-class global optimum (d ≥ 4)
+
+**[ConvexUnconditionalIntegrated.lean](ConvexUnconditionalIntegrated.lean)** is
+the end-to-end actual theorem, with entry point
+ConvexDistancePolar.actual_convex_finiteVolume_variance_ge_centroid_ball.
+For every finite-dimensional real inner-product space of dimension d≥4
+and every convex subset K of positive finite ambient Lebesgue volume,
+let a be the centroid under the actual normalized volume law. Then
+there exists t>0 with volume(closedBall a t)=volume(K), and the actual
+pair-distance variance of the uniform law on the closed ball is at
+most the actual variance for K. Equality implies K agrees with this
+ball up to a Lebesgue-null set. No boundedness, closedness or original
+Borel measurability hypothesis is inserted: boundedness is proved and
+the original set is replaced by its closure modulo null sets.
+The dimension 1–3 results are in the separate earlier unrestricted
+packages; this exact new endpoint is d≥4.
+
+The proof constructs the actual positive squared-radius probability
+mixture, obtains the inverse moment cap, compares actual radial
+distance potentials via Jensen and the prior strict negative-type
+distance-mean identity, matches second moments and the volume scale,
+uses positivity of the genuine unit-ball variance for rigidity, and
+transports by centering and a common scale back to the original K.
+It uses the original VarianceCut.pairDistanceVariance definition,
+with no free comparison or positivity premise. It does not assert
+that the ball minimizes among arbitrary nonconvex regions; in d≥5
+positive-hole shells beat it. This is precisely the convex-class
+global optimum and uniqueness-up-to-null-sets assertion.
+
+The exact integrated source contains 49 printed checkpoints.
+Author and independent strict exact Lean replay both exited successfully; all 49 printed checkpoints use only propext, Classical.choice and Quot.sound. No additional axiom or sorryAx is reported.
+
+The integrated file is self-contained for the new geometry/wiring
+declarations and imports the independently verified RadialPotentialComparison
+and original BandBase and GeFiveAll closure. Do not co-import it
+with the standalone geometry files carrying the same names. The
+included replay script reconstructs the shared original geometry
+from hashed exact source and compiles this file independently.
+
+The standalone [ActualRadialComparisonShort.lean](ActualRadialComparisonShort.lean)
+also independently checks the actual radial-law variance comparison and
+its equality rigidity from the explicit radial-law/moment data, using
+the original distance-potential and strict negative-type results.
+It is embedded unchanged in the integrated theorem and is replayed
+separately, rather than co-imported with the integrated source.

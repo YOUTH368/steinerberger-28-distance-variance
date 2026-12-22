@@ -172,3 +172,28 @@ the solid ball. This is an actual squared-distance moment result,
 not the mean-distance or full variance asymptotic. The exact
 7905-byte source was independently source-reviewed and strictly
 replayed; all four checkpoints use only the standard axioms.
+
+## Integrated quadratic approximation of the cubic angular kernel
+
+[ShellMeanIntegral.lean](ShellMeanIntegral.lean) develops the uniform
+pointwise expansion of the normalized cubic angular kernel and its
+integration under a general iid probability law. For t in [0,1],
+nonnegative logarithmic radii L with integrable powers through three,
+moments J_k between zero and k! (k=1,2,3), and the stated cubic-kernel
+integrability, the integrated cubic kernel differs from
+
+    1 - t*(J_1+1/8)
+      + t^2*(3*J_2/4-J_1^2/4+J_1/8-15/128)
+
+by at most 68*t^3. The source includes the uniform pointwise remainder,
+the angular contrast expansion and the iid product-moment argument.
+It is an abstract integrated cubic-kernel estimate. Linking these
+hypotheses to the actual shell mean, including the solid ball, and
+combining with the actual angular remainder and second-distance
+moment remain separate tasks; this is not yet a geometric variance
+or optimal-shell asymptotic.
+
+The exact 21136-byte source (SHA-256
+691455d019636bb74d609356f3c597d364ad012327cd8ef85703acc725bcf0e8)
+passed strict author and independent source-first mathematical replay;
+all seven printed checkpoints use only the standard axioms.

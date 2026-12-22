@@ -604,3 +604,21 @@ the required Lipschitz bound for the actual third-order shell remainder
 and actual derivative identifications are not concluded here. In
 particular, this does not yet certify the next-order displacement of the
 actual minimizing shell parameter.
+
+## Actual second-moment residual regularity and scalar third coefficient
+
+[ShellShiftDerivativeComponents.lean](ShellShiftDerivativeComponents.lean)
+proves the derivative of the explicit scalar third coefficient at the
+stationary root, together with an actual normalized squared-distance
+cubic Taylor residual difference bound. On positive shell-volume
+parameters u,v ≥ ε, with the module's dimension and small-t hypotheses,
+that normalized second-moment residual satisfies
+
+    |residual(u) − residual(v)| ≤ 128 ε^(-4) t^4 |u − v|.
+
+The proof differentiates the cubic remainder of exp(−2a), applies
+the mean-value theorem on the scaled logarithmic window and integrates.
+All eight checkpoints passed independent exact strict Lean replay.
+The mean-distance residual and the combined unscaled variance remainder
+must still be connected to the conditional displacement theorem; this
+module alone does not establish the actual next-order optimizer shift.

@@ -68,6 +68,12 @@ The [actual unnormalized third-order variance](steinerberger-28-angular-cubic-ac
 
 The [conditional local optimizer displacement theorem](steinerberger-28-angular-cubic-actual/ShellShiftPerturbation.lean) sharpens the scalar minimizer transfer under a fourth-order residual Lipschitz hypothesis; the actual shell displacement is not yet certified by that theorem.
 
+[Actual normalized squared-moment residual Lipschitz bound and stationary third-coefficient derivative](steinerberger-28-angular-cubic-actual/ShellShiftDerivativeComponents.lean) now provide further ingredients for the optimizer displacement; the mean-distance residual and actual final shift remain separate.
+
+## Convex-region research ingredients
+
+[Actual direction–radius product law](steinerberger-28-convex-optimality/README.md): exact independently replayed Lean polar-law ingredient for the star-shaped/convex comparison. The complete convex-class optimum is not claimed by this package yet.
+
 ## Source snapshot
 
 Imported without changing the Lean sources from [the public staging revision](https://github.com/YOUTH368/wowii-solved-problems/tree/c2815cf8d0e56983de0e44f5ffafdc4e0b74037b). AI assistance is disclosed above.

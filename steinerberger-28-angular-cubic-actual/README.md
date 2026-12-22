@@ -684,3 +684,52 @@ the standard axioms at the printed endpoints. The independent
 replays used hash-matched compiled dependency caches where needed;
 each of the six new source files was separately re-elaborated. The
 closure manifest records a complete repeatable dependency order.
+
+## The solid-ball endpoint and the actual cost of convexity to third order
+
+[ShellGlobalThirdEnvelope.lean](ShellGlobalThirdEnvelope.lean) proves a
+global log-kernel remainder bound without a small-log cutoff. Using
+the sixth logarithmic moments of the uniform radial-volume coordinate,
+[ShellGlobalThirdIntegral.lean](ShellGlobalThirdIntegral.lean) integrates
+this bound and the angular approximation error, giving the actual
+normalized mean-distance cubic Taylor estimate uniformly for every
+nonnegative inner-volume parameter, including the solid ball.
+
+[ShellGlobalThirdVariance.lean](ShellGlobalThirdVariance.lean) supplies
+the actual normalized squared-distance moment expansion uniformly
+for u≥0 and the actual unnormalized variance expansion on each fixed
+compact parameter interval [0,U]. There is no assertion of uniformity
+of the unnormalized expansion over unbounded u. For the solid unit
+ball (d=n+1) in particular,
+
+    V_ball(d) = 1/(2d) + 7/(16d²) − 313/(64d³) + O(d⁻⁴).
+
+[ShellBallGapThirdTaylor.lean](ShellBallGapThirdTaylor.lean) compares
+this actual ball value to the actual infimum over shell parameters.
+With the stationary root r coth(r)=3/2, H=log(2 sinh r),
+
+    c₂ = r²−H−5/16,
+    c₃ = H²−2Hr²+5H/8−15r²/4+455/64,
+
+the difference at the unit-ball volume has expansion
+
+    V_ball(d) − V_inf(d)
+      = (7/16−c₂)/d² + (−313/64−c₃)/d³ + O(d⁻⁴).
+
+The preceding global shell theorem identifies the unrestricted
+infimum, and the separate unconditional convex-class theorem for
+d≥4 identifies the convex infimum with the ball. Thus this is the
+actual convex-class versus unrestricted value difference at that
+normalization in high dimension. The ordinary similarity law
+multiplies the difference by (v/ω_d)^(2/d) at fixed volume v>0.
+The new endpoint itself concerns the unit-ball-volume normalization.
+The earlier positive compact Lipschitz remainder proof is separate;
+no uniform derivative estimate at u=0 is asserted here.
+
+All four new exact source files passed author strict compilation
+and independent strict source re-elaboration, using hash-matched
+dependency caches where needed. All printed theorem axiom checks
+reported only the standard axioms. The full closure records the
+replay order. This supplements the related radial-profile and ball
+formula results of Lavault (Hexagon 2612.04687v1); no absolute
+priority claim is made.

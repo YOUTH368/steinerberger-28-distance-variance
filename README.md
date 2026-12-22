@@ -62,6 +62,8 @@ analysis, not a high-dimensional expansion of the optimized shell variance.
 
 The [actual optimized shell variance expansion](steinerberger-28-angular-cubic-actual/README.md) proves the optimized asymptotic at any positive finite prescribed volume, with explicit second-order coefficient and a uniform error bound for all measurable competitors. The [final actual optimizer-rate theorem](steinerberger-28-angular-cubic-actual/ShellActualLinearRate.lean) further proves that eventual exact minimizing shell sequences have logarithmic and inner-volume parameter errors O(1/d), and that the actual inner/outer radius ratio equals 1−2r/d+O(d^-2), with r coth(r)=3/2. All final Lean endpoints have been independently strictly replayed. These rates do not assert finite-dimensional uniqueness beyond the separate uniqueness results.
 
+The [actual third-order normalized mean](steinerberger-28-angular-cubic-actual/ShellMeanThirdTaylor.lean) and [squared moment](steinerberger-28-angular-cubic-actual/ShellSecondThirdTaylor.lean) have independently verified fourth-order errors for positive shell parameters bounded away from the ball. These are ingredients, not the globally optimized third-order variance theorem.
+
 ## Source snapshot
 
 Imported without changing the Lean sources from [the public staging revision](https://github.com/YOUTH368/wowii-solved-problems/tree/c2815cf8d0e56983de0e44f5ffafdc4e0b74037b). AI assistance is disclosed above.

@@ -490,3 +490,40 @@ all finite dimensions, or a convex-class optimum is made.
 All three final exact modules passed separate source-first
 mathematical audit and strict identical-source independent
 replay with standard axioms only.
+
+## Third-order actual normalized moments
+
+
+Set t=1/d, d=n+1, J_k(u)=∫_u^{u+1} log((u+1)/v)^k dv,
+R=(u+1)^(1/d), for u>0. The new
+[ShellMeanThirdTaylor.lean](ShellMeanThirdTaylor.lean) proves for any
+positive lower bound epsilon, uniformly for u>=epsilon and all
+sufficiently large d, the **actual** normalized mean distance
+M=E|X-Y|/(sqrt(2) R) has expansion
+
+    M = 1 - (J1+1/8)t
+        + (3 J2/4 - J1²/4 + J1/8 - 15/128)t²
+        + (-7 J3/24 + J1 J2/8 + 5 J2/32 - 7 J1²/32
+           + 15 J1/128 - 75/1024)t³ + O_epsilon(t⁴).
+
+[ShellSecondThirdTaylor.lean](ShellSecondThirdTaylor.lean) establishes
+the actual normalized squared moment S=E|X-Y|²/(2R²), for d>=2/epsilon,
+
+    |S - (1 - 2 J1 t + 2 J2 t² - 4 J3 t³/3)| <= 48 epsilon^-4 t⁴.
+
+[ShellThirdVarianceAlgebra.lean](ShellThirdVarianceAlgebra.lean) proves
+the exact coefficient identities and explicit fourth-order remainder
+transfer for normalized variance 2(S-M²) and outer-radius scaling.
+The normalized third coefficient is
+
+    b0 = -J1³ + 5 J1²/4 + 5 J1 J2/2 - 7 J1/8 - J2/4 - 3 J3/2 + 15/64.
+
+With c0=J2-J1²-J1+7/16 and L=log(u+1), the unnormalized third coefficient
+is b0+2 L c0+L².
+
+The full actual unnormalized third-order variance remainder and the
+optimized third-order value are distinct further steps, not yet
+asserted by this package addition. All three exact modules passed
+independent strict replays and source-first mathematical reviews,
+using only the three standard axioms. The ball endpoint u=0 is not
+part of the new compact-positive moment estimates.

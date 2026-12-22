@@ -100,3 +100,45 @@ passed exact author and independent strict replay. It embeds the
 canonical unit-ball definition present in the star-body package:
 compile it independently, rather than co-importing duplicate
 declarations.
+
+[CanonicalBallCapped.lean](CanonicalBallCapped.lean) is the
+proved bridge from the canonical closed unit-ball probability to
+the existing centered capped law used in the distance-variance
+development. It identifies the existing unit-ball law with this
+canonical law and proves positive dilations are probabilities with
+finite first/second moments, centered and invariant under orthogonal
+maps. All eleven checkpoints passed author and independent strict
+exact Lean replay. Its shared prior BandBase and GeFiveAll source
+files are reconstructed by the replay script; the separate closure
+hash manifest checks exact dependency bytes. This helper embeds the
+canonical ball definition and is compiled independently from the
+other standalone ball or star-body modules.
+
+[MixtureJensenScalar.lean](MixtureJensenScalar.lean) checks the
+scalar Jensen inequality for the nonnegative squared radial factor
+and the strict and non-strict fixed-second-moment variance
+comparison from an assumed distance-mean deficit inequality.
+All three checkpoints passed independent exact strict replay.
+These elementary statements are used to isolate the actual
+potential concavity and strict negative-type geometry in the
+full comparison.
+
+## Finite-volume convex geometry transport (conditional)
+
+[ConvexLightTransport.lean](ConvexLightTransport.lean) proves all
+geometric reduction steps needed to upgrade the centered, closed
+star-shaped unit-ball comparison to an arbitrary convex region
+of positive finite ambient volume, in dimension at least four.
+It proves such a convex region is bounded, uses the null convex
+frontier to replace it by its closure, locates the centroid,
+transports normalized volume and the pair-distance variance by
+an affine similarity, and proves equal-volume and almost-everywhere
+rigidity for the pulled-back ball. The top theorem explicitly
+assumes the proposition CenteredStarComparison E. Without that
+premise discharged, it does not prove the actual convex optimum.
+Seventeen named endpoints passed author and independent strict
+exact Lean replay. The local pairDistanceVariance definition is
+the same product-integral expression as the prior original
+definition; final integration must use the exact bridge.
+This standalone source also embeds canonical ball definitions:
+compile independently, not together with duplicate declarations.

@@ -491,8 +491,7 @@ All three final exact modules passed separate source-first
 mathematical audit and strict identical-source independent
 replay with standard axioms only.
 
-## Third-order actual normalized moments
-
+## Third-order actual moment coefficients and optimizer transfer
 
 Set t=1/d, d=n+1, J_k(u)=∫_u^{u+1} log((u+1)/v)^k dv,
 R=(u+1)^(1/d), for u>0. The new
@@ -519,11 +518,16 @@ The normalized third coefficient is
     b0 = -J1³ + 5 J1²/4 + 5 J1 J2/2 - 7 J1/8 - J2/4 - 3 J3/2 + 15/64.
 
 With c0=J2-J1²-J1+7/16 and L=log(u+1), the unnormalized third coefficient
-is b0+2 L c0+L².
+is b0+2 L c0+L². **[ShellThirdOptimalBridge.lean](ShellThirdOptimalBridge.lean)**
+proves that this coefficient is locally Lipschitz on positive u, and
+that a uniform actual third-order variance expansion near the limiting
+positive u_* implies the same optimized expansion at u_* with a
+fourth-order error for eventual exact minimizing shell sequences. It
+uses the existing unconditional O(d^-1) parameter-rate theorem, and
+compares both directions against the exact competitor u_*. This last
+step has the uniform third-order variance expansion as an explicit
+premise; it does not by itself prove that expansion, the final global
+third-order optimum, or the singular ball endpoint u=0.
 
-The full actual unnormalized third-order variance remainder and the
-optimized third-order value are distinct further steps, not yet
-asserted by this package addition. All three exact modules passed
-independent strict replays and source-first mathematical reviews,
-using only the three standard axioms. The ball endpoint u=0 is not
-part of the new compact-positive moment estimates.
+These exact four modules passed independent strict replays and
+source-first reviews, using only the three standard axioms.

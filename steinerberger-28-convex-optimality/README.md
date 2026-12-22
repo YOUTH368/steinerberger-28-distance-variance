@@ -68,3 +68,35 @@ potential Jensen comparison, convex-class optimum and equality case
 are not asserted by this source alone. Like the preceding standalone
 normalized source, it embeds the polar-law definitions: compile
 separately, do not co-import both under the same namespace.
+
+## Real inverse moment bound and product integration
+
+[InverseMomentCap.lean](InverseMomentCap.lean) proves that for a
+probability law of positive squared scales s and any a,k>0,
+if s and s^(-a) are integrable and E[s^(-a)]≤k^(-a), then
+E[s]≥k. The elementary tangent inequality follows from the logarithmic
+and exponential tangent bounds. In the geometric application a=d/2
+and k is the squared radius of the ball of matching volume.
+[RadialLawFubini.lean](RadialLawFubini.lean) derives actual integrable
+radial-test product formulas, including a.e. slice integrability and
+the iterated Bochner integral, from an actual norm-product pushforward
+law. In particular it factors the second moment into the mean squared
+scale and the second moment of the unit-ball reference law.
+Both standalone files passed independent exact strict Lean replay
+(five named checkpoints, standard axioms only). These are ingredients,
+not the final convex-class comparison.
+
+[RelativeVolume.lean](RelativeVolume.lean) independently verifies finite
+first and second moments for a probability restriction supported in the
+unit ball, and the scalar matching-volume identities for k=v^(2/d)
+(v,d>0): k>0, k^(-d/2)=1/v and (sqrt k)^d=v. Two standard-axiom
+checkpoints, author and independent strict replay.
+
+[CanonicalBallAux.lean](CanonicalBallAux.lean) checks the canonical
+normalized unit-ball probability, the actual ambient-volume normalization
+of restricted laws and dilated balls, orthogonal invariance, zero
+centroid, and finite second moment. Seven standard-axiom checkpoints
+passed exact author and independent strict replay. It embeds the
+canonical unit-ball definition present in the star-body package:
+compile it independently, rather than co-importing duplicate
+declarations.

@@ -622,3 +622,17 @@ All eight checkpoints passed independent exact strict Lean replay.
 The mean-distance residual and the combined unscaled variance remainder
 must still be connected to the conditional displacement theorem; this
 module alone does not establish the actual next-order optimizer shift.
+
+## Conditional uniform Lipschitz transfer for cubic expansions
+
+[ShellThirdLipschitzTransfer.lean](ShellThirdLipschitzTransfer.lean)
+formalizes uniform boundedness and Lipschitz control of scaled
+remainder families. It proves exact conditional polynomial
+factorizations for normalized variance on replacing the first and
+second moment expansions, and for the outer-radius multiplication.
+Thus controlled scaled normalized-moment remainders and a controlled
+scaled radius remainder imply a controlled scaled variance remainder.
+The assumptions are abstract scalar inputs; actual shell identities
+and the actual normalized-mean residual Lipschitz bound are not
+asserted by this file. All three named endpoints passed independent
+strict exact replay with only standard axioms.

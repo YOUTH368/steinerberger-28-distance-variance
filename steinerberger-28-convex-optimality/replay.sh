@@ -9,3 +9,7 @@ lean_bin="${LEAN_BIN:-$(lake env which lean)}"
 LEAN_PATH="$D:$lp" "$lean_bin" -j1 -DElab.async=false -DwarningAsError=true -o "$D/DirectionRadiusProduct.olean" DirectionRadiusProduct.lean
 LEAN_PATH="$D:$lp" "$lean_bin" -j1 -DElab.async=false -DwarningAsError=true -o "$D/StarBodyNormalized.olean" StarBodyNormalized.lean
 LEAN_PATH="$D:$lp" "$lean_bin" -j1 -DElab.async=false -DwarningAsError=true -o "$D/StarBodySquaredScale.olean" StarBodySquaredScale.lean
+LEAN_PATH="$D:$lp" "$lean_bin" -j1 -DElab.async=false -DwarningAsError=true -o "$D/InverseMomentCap.olean" InverseMomentCap.lean
+LEAN_PATH="$D:$lp" "$lean_bin" -j1 -DElab.async=false -DwarningAsError=true -o "$D/RadialLawFubini.olean" RadialLawFubini.lean
+LEAN_PATH="$D:$lp" "$lean_bin" -j1 -DElab.async=false -DwarningAsError=true -o "$D/RelativeVolume.olean" RelativeVolume.lean
+LEAN_PATH="$D:$lp" "$lean_bin" -j1 -DElab.async=false -DwarningAsError=true -o "$D/CanonicalBallAux.olean" CanonicalBallAux.lean

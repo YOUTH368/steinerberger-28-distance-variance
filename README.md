@@ -85,3 +85,9 @@ The [conditional local optimizer displacement theorem](steinerberger-28-angular-
 ## Source snapshot
 
 Imported without changing the Lean sources from [the public staging revision](https://github.com/YOUTH368/wowii-solved-problems/tree/c2815cf8d0e56983de0e44f5ffafdc4e0b74037b). AI assistance is disclosed above.
+
+[Signs of the high-dimensional optimizing-shell corrections](steinerberger-28-angular-cubic-actual/ShellActualShiftSign.lean) and [radius-ratio inequality](steinerberger-28-angular-cubic-actual/ShellActualRadiusShiftSign.lean): eventual strict side of approach to the limit and to the first-order radius prediction, independently Lean checked.
+
+## Quantitative stability of the convex centroid ball
+
+[Full unconditional actual IID pair-distance variance stability](steinerberger-28-convex-stability/ConvexVarianceStability.lean): for every finite positive-volume convex set in dimension d≥4, equal-volume centroid ball B, and missing fraction δ=|B\K|/|B|, the variance excess is at least 2(d+2)V(B)δ²/d². This includes arbitrary convex sets without an extra measurability assumption and is stronger than qualitative minimization. No optimality of the coefficient is asserted. [Exact replay and scope](steinerberger-28-convex-stability/README.md).

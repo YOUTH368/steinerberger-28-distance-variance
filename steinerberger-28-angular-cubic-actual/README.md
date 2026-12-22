@@ -760,3 +760,16 @@ It passed strict author and independent exact source replay under
 the intended module name; the existing dependent radius/volume
 module was strictly replayed against the extended named module.
 All printed checkpoints depend only on the standard axioms.
+
+### Signs of the optimizer corrections
+
+The independent modules [ShellActualShiftSign.lean](ShellActualShiftSign.lean)
+and [ShellActualRadiusShiftSign.lean](ShellActualRadiusShiftSign.lean) give
+eventual strict inequalities for any sequence of exact minimizing shells:
+the logarithmic parameter exceeds its limiting root, the normalized inner
+hole volume lies below its limiting value, and the inner-to-outer radius
+ratio is below the first-order prediction 1−2r/d for all sufficiently large
+dimensions d. These follow from the signed, previously proved displacement
+limits (not from a numerical root approximation). Both exact modules passed
+author and independent strict replay with the extended optimizer and
+radius-volume modules under their intended names, using only standard axioms.

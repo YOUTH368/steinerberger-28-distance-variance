@@ -396,3 +396,22 @@ Lipschitz constant 4B²t³. These are pointwise normalized
 radial kernel estimates; integrating the compact positive
 volume window and applying outer scaling are separate steps.
 All eleven independent strict replay checkpoints standard axioms.
+
+## Conditional improved optimizer rate
+
+[ShellLinearRateBridge.lean](ShellLinearRateBridge.lean) proves
+that an O(d^-3) Lipschitz error bound for the actual variance
+remainder between an eventual exact shell minimizer u_d and
+the limiting volume parameter u_* is sufficient to improve the
+existing d^-1/2 parameter rate to d^-1 for both u_d and the
+logarithmic parameter z_d. The precise assumption is
+
+    |R_d(u_d)-R_d(u_*)| <= K d^-3 |u_d-u_*|,
+
+where R_d(u)=actualShellVariance(d,u)-[1/(2d)+c(u)/d²].
+Local scalar quadratic growth and the inverse parameter map's
+Lipschitz property convert comparison of the two objective
+values to the linear rate. The Lean theorem is explicitly
+conditional; the earlier uniform value bound is not enough to
+deduce the premise. Exact independent strict replay passed
+both standard-axiom checkpoints.

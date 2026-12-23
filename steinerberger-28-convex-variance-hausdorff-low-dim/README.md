@@ -63,3 +63,26 @@ All four new modules passed strict author and independently fresh
 exact-source replay, standard axioms only. Prior exact independently
 checked geometry and low-dimensional comparison artifacts were reused;
 the ordered complete source replay is supplied.
+
+## Stronger local variance–Hausdorff exponent via weighted moment defect
+
+For any positive finite-volume convex K in dimension d=2 or 3
+with actual same-volume centroid ball B(a,r), set
+H=HausdorffDist(closure K,B) and V_K,V_B for the actual variances.
+Then
+
+    (V_K−V_B)² < V_B² 64^(−(d+3))
+        ⇒ V_B² (H/(32r))^(d+3) ≤ (V_K−V_B)².
+
+This gives scale-free Hausdorff exponent 2/(d+3): 2/5 and 1/3
+in dimensions two and three respectively. It improves the earlier
+local exponent 1/(d+1) and uses a direct variance-gap trigger.
+The four weighted geometry sources and the three new actual
+cross-moment, generic variance criterion and native low-d wrapper
+all passed strict author and independent exact-source replay,
+standard axioms only. The native final source
+[ConvexVarianceHausdorffMomentLowNative.lean](ConvexVarianceHausdorffMomentLowNative.lean)
+has SHA-256 86cf29757066cbdd33e038c794c2c76bd6936e052e7ac1136bd96b0893fe2e6d.
+Prior exact independently checked comparator artifacts were reused;
+the complete ordered source replay is supplied. No formal sharpness
+claim for this exponent or for the constants is made here.

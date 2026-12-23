@@ -249,3 +249,10 @@ weighted inner/excess cylinders. Arbitrary center and scale,
 actual Haar moments, full strict independent verification. This
 is a geometric moment estimate; the new stronger pair-distance
 variance coupling is not yet independently verified.
+
+**[Sharper actual local Hausdorff variance exponent in d=2 and 3](steinerberger-28-convex-variance-hausdorff-low-dim/ConvexVarianceHausdorffMomentLowNative.lean)**:
+with same-volume actual centroid ball and direct small variance
+gap trigger, H/r is controlled by relative variance excess to
+the power 2/(d+3), improving the earlier exponent 1/(d+1).
+Both native dimensions passed independent exact-source Lean
+verification. Sharpness of the exponent is a separate task.

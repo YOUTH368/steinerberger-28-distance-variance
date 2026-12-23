@@ -209,3 +209,20 @@ to have a power bound of exponent 1/(d+1), improving the previous
 elementary exponent 1/(2d). Actual same-volume centroid ball, explicit
 deficit and directly variance-based triggers. Both native dimensions
 are independently strict Lean verified; no isolated geometry novelty claim.
+
+[Certified limiting inner-volume parameter](steinerberger-28-quartic-volume-root-interval/README.md):
+at the positive scalar root r coth r=3/2,
+u*=(3/2−r)/(2r) and 0.08234<u*<0.08239.
+Both exact scalar conclusions independently Lean checked.
+
+**[Actual fourth-order minimizing-shell variance asymptotic](steinerberger-28-actual-absolute-quartic/README.md)**:
+the actual second moment and actual distance variance expansions
+through fourth order, and the absolute fourth-order coefficient
+for every eventually minimizing actual shell sequence, are now
+jointly Lean verified and independently exactly replayed using
+only standard axioms. The optimized coefficient is C4−B²/(2A),
+with a separate certified interval (−1.43,−1.34).
+The joined source eliminates the prior author-only S4 split import.
+The direct arbitrary-volume global Borel infimum wrapper remains
+separate; distinguish this exact shell sequence limit from that
+additional formal endpoint.

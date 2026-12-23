@@ -147,3 +147,11 @@ with the separately verified planar and 3D endpoints, this
 gives the strengthened convex lower bound in every d≥2.
 No sharpness claim and no change to the unrestricted nonconvex
 shell optimization statement.
+
+[Fourth-order scalar limit and rigorous root enclosures](steinerberger-28-quartic-scalar-limits/README.md):
+integer-dimensional transfer of a fifth-order remainder to a
+fourth-order coefficient, eventual compact scale conditions,
+and combination with an independently proved optimizing gain.
+Also rigorous rational intervals for the positive scalar root
+and its logarithmic term. These are pure supporting results,
+not an actual whole-shell fourth-order or global optimum theorem.

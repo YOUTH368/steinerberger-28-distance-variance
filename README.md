@@ -134,3 +134,16 @@ actual all-dimensional normalized star-body second moment
 profile and general convex variance transport conditional on
 the unit-ball comparison criterion. No sharpness claim, no
 new unconditional high-dimensional variance wrapper claimed here.
+
+[Actual higher-dimensional angular convex variance stability](steinerberger-28-convex-angular-profile-high-dim/README.md):
+for every d≥4 and arbitrary positive finite-volume convex K,
+the actual equal-volume centroid ball B has missing fraction
+δ<1 and the variance gap satisfies the angular profile with
+quadratic coefficient 4(d+2)/d², and additionally
+(1−δ)^(−2/d)−1 for δ≥d/(d+2), both multiplied by V(B).
+The native high-dimensional endpoint discharges the comparison
+criterion and passes independent exact strict replay. Together
+with the separately verified planar and 3D endpoints, this
+gives the strengthened convex lower bound in every d≥2.
+No sharpness claim and no change to the unrestricted nonconvex
+shell optimization statement.

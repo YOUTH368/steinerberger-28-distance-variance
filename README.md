@@ -155,3 +155,10 @@ and combination with an independently proved optimizing gain.
 Also rigorous rational intervals for the positive scalar root
 and its logarithmic term. These are pure supporting results,
 not an actual whole-shell fourth-order or global optimum theorem.
+
+[Actual Hausdorff versus volume-deficit geometry](steinerberger-28-convex-hausdorff-geometry-absolute/README.md):
+for a closed convex equal-volume body and ball of radius r in
+positive dimension d, missing fraction δ<10^(-d) implies actual
+Hausdorff distance H≤10r δ^(1/d). Exact independently verified.
+This elementary geometric ingredient is not asserted sharp or novel;
+the actual variance application requires the separate coupling.

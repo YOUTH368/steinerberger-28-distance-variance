@@ -240,3 +240,12 @@ multiplicative centered radius estimate
 V(B) ‖x−a‖² ≤ 8d² V(K) [d/(d+2)]r².
 Exact native endpoints independently verified. Supporting
 geometry and constants are not claimed optimal.
+
+[Sharper actual local Hausdorff control by centered second-moment defect](steinerberger-28-convex-hausdorff-moment-absolute/README.md):
+for a same-volume ball B(a,r) and closed convex K, put
+G=(m_K−m_B)/r² and H=d_H(K,B). Under the stated small squared
+moment-defect threshold, (H/(32r))^(d+3)≤G². This uses
+weighted inner/excess cylinders. Arbitrary center and scale,
+actual Haar moments, full strict independent verification. This
+is a geometric moment estimate; the new stronger pair-distance
+variance coupling is not yet independently verified.

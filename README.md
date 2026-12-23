@@ -256,3 +256,13 @@ gap trigger, H/r is controlled by relative variance excess to
 the power 2/(d+3), improving the earlier exponent 1/(d+1).
 Both native dimensions passed independent exact-source Lean
 verification. Sharpness of the exponent is a separate task.
+
+**[Actual attained normalized global minimum, absolute fourth-order coefficient](steinerberger-28-global-shell-inf-quartic/README.md)**:
+the actual normalized global shell infimum (equal to the
+same-volume Borel optimum by the previous actual attainment theorem
+in d≥5) has a fourth-order asymptotic coefficient after subtracting
+the explicit first three terms. The exact theorem is no longer
+restricted to an externally supplied minimizing sequence. Separate
+source-first exact independent Lean replay passed with the
+standard axioms; the direct arbitrary-volume remainder wrapper
+remains separate.

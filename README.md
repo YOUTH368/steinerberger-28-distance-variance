@@ -91,3 +91,5 @@ Imported without changing the Lean sources from [the public staging revision](ht
 ## Quantitative stability of the convex centroid ball
 
 [Full unconditional actual IID pair-distance variance stability](steinerberger-28-convex-stability/ConvexVarianceStability.lean): for every finite positive-volume convex set in dimension d≥4, equal-volume centroid ball B, and missing fraction δ=|B\K|/|B|, the variance excess is at least 2(d+2)V(B)δ²/d². This includes arbitrary convex sets without an extra measurability assumption and is stronger than qualitative minimization. No optimality of the coefficient is asserted. [Exact replay and scope](steinerberger-28-convex-stability/README.md).
+
+[Exact sharp radial second-moment deficit profile](steinerberger-28-convex-profile/README.md): full equal-volume two-shell exchange bound and attaining measurable witness for each missing fraction, all positive dimensions. This is not convex variance sharpness. Includes scalar quartic refinement.

@@ -49,3 +49,16 @@ previous independently replayed convex-stability source. The included
 pinned replay script permits a clean reconstruction of all 15 modules.
 This is machine verification and independent AI-assisted review, not
 human peer review.
+
+### Subsequent independent replay (2026-12-23)
+
+After the first release, the independent reviewer strictly re-elaborated
+all nine new narrow modules from the exact published sources, including
+the negative-type extraction, comparison criterion, conditional
+geometry and isometry transport. The final two actual endpoints were
+rechecked with all current author-build paths excluded. Six unchanged
+exact dependencies from earlier verified packages were reused; this was
+not a single cold-start build of the entire 15-module closure.
+All checked axioms remained propext, Classical.choice and Quot.sound.
+This additional replay strengthens the verification record without
+changing any Lean source or theorem statement.

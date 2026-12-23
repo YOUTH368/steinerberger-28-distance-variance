@@ -195,3 +195,10 @@ d=2 and d=3 endpoints independently strictly verified.
 The new result is the coupling to actual variance, not a
 sharpness or novelty claim for the underlying elementary
 geometric distance estimate.
+
+[Sharper actual convex Hausdorff geometry](steinerberger-28-convex-hausdorff-cylinder-absolute/README.md):
+for a closed convex set and any equal-volume ball B(a,r), with
+relative missing volume δ and Hausdorff distance H, sufficiently
+small δ implies H≤32r δ^(2/(d+1)). Actual Haar cylinder argument,
+arbitrary center and scale. This is a supporting geometric estimate,
+not a claim of novelty or optimality of the classical geometric order.

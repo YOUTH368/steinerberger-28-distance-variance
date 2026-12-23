@@ -273,3 +273,11 @@ under the stated centered equal-volume annulus sandwich and
 by 56hδ. This verified estimate supports the symmetric cap-shaving
 sharpness construction for the Hausdorff exponent; the complete
 cap witness remains separate.
+
+**[Actual convex cap-shaving sharpness witness](steinerberger-28-cap-shaving-sharpness-witness/README.md)**:
+for every d≥2 and sufficiently small h>0, a same-volume centered
+closed convex body has H∈[h/2,h] and squared actual variance gap
+≤12544·8^(d−1)h^(d+3). All eight new exact sources independently
+strict checked. This rules out improved local Hausdorff exponent
+above 2/(d+3) by the paper deduction; it matches the verified
+native stability inequality in d=2,3. No optimal constant claim.

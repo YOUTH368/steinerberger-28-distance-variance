@@ -162,3 +162,17 @@ positive dimension d, missing fraction δ<10^(-d) implies actual
 Hausdorff distance H≤10r δ^(1/d). Exact independently verified.
 This elementary geometric ingredient is not asserted sharp or novel;
 the actual variance application requires the separate coupling.
+
+**[Actual geometric fourth-order shell variance expansion](steinerberger-28-actual-quartic-variance/README.md)**:
+the full normalized actual variance for d≥3, all u≥0 including
+the solid ball, has the explicit fourth-order polynomial with
+uniform fifth-order residual. The actual unnormalized variance
+on compact logarithmic parameter ranges also has the exact
+fourth polynomial and explicit fifth-order remainder. Both final
+variance endpoints were strictly independently replayed on
+the exact source and printed only standard axioms. A separately
+imported squared-moment helper has author strict verification
+but not a fresh independent replay; the direct actual variance
+proof identifies the squared moment inline. See the package
+verification scope. The absolute globally optimized fourth
+coefficient remains a separate limit theorem.

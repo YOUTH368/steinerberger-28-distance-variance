@@ -102,3 +102,14 @@ centroid ball B and missing fraction δ, δ<1 and the variance excess is
 at least V(B) times 4δ² for δ≤1/2, or δ/(1−δ) for δ>1/2.
 All four new source modules independently strictly replayed. The
 profile is not asserted sharp in the convex class.
+
+[Complete fourth-order abstract angular–radial model](steinerberger-28-abstract-quartic-model/README.md):
+strict independent verification of the fourth-order mean, second
+moment, normalized variance and radius-rescaled variance polynomials
+with explicit fifth-order residuals, under the stated exact angular
+moments, factorial radial moments and integrability hypotheses.
+Includes the fixed-root coefficient and scalar radial laws through
+the solid-ball endpoint. Actual geometric identification of this
+full fourth-order kernel law remains separate; the absolute fourth
+coefficient of the actual global optimum is not asserted by this
+package.

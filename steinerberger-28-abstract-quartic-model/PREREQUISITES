@@ -1,0 +1,10 @@
+steinerberger-28-angular-cubic-actual/Octic.lean
+steinerberger-28-angular-cubic-actual/AngularCubic.lean
+steinerberger-28-angular-cubic-actual/ShellHighDimScalar.lean
+steinerberger-28-angular-quartic-ingredients/ShellFourthCoefficientAlgebra.lean
+steinerberger-28-angular-quartic-ingredients/ShellFourthCoefficientBounds.lean
+steinerberger-28-angular-quartic-ingredients/ShellFourthMeanGeneric.lean
+steinerberger-28-angular-quartic-ingredients/ShellFourthRadialTaylor.lean
+steinerberger-28-angular-quartic-ingredients/ExpNegQuarticIntegral.lean
+steinerberger-28-angular-quartic-ingredients/ShellFourthVarianceErrorTransfer.lean
+steinerberger-28-angular-quartic-ingredients/AngularQuarticMoments.lean

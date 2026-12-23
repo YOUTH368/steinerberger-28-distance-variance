@@ -266,3 +266,10 @@ restricted to an externally supplied minimizing sequence. Separate
 source-first exact independent Lean replay passed with the
 standard axioms; the direct arbitrary-volume remainder wrapper
 remains separate.
+
+[Actual annulus perturbation upper bound for pair-distance variance](steinerberger-28-annulus-variance-upper/README.md):
+under the stated centered equal-volume annulus sandwich and
+δ≤h/4, the actual variance excess is bounded in absolute value
+by 56hδ. This verified estimate supports the symmetric cap-shaving
+sharpness construction for the Hausdorff exponent; the complete
+cap witness remains separate.

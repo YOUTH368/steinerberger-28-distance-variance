@@ -1,9 +1,6 @@
-# Actual shell fourth-order variance — author-verified candidate
+# Actual shell fourth-order variance
 
-**Not a release:** both local exact sources have passed strict author
-compilation, with independent exact replay still pending. All printed
-endpoint axioms were only propext, Classical.choice and Quot.sound.
-Do not present the combined candidate as independently verified.
+**Actual variance endpoints independently strictly verified.** The direct module has both author and independent strict passes, with only standard axioms. The separately imported S4 helper is author-checked only, as documented below; no independent replay claim is made for that helper.
 
 The actual Euclidean shell model uses \(d=n+1\ge3\),
 \(t=1/d\), \(u\ge0\), outer radius \(R\), and logarithmic radial moments

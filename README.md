@@ -124,3 +124,13 @@ identification with the abstract mean model. Author and
 separate independent exact strict replays pass. This theorem
 does not by itself give the actual full variance fourth-order
 expansion or the absolute global optimum coefficient.
+
+[Stronger actual three-dimensional angular convex variance profile](steinerberger-28-convex-angular-profile-dim3/README.md):
+for arbitrary finite positive-volume convex K and its equal-volume
+centroid ball B, δ<1 and the variance deficit is at least
+V(B) times the larger of 20δ²/9 and (1−δ)^(−2/3)−1
+when δ≥3/5 (otherwise use the quadratic term). Includes the
+actual all-dimensional normalized star-body second moment
+profile and general convex variance transport conditional on
+the unit-ball comparison criterion. No sharpness claim, no
+new unconditional high-dimensional variance wrapper claimed here.

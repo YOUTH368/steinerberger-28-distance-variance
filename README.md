@@ -202,3 +202,10 @@ relative missing volume δ and Hausdorff distance H, sufficiently
 small δ implies H≤32r δ^(2/(d+1)). Actual Haar cylinder argument,
 arbitrary center and scale. This is a supporting geometric estimate,
 not a claim of novelty or optimality of the classical geometric order.
+
+[Improved actual low-dimensional local Hausdorff variance stability](steinerberger-28-convex-variance-hausdorff-low-dim/README.md):
+in d=2,3, sufficiently small variance excess forces the Hausdorff error
+to have a power bound of exponent 1/(d+1), improving the previous
+elementary exponent 1/(2d). Actual same-volume centroid ball, explicit
+deficit and directly variance-based triggers. Both native dimensions
+are independently strict Lean verified; no isolated geometry novelty claim.

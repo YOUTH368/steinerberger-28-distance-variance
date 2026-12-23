@@ -11,3 +11,30 @@ New geometry files construct inner missing and outer protrusion balls, compare a
 All six new sources passed strict author and independently fresh neutral Lean 4.33.1 replay with standard axioms only (propext, Classical.choice, Quot.sound). The four new actual Hausdorff geometry modules were independently rebuilt; the generic criterion coupling (SHA e45efd6e711504796d7dcd29919afb5383511407847821a100f94ac9a06899f8) and the native low-dimensional wrapper were also freshly independently rebuilt with those exact new modules and the previously independently verified angular and d2/d3 comparison modules. No new author import caches were reused. This is not a claim of a fresh cold build of all 38 sources; old modules are exact previously verified sources.
 
 Mathlib pinned 0df444a360eaa60ab8c11dca51a86af692955474. Prepare with lake update and lake exe cache get; run ./replay.sh verifying exact closure and compiling in a fresh temporary directory.
+
+## Improved local exponent and direct small-variance trigger
+
+With the same actual centroid ball, H, δ and variance, let
+C_d=4(d+2)/d². For d=2 and d=3 the following stronger local bounds hold:
+
+    δ² < 64^{−(d+1)} ⇒ V(K)−V(B) ≥ V(B) C_d (H/(32r))^{d+1}.
+
+The small variance excess itself can trigger the conclusion:
+
+    V(K)−V(B) < V(B) C_d 64^{−(d+1)}
+        ⇒ V(K)−V(B) ≥ V(B) C_d (H/(32r))^{d+1}.
+
+The latter requires no separate deficit test. This improves the
+earlier elementary exponent 2d to d+1 for sufficiently small excess,
+without asserting an optimal variance exponent or constants.
+The underlying Hausdorff-versus-volume geometric order has
+prior literature; it is not presented as an original geometric theorem.
+
+Four actual native endpoints (dimension 2/3, deficit/variance trigger)
+are in [ConvexVarianceHausdorffCylinderLowDimWithSmallGap.lean](ConvexVarianceHausdorffCylinderLowDimWithSmallGap.lean),
+exact SHA-256 0ecd044160ae0fe99874a36ab3a4633b3fed0954540cfefd2ff1d4177cf4ddee.
+All new source modules passed strict author and separate independent
+exact-source replay with standard axioms only, including the generic
+variance criterion and small-gap trigger as well as both native wrappers.
+Exact previously independently checked prerequisite artifacts were reused;
+the complete source closure and cold rebuild instructions are supplied.

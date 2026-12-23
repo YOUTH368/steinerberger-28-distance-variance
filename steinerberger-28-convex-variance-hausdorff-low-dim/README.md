@@ -38,3 +38,28 @@ exact-source replay with standard axioms only, including the generic
 variance criterion and small-gap trigger as well as both native wrappers.
 Exact previously independently checked prerequisite artifacts were reused;
 the complete source closure and cold rebuild instructions are supplied.
+
+## Global radius bound from actual pair-distance variance
+
+For arbitrary positive finite-volume convex K in dimension d=2 or 3,
+write B(a,r) for its equal-volume centroid ball, V_K,V_B for actual
+pair-distance variances. Every x∈closure K and 0<t<1 satisfies
+
+    V_B (1−t)^d t² ‖x−a‖² ≤ V_K [d/(d+2)] r².
+
+An explicit consequence is
+
+    V_B ‖x−a‖² ≤ 8 d² V_K [d/(d+2)] r².
+
+There is no small-deficit or small-variance-gap assumption. These
+are supporting global radius/coercivity inequalities and the
+constant is not asserted to be optimal. The homothetic subbody
+moment argument is elementary convex geometry; no isolated
+geometric novelty is claimed.
+Four unconditional actual native endpoints are in
+[ConvexRadiusVarianceLowNative.lean](ConvexRadiusVarianceLowNative.lean),
+exact SHA-256 7ebc1dc7cbcb017bb9e84c93cf21d8250443e1a7974afc2a78548e4b0f3f6367.
+All four new modules passed strict author and independently fresh
+exact-source replay, standard axioms only. Prior exact independently
+checked geometry and low-dimensional comparison artifacts were reused;
+the ordered complete source replay is supplied.

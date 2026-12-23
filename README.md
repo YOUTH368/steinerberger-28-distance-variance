@@ -226,3 +226,17 @@ The joined source eliminates the prior author-only S4 split import.
 The direct arbitrary-volume global Borel infimum wrapper remains
 separate; distinguish this exact shell sequence limit from that
 additional formal endpoint.
+
+[Global convex centroid-radius control](steinerberger-28-convex-radius-moment/README.md):
+a homothetic subbody and its actual Haar centroid give
+(1−t)^d t² ‖x−a‖²≤m for every x∈K, 0<t<1, where m is
+the centered second moment; hence ‖x−a‖²≤8d²m.
+No small-deficit condition; the isolated geometric estimate is
+supporting material, not a novelty or optimality claim.
+
+[Actual low-dimensional global variance-radius bound](steinerberger-28-convex-variance-hausdorff-low-dim/README.md):
+in d=2,3, no small-deficit condition is needed for the
+multiplicative centered radius estimate
+V(B) ‖x−a‖² ≤ 8d² V(K) [d/(d+2)]r².
+Exact native endpoints independently verified. Supporting
+geometry and constants are not claimed optimal.

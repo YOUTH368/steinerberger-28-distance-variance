@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 # Steinerberger §28: sharp fixed-volume distance variance
 
-The [original problem](https://faculty.washington.edu/steinerb/openproblems.pdf#page=30) asks how to minimize the variance of the Euclidean distance between two independent uniform points in a region of prescribed volume. For every positive integer dimension d and every positive finite volume v, the minimum is attained and every minimizing region agrees with one fixed shape up to translation and sets of Lebesgue measure zero. The minimum has the scaling form `c_d v^(2/d)`. Borel competitors are unrestricted in shape or boundedness. A competitor with an infinite second moment of the pair distance has extended variance ∞.
+The original problem in Stefan Steinerberger, [*Some Open Problems*, March 31, 2026, §28 “Geometric Probability,” printed p. 30](https://faculty.washington.edu/steinerb/openproblems.pdf#page=30), asks how to minimize the variance of the Euclidean distance between two independent uniform points in a region of prescribed volume. For every positive integer dimension d and every positive finite volume v, the minimum is attained and every minimizing region agrees with one fixed shape up to translation and sets of Lebesgue measure zero. The minimum has the scaling form `c_d v^(2/d)`. Borel competitors are unrestricted in shape or boundedness. A competitor with an infinite second moment of the pair distance has extended variance ∞.
 
 | Dimensions | Unique optimal shape, up to translation and null sets | Exact Lean proof and sharp value |
 | --- | --- | --- |

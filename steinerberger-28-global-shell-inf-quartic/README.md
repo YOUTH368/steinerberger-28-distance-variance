@@ -12,7 +12,7 @@ Strict author exact source
 passed strict Lean 4.33.1 exit0 at 2026-12-23 17:49 Beijing time, only
 standard axioms. Named artifact SHA-256
 ac8f0a052fa4208deb7346d73f51532867e5ffa0b525cb7a6a3b78fdd7200fc5.
-Independent exact replay attempted at 17:50–17:57 Beijing time with cap450s; timeout exit124 without diagnostics or a named compiled artifact. This is not an independent proof pass or mathematical counterexample. Independent strict replay remains required before release. Imports the prior dual source ShellFourthActualAbsoluteJoined
+A first independent attempt on 2026-12-23 at 17:50–17:57 Beijing time timed out. A subsequent separate independent exact-source strict replay passed (exit 0) at 18:14:50 Beijing time (10:14:50 UTC), with only propext, Classical.choice, and Quot.sound at the final checkpoint. The named compiled artifact was byte-identical to the author artifact above. The replay audited the exact 88-source dependency map and reused previously independently verified prerequisite artifacts; this was not a fresh cold build of the entire closure. Imports the prior dual source ShellFourthActualAbsoluteJoined
 and the exact prior actual Borel attainment and third root coefficient
 identity. No unchecked S4 split dependency.
 

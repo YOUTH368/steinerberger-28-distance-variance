@@ -1,0 +1,48 @@
+/- SPDX-License-Identifier: MIT -/
+import ConvexVarianceHausdorffCriterion
+import ConvexTwoShellVarianceProfileDimThreeActual
+import DimTwoActualPotentialFinalNarrow
+set_option warningAsError true
+noncomputable section
+open Set Metric MeasureTheory
+open scoped ENNReal
+namespace ConvexDistancePolar
+variable {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E]
+theorem actual_finrank_three_variance_hausdorff
+    (hd : Module.finrank ℝ E = 3)
+    (K : Set E) (hConv : Convex ℝ K)
+    (hvol : (volume : Measure E) K ≠ 0) (hfin : (volume : Measure E) K ≠ ∞) :
+    let a := ∫ x : E, x ∂normalizedVolume K
+    ∃ r : ℝ, 0 < r ∧
+      let B := closedBall a r
+      let δ := (volume : Measure E).real (B\K)/(volume : Measure E).real B
+      let d : ℝ := Module.finrank ℝ E
+      let H := Metric.hausdorffDist (closure K) B
+      let VB := VarianceCut.pairDistanceVariance (normalizedVolume B)
+      let VK := VarianceCut.pairDistanceVariance (normalizedVolume K)
+      (volume : Measure E) B = (volume : Measure E) K ∧ δ < 1 ∧
+        VB * angularPowerProfile (1+2/d) δ ≤ VK-VB ∧
+        (δ < ((1:ℝ)/10)^Module.finrank ℝ E →
+          VB*(4*(d+2)/d^2*(H/(10*r))^(2*Module.finrank ℝ E)) ≤ VK-VB) := by
+  exact convex_variance_hausdorff_of_unitBallMoment (by omega) (actual_finrank_three_unitBall_comparison hd) K hConv hvol hfin
+#print axioms actual_finrank_three_variance_hausdorff
+theorem actual_finrank_two_variance_hausdorff
+    (hd : Module.finrank ℝ E = 2)
+    (K : Set E) (hConv : Convex ℝ K)
+    (hvol : (volume : Measure E) K ≠ 0) (hfin : (volume : Measure E) K ≠ ∞) :
+    let a := ∫ x : E, x ∂normalizedVolume K
+    ∃ r : ℝ, 0 < r ∧
+      let B := closedBall a r
+      let δ := (volume : Measure E).real (B\K)/(volume : Measure E).real B
+      let d : ℝ := Module.finrank ℝ E
+      let H := Metric.hausdorffDist (closure K) B
+      let VB := VarianceCut.pairDistanceVariance (normalizedVolume B)
+      let VK := VarianceCut.pairDistanceVariance (normalizedVolume K)
+      (volume : Measure E) B = (volume : Measure E) K ∧ δ < 1 ∧
+        VB * angularPowerProfile (1+2/d) δ ≤ VK-VB ∧
+        (δ < ((1:ℝ)/10)^Module.finrank ℝ E →
+          VB*(4*(d+2)/d^2*(H/(10*r))^(2*Module.finrank ℝ E)) ≤ VK-VB) := by
+  exact convex_variance_hausdorff_of_unitBallMoment (by omega) (actual_finrank_two_unitBall_comparison hd) K hConv hvol hfin
+#print axioms actual_finrank_two_variance_hausdorff
+end ConvexDistancePolar

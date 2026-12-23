@@ -176,3 +176,22 @@ but not a fresh independent replay; the direct actual variance
 proof identifies the squared moment inline. See the package
 verification scope. The absolute globally optimized fourth
 coefficient remains a separate limit theorem.
+
+[Rigorously enclosed scalar coefficient expressions](steinerberger-28-quartic-coefficient-interval/README.md):
+at the positive solution of r coth(r)=3/2, the explicit scalar
+expressions for the second, third, and proposed optimized
+fourth coefficients lie in (0.135,0.139), (−0.912,−0.895),
+and (−1.43,−1.34), respectively. These are rigorous intervals
+for closed scalar formulas, not a verification of the actual
+absolute global fourth-order limit.
+
+[Actual convex variance and Hausdorff stability in dimensions two
+and three](steinerberger-28-convex-variance-hausdorff-low-dim/README.md):
+for finite positive-volume convex K, actual equal-volume
+centroid ball B of radius r, and missing fraction δ<10^(−d),
+the variance gap is at least V(B)·4(d+2)/d²·(H/(10r))^(2d),
+where H is the Hausdorff distance of closure K from B. Native
+d=2 and d=3 endpoints independently strictly verified.
+The new result is the coupling to actual variance, not a
+sharpness or novelty claim for the underlying elementary
+geometric distance estimate.

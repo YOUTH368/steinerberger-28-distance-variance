@@ -286,3 +286,9 @@ native stability inequality in d=2,3. No optimal constant claim.
 for every 0<p<d+3 and c,η>0 there are actual convex same-volume
 zero-centroid witnesses with 0<H<η, G²<η and G²<cH^p. Dual
 strict exact-source verification; no optimal prefactor claim.
+
+[Pure fifth-order angular estimate and coefficient algebra](steinerberger-28-fifth-order-ingredients/README.md):
+abstract symmetric moment-law remainder through degree ten, Homogeneous
+fifth kernel and exact fixed-shell coefficient algebra, both strict
+independently replayed. No actual fifth-order radial, mean-distance,
+variance or optimizing-shell asymptotic is yet claimed.

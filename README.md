@@ -113,3 +113,14 @@ the solid-ball endpoint. Actual geometric identification of this
 full fourth-order kernel law remains separate; the absolute fourth
 coefficient of the actual global optimum is not asserted by this
 package.
+
+[Actual fourth-order shell mean-distance expansion](steinerberger-28-actual-quartic-mean/README.md):
+for the genuine uniform Euclidean shell (including the solid
+ball endpoint), in every dimension d≥3, the normalized mean
+E‖X−Y‖/(√2 R) has the complete quartic polynomial and uniform
+absolute residual at most 1,891,960/d⁵. This includes the
+actual tenth angular moment and the actual angular-radial law
+identification with the abstract mean model. Author and
+separate independent exact strict replays pass. This theorem
+does not by itself give the actual full variance fourth-order
+expansion or the absolute global optimum coefficient.

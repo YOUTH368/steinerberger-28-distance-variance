@@ -95,3 +95,10 @@ Imported without changing the Lean sources from [the public staging revision](ht
 [Exact sharp radial second-moment deficit profile](steinerberger-28-convex-profile/README.md): full equal-volume two-shell exchange bound and attaining measurable witness for each missing fraction, all positive dimensions. This is not convex variance sharpness. Includes scalar quartic refinement.
 
 [Actual quantitative centroid-ball stability in dimension three](steinerberger-28-convex-stability-dim3/README.md): for positive finite-volume convex K, V(K)−V(B)≥(10/9)V(B)δ², without extra measurable-set or analytic-comparison hypotheses. Standalone narrow replay.
+
+[Actual planar angular convex variance profile](steinerberger-28-planar-angular-profile/README.md):
+for every finite positive-volume convex planar set K, with equal-volume
+centroid ball B and missing fraction δ, δ<1 and the variance excess is
+at least V(B) times 4δ² for δ≤1/2, or δ/(1−δ) for δ>1/2.
+All four new source modules independently strictly replayed. The
+profile is not asserted sharp in the convex class.

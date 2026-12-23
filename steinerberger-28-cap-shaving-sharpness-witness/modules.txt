@@ -12,3 +12,4 @@ EqualMassKernelEnergy
 DistanceEnergySupport
 ConvexAnnulusVarianceUpper
 CapShavingSharpnessWitness
+CapShavingExponentOptimal

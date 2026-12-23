@@ -281,3 +281,8 @@ closed convex body has H∈[h/2,h] and squared actual variance gap
 strict checked. This rules out improved local Hausdorff exponent
 above 2/(d+3) by the paper deduction; it matches the verified
 native stability inequality in d=2,3. No optimal constant claim.
+
+[Direct Lean impossibility of a better local Hausdorff exponent](steinerberger-28-cap-shaving-sharpness-witness/CapShavingExponentOptimal.lean):
+for every 0<p<d+3 and c,η>0 there are actual convex same-volume
+zero-centroid witnesses with 0<H<η, G²<η and G²<cH^p. Dual
+strict exact-source verification; no optimal prefactor claim.

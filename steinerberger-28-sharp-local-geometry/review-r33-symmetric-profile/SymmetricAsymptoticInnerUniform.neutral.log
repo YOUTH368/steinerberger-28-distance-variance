@@ -1,0 +1,3 @@
+'SharpMomentGeometry.symmetric_asymptotic_optimal_outward_axis_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,3 @@
+'SharpMomentGeometry.symmetric_radial_level_projective_angular_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

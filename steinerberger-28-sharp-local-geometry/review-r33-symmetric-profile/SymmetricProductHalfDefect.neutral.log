@@ -1,0 +1,2 @@
+'OutwardTopGraph.symmetric_product_positive_half_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.vertical_segment_in_positive_diff' depends on axioms: [propext, Classical.choice, Quot.sound]

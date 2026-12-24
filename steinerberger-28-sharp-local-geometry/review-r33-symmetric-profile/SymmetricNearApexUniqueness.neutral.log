@@ -1,0 +1,3 @@
+'SharpMomentGeometry.symmetric_asymptotic_optimal_near_apex_projective_little_o' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,3 @@
+'SharpMomentGeometry.symmetric_asymptotic_optimal_actual_radial_top_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

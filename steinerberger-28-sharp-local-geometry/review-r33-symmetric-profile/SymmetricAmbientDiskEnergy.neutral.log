@@ -1,0 +1,1 @@
+'OutwardTopGraph.actual_symmetric_axis_disk_energy_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

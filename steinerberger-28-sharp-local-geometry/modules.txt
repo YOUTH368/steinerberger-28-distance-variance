@@ -31,3 +31,6 @@ SharpRadialPotentialSlope
 SharpVariancePotentialExchange
 SharpBallPotentialDerivative
 SharpVarianceLocalNative
+OutwardProductDefectLower
+SharpVarianceLocalHausdorff
+SharpVarianceLocalLeadingFactor

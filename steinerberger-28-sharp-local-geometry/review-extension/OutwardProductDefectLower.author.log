@@ -1,0 +1,3 @@
+'OutwardTopGraph.horizontal_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.horizontal_physical_slice_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.product_defect_ge_horizontal_profile' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -334,3 +334,6 @@ coefficient remain separate tasks.
 
 [Uniform inward branch and actual outward slices](steinerberger-28-sharp-local-geometry/README.md):
 the inward geometric lower is uniform over directions; the candidate scalar cone coefficient is strictly below the inward coefficient. New actual compact convex top-fiber geometry, physical slice lower, and derivative existence for the actual ball distance potential also independently strict Lean verified. Full outward integrated optimization and the exact optimal variance coefficient remain separate.
+
+
+[Actual product Haar outward integration and native local variance conversion](steinerberger-28-sharp-local-geometry/SharpVarianceLocalLeadingFactor.lean): the actual Hausdorff hypothesis implies a moment-defect lower factor 2−2 M_B I−γ for every γ>0, where I is the true ball boundary derivative. Outward physical slice Fubini also formalized. Numerical derivative evaluation and the full optimal coefficient remain open in Lean.

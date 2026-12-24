@@ -138,3 +138,7 @@ SharpApexDirectionBound
 SharpBoundedApexDirectionUniqueness
 SharpApexDirectionUniqueness
 SharpApexMomentLocalization
+SharpApexDefectTest
+SharpAsymptoticDefectAtom
+SharpLocalizedContinuousTest
+SharpContinuousDefectAtom

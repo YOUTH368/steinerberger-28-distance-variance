@@ -388,3 +388,6 @@ the inward geometric lower is uniform over directions; the candidate scalar cone
 
 
 **[Complete asymptotic apex-direction uniqueness](steinerberger-28-sharp-local-geometry/SharpApexDirectionUniqueness.lean)**: any pair of actual attaining outward axes is o(√H) apart, uniformly over all axes for every asymptotically optimal convex family. [Sharp moment localization](steinerberger-28-sharp-local-geometry/SharpApexMomentLocalization.lean) shows the leading defect is exhausted by the actual radius-4√H apex patch. All new exact endpoints independently strictly verified.
+
+
+[Actual weighted radial defect point-mass concentration](steinerberger-28-sharp-local-geometry/SharpAsymptoticDefectAtom.lean) for moving attaining axes, uniformly bounded Lipschitz tests; also [every continuous test when the axes converge](steinerberger-28-sharp-local-geometry/SharpContinuousDefectAtom.lean). Exact independent strict Lean PASS.

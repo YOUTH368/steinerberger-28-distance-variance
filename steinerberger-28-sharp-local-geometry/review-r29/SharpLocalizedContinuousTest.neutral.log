@@ -1,0 +1,2 @@
+'SharpMomentGeometry.radialDefectTest_general_constant_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.radialDefectTest_one_eq_moment' depends on axioms: [propext, Classical.choice, Quot.sound]

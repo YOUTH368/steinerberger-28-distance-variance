@@ -1,0 +1,3 @@
+'OutwardVerticalDefect.integral_abs_sub_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardVerticalDefect.scaled_slice_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardVerticalDefect.physical_slice_eq_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'ConvexDistancePolar.distanceKernel_boundary_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.actual_unitBall_radial_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.actual_unitBall_radial_derivative_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit=0

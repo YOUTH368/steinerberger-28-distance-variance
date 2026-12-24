@@ -1,0 +1,3 @@
+'OutwardVerticalDefect.sphere_scaled_height_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardVerticalDefect.scaled_sphere_slice_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardVerticalDefect.physical_sphere_slice_error' depends on axioms: [propext, Classical.choice, Quot.sound]

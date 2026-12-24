@@ -1,0 +1,3 @@
+'OutwardTopGraph.vertical_between_zero_top_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.vertical_segment_in_symmetric_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.radial_physical_slice_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

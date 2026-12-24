@@ -1,0 +1,5 @@
+'InwardCapMoment.transverse_volume_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InwardCapMoment.capCoefficient_direction_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InwardCapMoment.capNormalizedDefect_direction_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InwardCapMoment.inward_branch_uniform_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InwardCapMoment.actual_inward_coefficient_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

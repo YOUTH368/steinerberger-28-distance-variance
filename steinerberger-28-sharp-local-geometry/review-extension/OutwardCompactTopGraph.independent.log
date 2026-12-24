@@ -1,0 +1,3 @@
+'OutwardTopGraph.top_concaveOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.top_sphere_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.radial_profile_data' depends on axioms: [propext, Classical.choice, Quot.sound]

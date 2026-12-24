@@ -330,3 +330,7 @@ raw leading radial coefficient under explicitly stated asymptotic witness
 conditions. Fifteen new modules passed strict author and independent exact
 replay. The outward-apex sharp witness and optimal actual variance
 coefficient remain separate tasks.
+
+
+[Uniform inward branch and actual outward slices](steinerberger-28-sharp-local-geometry/README.md):
+the inward geometric lower is uniform over directions; the candidate scalar cone coefficient is strictly below the inward coefficient. New actual compact convex top-fiber geometry, physical slice lower, and derivative existence for the actual ball distance potential also independently strict Lean verified. Full outward integrated optimization and the exact optimal variance coefficient remain separate.

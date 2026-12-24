@@ -1,0 +1,3 @@
+'InwardCapMoment.scalar_cone_cap_ratio_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InwardCapMoment.scalar_cone_cap_ratio_lt_three_quarters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InwardCapMoment.cone_vs_cap_coefficient_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -72,3 +72,10 @@ No unproved analytic premise is hidden in the cap limit.
 Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
 After lake update and lake exe cache get, run sh replay.sh.
 AI assistance was used; Lean MIT, proof prose CC BY 4.0. No priority claim.
+
+
+## Uniform inward branch, outward slices and variance conversion
+
+InwardCapUniformDirection proves the inward cap lower asymptotic uniformly over varying unit directions and competitors, by genuine isometry transport. InwardCapCoefficientGap proves the scalar candidate cone coefficient is strictly less than three quarters of the inward coefficient. OutwardCompactTopGraph constructs the attained concave physical top-fiber graph of an actual compact convex product body, with a sphere sandwich and uniform local profile bounds. OutwardTopSliceGeometry proves that each vertical segment between the sphere and the body lies in the symmetric difference and gives the scaled physical radial-defect integral lower bound; the integrated outward branch and sharp witness remain separate. SharpBallPotentialDerivative differentiates the actual unit-ball distance potential under the integral at a unit direction and proves the derivative nonnegative. SharpVarianceLocalNative proves a local actual variance-to-moment defect lower bound under explicit radial support and derivative hypotheses. The numerical closed formula for the derivative and full sharp variance coefficient are not yet formalized here.
+
+Ten new exact modules passed strict author and separately compiled source-first root review using only the standard axioms; two unchanged exact public prerequisites (IsometryTransportCore and NegativeTypeVarianceNarrow) added from prior all-d closure. The fresh replay reused only exact prior prerequisite artifacts, no new author artifacts. Logs in review-extension/. No claim that this is a cold replay of every dependency. AI assisted research; no claim of priority.

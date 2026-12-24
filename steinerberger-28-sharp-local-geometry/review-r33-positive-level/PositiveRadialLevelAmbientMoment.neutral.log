@@ -1,0 +1,7 @@
+'OutwardTopGraph.positive_radial_level_coefficient_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.positive_radial_level_coefficient_direction_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OutwardTopGraph.actual_positive_radial_level_patch_moment_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

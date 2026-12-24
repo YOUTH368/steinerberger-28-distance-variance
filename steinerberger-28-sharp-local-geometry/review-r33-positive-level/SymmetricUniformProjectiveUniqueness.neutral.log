@@ -1,0 +1,6 @@
+'SharpMomentGeometry.symmetric_asymptotic_optimal_near_apex_projective_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_exact_apex_projective_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

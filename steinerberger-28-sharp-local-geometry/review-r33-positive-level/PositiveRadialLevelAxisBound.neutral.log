@@ -1,0 +1,6 @@
+'SharpMomentGeometry.asymptotic_optimal_positive_radial_axis_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_positive_radial_projective_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

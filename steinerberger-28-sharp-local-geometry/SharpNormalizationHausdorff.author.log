@@ -1,0 +1,5 @@
+'SharpVolumeNormalization.smallPower_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpVolumeNormalization.smallPower_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.affinePreimage_hausdorff_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.actual_haar_normalization_hausdorff_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

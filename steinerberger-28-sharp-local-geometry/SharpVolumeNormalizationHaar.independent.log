@@ -1,0 +1,3 @@
+'ConvexDistancePolar.secondMoment_about_centroid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.affineHaar_secondMoment_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.actual_haar_moment_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]

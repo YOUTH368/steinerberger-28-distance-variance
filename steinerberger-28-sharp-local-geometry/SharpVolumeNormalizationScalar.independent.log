@@ -1,0 +1,2 @@
+'SharpVolumeNormalization.volumeMoment_deriv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpVolumeNormalization.normalizedMoment_error' depends on axioms: [propext, Classical.choice, Quot.sound]

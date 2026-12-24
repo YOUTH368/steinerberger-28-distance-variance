@@ -318,3 +318,15 @@ exact weighted quadratic excess controls squared profile deviation and the
 attaining affine profile is unique on the closed unit interval. Strict
 independent exact-source replay passed with standard axioms. This is the
 scalar component of, not the final proof of, the geometric local coefficient.
+
+
+**[Native sharp local geometry: inward cap and affine normalization](steinerberger-28-sharp-local-geometry/README.md)**:
+exact actual ambient Haar radial-defect asymptotic for an inward cap with
+coefficient 2^((d+5)/2)ω_(d−1)/((d+1)(d+3)ω_d), and the matching
+moment-defect lower bound for any equal-volume convex competitor cut by
+the opposite halfspace. Also genuine equal-volume centroid normalization,
+quadratic moment error, actual Hausdorff control and preservation of the
+raw leading radial coefficient under explicitly stated asymptotic witness
+conditions. Fifteen new modules passed strict author and independent exact
+replay. The outward-apex sharp witness and optimal actual variance
+coefficient remain separate tasks.

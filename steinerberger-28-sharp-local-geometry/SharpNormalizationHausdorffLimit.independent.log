@@ -1,0 +1,5 @@
+'ConvexDistancePolar.hausdorffDist_reference_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.actual_haar_normalization_reference_hausdorff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpVolumeNormalization.normalizedHausdorff_ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

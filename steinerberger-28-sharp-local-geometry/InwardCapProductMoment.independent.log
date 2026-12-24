@@ -1,0 +1,1 @@
+'InwardCapMoment.product_cap_weighted_moment' depends on axioms: [propext, Classical.choice, Quot.sound]

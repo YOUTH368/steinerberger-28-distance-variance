@@ -1,0 +1,5 @@
+'InwardCapMoment.unit_rpow_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InwardCapMoment.unit_scaled_rpow_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InwardCapMoment.scaledIntegral_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InwardCapMoment.scaledIntegral_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InwardCapMoment.inward_cap_dimension_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]

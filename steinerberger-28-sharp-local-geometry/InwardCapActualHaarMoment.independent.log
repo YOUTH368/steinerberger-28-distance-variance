@@ -1,0 +1,5 @@
+'InwardCapMoment.exists_cap_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InwardCapMoment.closed_cap_weighted_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InwardCapMoment.axial_plane_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InwardCapMoment.inward_caps_ae_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InwardCapMoment.open_cap_weighted_moment' depends on axioms: [propext, Classical.choice, Quot.sound]

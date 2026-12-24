@@ -1,0 +1,3 @@
+'SharpVolumeNormalization.normalizedDefect_scaled_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpVolumeNormalization.normalizedDefect_preserves_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

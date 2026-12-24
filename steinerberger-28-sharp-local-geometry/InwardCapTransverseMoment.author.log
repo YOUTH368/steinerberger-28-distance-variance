@@ -1,0 +1,2 @@
+'InwardCapMoment.transverse_weighted_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InwardCapMoment.transverse_weighted_sqrt_ball' depends on axioms: [propext, Classical.choice, Quot.sound]

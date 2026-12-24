@@ -391,3 +391,6 @@ the inward geometric lower is uniform over directions; the candidate scalar cone
 
 
 [Actual weighted radial defect point-mass concentration](steinerberger-28-sharp-local-geometry/SharpAsymptoticDefectAtom.lean) for moving attaining axes, uniformly bounded Lipschitz tests; also [every continuous test when the axes converge](steinerberger-28-sharp-local-geometry/SharpContinuousDefectAtom.lean). Exact independent strict Lean PASS.
+
+
+**[Near-attaining apex-direction rigidity](steinerberger-28-sharp-local-geometry/SharpNearApexDirectionUniqueness.lean).** For all dimensions d≥2 and arbitrary asymptotically optimal admissible convex families, any actual point whose normalized outward height differs from the maximum by o(H) has direction within o(√H) of every genuine attaining outward axis. This strengthens exact-apex uniqueness to all near-attaining points. Eight exact source modules independently strictly verified; [scope and replay](steinerberger-28-sharp-local-geometry/review-r30/README.md).

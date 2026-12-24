@@ -1,0 +1,38 @@
+OutwardNearApexCylinder
+exit=0
+'OutwardTopGraph.near_apex_cylinder_subset_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.near_apex_cylinder_radial_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OutwardNearApexCylinderMoment
+exit=0
+'OutwardTopGraph.near_apex_product_patch_moment_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OutwardNearApexAmbientMoment
+exit=0
+'OutwardTopGraph.near_apex_coefficient_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.near_apex_coefficient_direction_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.actual_near_apex_patch_moment_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OutwardNearApexScalarGap
+exit=0
+'OutwardTopGraph.near_second_apex_scalar_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SharpNearApexDirectionBound
+exit=0
+'SharpMomentGeometry.asymptotic_optimal_near_apex_axis_separation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+OutwardNearApexCoordinates
+exit=0
+'OutwardTopGraph.near_second_apex_scaled_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OutwardNearApexActualGap
+exit=0
+'OutwardTopGraph.near_second_apex_actual_profile_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SharpNearApexDirectionUniqueness
+exit=0
+'SharpMomentGeometry.asymptotic_optimal_near_apex_directions_little_o' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

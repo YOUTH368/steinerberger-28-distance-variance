@@ -343,3 +343,6 @@ the inward geometric lower is uniform over directions; the candidate scalar cone
 
 
 **[Sharp actual outward-apex radial moment lower](steinerberger-28-sharp-local-geometry/OutwardActualSharpMomentLower.lean)**: genuine equal-volume compact convex body with actual outward apex and ball sandwich satisfies the calibrated sharp leading radial defect bound with explicit O(h) normalized remainder. Physical Haar polar integration and angular calibration are formalized. Also [matching actual variance conversion](steinerberger-28-sharp-local-geometry/SharpVarianceWitnessLimitNative.lean) yields the two-sided leading factor from any witness family with the stated moment and mismatch rates. The explicit geometric matching witness and full unconditional sharp coefficient remain separate.
+
+
+**[All-convex uniform local radial-moment candidate coefficient lower](steinerberger-28-sharp-local-geometry/SharpAllConvexMomentLower.lean)**: for every dimension d≥2, all sufficiently Hausdorff-close arbitrary convex equal-volume bodies satisfy the candidate sharp leading radial-moment lower up to any positive loss. Both inward/outward cases and actual Hausdorff geometry proved. The exact geometric matching upper and final sharp variance coefficient remain separate. Actual boundary derivative is also identified with (d+1)/(2d) times the boundary ball potential.

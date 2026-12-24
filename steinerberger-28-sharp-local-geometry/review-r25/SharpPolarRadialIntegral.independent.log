@@ -1,0 +1,1 @@
+'SharpVarianceLocal.polar_radial_power_integral' depends on axioms: [propext, Classical.choice, Quot.sound]

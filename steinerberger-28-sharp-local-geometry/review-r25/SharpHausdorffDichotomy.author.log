@@ -1,0 +1,4 @@
+'SharpMomentGeometry.projection_support_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.compact_convex_hausdorff_annulus_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

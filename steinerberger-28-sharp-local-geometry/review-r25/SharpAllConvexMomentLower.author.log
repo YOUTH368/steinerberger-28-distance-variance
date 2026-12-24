@@ -1,0 +1,6 @@
+'SharpMomentGeometry.outward_coefficient_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.outward_coefficient_direction_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.outward_error_direction_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.all_convex_sharp_moment_lower_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -49,3 +49,8 @@ SharpVarianceLocalTwoSided
 SharpVarianceTwoSidedNative
 SharpVarianceWitnessLimitScalar
 SharpVarianceWitnessLimitNative
+SharpHausdorffDichotomy
+SharpAllConvexMomentLower
+SharpPolarRadialIntegral
+SharpTangentBallMoment
+SharpBoundaryDerivativeValue

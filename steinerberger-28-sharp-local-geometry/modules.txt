@@ -201,3 +201,5 @@ PositiveRadialLevelAmbientMoment
 PositiveRadialLevelAxisBound
 SymmetricAngularUpper
 PositiveAngularUpper
+SymmetricProjectedInner
+SymmetricProjectedDisk

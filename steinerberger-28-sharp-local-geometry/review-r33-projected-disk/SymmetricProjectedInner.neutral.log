@@ -1,0 +1,3 @@
+'SharpMomentGeometry.symmetric_radial_level_projected_inner_approximation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

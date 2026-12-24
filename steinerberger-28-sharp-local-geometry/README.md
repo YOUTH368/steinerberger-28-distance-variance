@@ -161,3 +161,6 @@ All five exact new sources freshly replayed independently, standard axioms only.
 [SharpRealBallRadialMoment.lean](SharpRealBallRadialMoment.lean) verifies the classical unit-ball mean radial power d/(d+q) for d>0 and every real q>0, supporting the explicit radial-power corollary. This classical identity is not a new originality claim. Exact SHA-256 58d789d96cb61bacc486d4b51842ed31c9b28bac4afc2ec9cbf1db60fea39dc7.
 
 Seven exact new modules passed independent delta replay, standard axioms only; cumulative R27 addition 24 modules, total 127 project modules. See [verification](review-r27/README.md).
+
+
+[SharpFullProfileEndpoint.lean](SharpFullProfileEndpoint.lean) adds unconditional actual outward-axis selection, every fixed bounded disk, and exact cone/paraboloid matching at U. Source SHA-256 001c3f83c490057a3ea6279c4627343e57c9873aa5082e55fc01297defd5396e; strict independent delta PASS.

@@ -126,3 +126,4 @@ SharpLipschitzAnnulusLower
 OutwardSphereProfileLipschitz
 SharpAsymptoticFullProfile
 SharpRealBallRadialMoment
+SharpFullProfileEndpoint

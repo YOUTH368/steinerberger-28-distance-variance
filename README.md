@@ -376,3 +376,6 @@ the inward geometric lower is uniform over directions; the candidate scalar cone
 
 
 [Full locally uniform blow-up rigidity](steinerberger-28-sharp-local-geometry/SharpAsymptoticFullProfile.lean): actual normalized upper graphs of asymptotically optimal convex families converge uniformly on every fixed bounded transverse disk to a calibrated cone inside U and spherical paraboloid outside U. Also verified [classical real-power ball moment](steinerberger-28-sharp-local-geometry/SharpRealBallRadialMoment.lean). Independent strict Lean delta PASS.
+
+
+[Full profile endpoint](steinerberger-28-sharp-local-geometry/SharpFullProfileEndpoint.lean): actual attaining axes constructed and local convergence quantified on every fixed disk with explicit matching cone/paraboloid formula. Independently strict Lean verified.

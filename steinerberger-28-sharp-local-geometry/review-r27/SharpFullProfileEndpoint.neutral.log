@@ -1,0 +1,4 @@
+'OutwardTopGraph.calibrated_full_profile_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_full_profile_rigidity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

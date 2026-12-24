@@ -54,3 +54,6 @@ f60a5e354d6d2fd7caef91195e5b6fe081d91b506dbd7e80de851320ccd36da9  SharpAsymptoti
 ```
 
 [neutral-replay-fullprofile.log](neutral-replay-fullprofile.log) SHA-256 45e7dce28f696abf98cb8ad82c213ab66e2620fc8505c0965a1c03e5ebeb288e; [SharpRealBallRadialMoment.neutral.log](SharpRealBallRadialMoment.neutral.log) SHA-256 9792b04fb4c4fb9eca5325f028537247187564a96b5c66074372a8133c668b5f.
+
+
+Final unconditional axis-selection and matching-formula endpoint [SharpFullProfileEndpoint.lean](../SharpFullProfileEndpoint.lean) SHA-256 001c3f83c490057a3ea6279c4627343e57c9873aa5082e55fc01297defd5396e; [independent strict log](SharpFullProfileEndpoint.neutral.log), two standard axioms checkpoints. Total 128 project modules, 25 new R27 modules. Not a new all-128 cold replay.

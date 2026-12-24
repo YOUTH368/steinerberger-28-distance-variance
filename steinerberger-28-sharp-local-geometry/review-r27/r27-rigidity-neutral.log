@@ -1,0 +1,31 @@
+=== OutwardRadialResidual ===
+PASS
+'OutwardTopGraph.interval_weighted_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.radial_calibration_residual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== OutwardAngularResidual ===
+PASS
+'OutwardTopGraph.normalizedTopHeight_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.normalizedTopResidual_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.actual_angular_top_energy_residual_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== OutwardProductResidual ===
+PASS
+'OutwardTopGraph.actual_product_residual_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== OutwardCanonicalAxis ===
+PASS
+'OutwardTopGraph.canonicalAxisCoordinates_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.ambient_apex_transport_of_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== OutwardAmbientResidual ===
+PASS
+'OutwardTopGraph.axisTopResidual_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.actual_outward_sharp_moment_residual_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== SharpVarianceResidualUniform ===
+PASS
+'SharpMomentGeometry.unitVarianceConversionFactor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.uniform_outward_variance_residual_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.uniform_inward_variance_strict_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== SharpAsymptoticProfileRigidity ===
+PASS
+'SharpMomentGeometry.asymptotic_optimal_no_inward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_eventual_outward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_outward_axis_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_profile_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]

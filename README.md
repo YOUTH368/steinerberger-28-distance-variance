@@ -367,3 +367,6 @@ the inward geometric lower is uniform over directions; the candidate scalar cone
 
 
 [Full 103-module fresh project-source replay passed](steinerberger-28-sharp-local-geometry/review-r26/cold-replay/README.md): 103/103 successful, 294 printed standard-axiom checkpoints, source hashes unchanged. Separately verified independent new-module replays also pass.
+
+
+**[Sharp profile rigidity](steinerberger-28-sharp-local-geometry/SharpAsymptoticProfileRigidity.lean)**: every asymptotically optimal admissible convex family has an attaining outward apex and the rescaled upper graph converges in Haar L² to the calibrated cone, for every choice of attaining axes. [Universal radial cost and positive real-power extension](steinerberger-28-sharp-local-geometry/SharpRadialPowerOptimal.lean): the sharp unit-scale local coefficient for continuous radial u with u'(1)>0 is (u'(1)/2)D_d; every positive real power q has (q/2)D_d, with one universal centered witness. All 12 new modules independently strictly replayed from exact source copies. [Scope and verification](steinerberger-28-sharp-local-geometry/review-r27/README.md).

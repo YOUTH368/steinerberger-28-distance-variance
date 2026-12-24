@@ -337,3 +337,6 @@ the inward geometric lower is uniform over directions; the candidate scalar cone
 
 
 [Actual product Haar outward integration and native local variance conversion](steinerberger-28-sharp-local-geometry/SharpVarianceLocalLeadingFactor.lean): the actual Hausdorff hypothesis implies a moment-defect lower factor 2−2 M_B I−γ for every γ>0, where I is the true ball boundary derivative. Outward physical slice Fubini also formalized. Numerical derivative evaluation and the full optimal coefficient remain open in Lean.
+
+
+[Actual ambient outward moment lower bound](steinerberger-28-sharp-local-geometry/OutwardAmbientMomentLower.lean): exact ambient Haar-preserving transport and actual radial moment lower in terms of the physical top-profile integral, independently checked. Full scalar calibration and optimal actual variance coefficient remain separate.

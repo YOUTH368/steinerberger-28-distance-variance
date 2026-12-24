@@ -1,0 +1,2 @@
+'OutwardTopGraph.ambient_axis_linear_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.ambient_apex_transport' depends on axioms: [propext, Classical.choice, Quot.sound]

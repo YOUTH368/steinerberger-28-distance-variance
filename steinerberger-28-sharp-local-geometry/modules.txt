@@ -34,3 +34,5 @@ SharpVarianceLocalNative
 OutwardProductDefectLower
 SharpVarianceLocalHausdorff
 SharpVarianceLocalLeadingFactor
+OutwardAmbientTransport
+OutwardAmbientMomentLower

@@ -1,0 +1,2 @@
+'OutwardTopGraph.weighted_symmdiff_eq_normalized_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.ambient_moment_defect_ge_top_profile' depends on axioms: [propext, Classical.choice, Quot.sound]

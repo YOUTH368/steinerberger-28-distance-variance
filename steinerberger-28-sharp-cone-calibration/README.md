@@ -47,3 +47,15 @@ run `sh replay.sh`. Logs contain the printed endpoint checks.
 The independent review assessed the mathematical hypotheses and explicitly
 distinguished the scalar result from the geometric theorem. AI assistance
 was used. Lean source MIT; proof prose CC BY 4.0. No priority claim.
+
+## Actual normalized profile remainder and unique minimizer
+
+[ConeCalibrationProfileRigidity.lean](ConeCalibrationProfileRigidity.lean)
+combines the exact weighted residual comparison with the evaluated
+constant. The energy excess controls the integral of the squared difference
+between z and the attaining affine profile, with weight t^k. Equality
+forces z(t)=1−(1+b)t everywhere on [0,1], including both endpoints,
+for every continuous concave normalized z. Strict author and independent
+exact replay both exited 0, all 16 checkpoints only standard axioms.
+SHA-256 8be36f32268ec85018648f26974e7c9bf7fee606a3366caeb652327be298e9b5.
+It remains a scalar rigidity theorem, not a full geometric blow-up theorem.

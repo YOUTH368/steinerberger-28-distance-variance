@@ -311,3 +311,10 @@ new modules passed strict author replay; the three new exact sources passed
 independent fresh replay using exact prerequisite artifacts. Together with the
 separately verified cap witness, this gives the optimal local exponent in all d≥2,
 not an optimal leading coefficient or a global bound without the threshold.
+
+
+[Sharp scalar profile rigidity](steinerberger-28-sharp-cone-calibration/ConeCalibrationProfileRigidity.lean):
+exact weighted quadratic excess controls squared profile deviation and the
+attaining affine profile is unique on the closed unit interval. Strict
+independent exact-source replay passed with standard axioms. This is the
+scalar component of, not the final proof of, the geometric local coefficient.

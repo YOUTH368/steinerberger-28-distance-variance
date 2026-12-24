@@ -153,3 +153,5 @@ SharpNearApexDirectionUniqueness
 CalibratedRadialLevel
 OutwardTopRadialExcess
 SharpAsymptoticRadialProfile
+SharpActualRadialTopGraph
+SharpActualRadialLevelShape

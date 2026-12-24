@@ -1,0 +1,12 @@
+SharpActualRadialTopGraph exit=0
+'OutwardTopGraph.axis_top_point_radial_excess_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.actual_axis_top_points_eventually_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_actual_radial_top_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SharpActualRadialLevelShape exit=0
+'OutwardTopGraph.calibrated_radial_profile_level_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_actual_radial_superlevel_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

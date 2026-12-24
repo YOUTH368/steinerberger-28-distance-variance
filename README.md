@@ -394,3 +394,7 @@ the inward geometric lower is uniform over directions; the candidate scalar cone
 
 
 **[Near-attaining apex-direction rigidity](steinerberger-28-sharp-local-geometry/SharpNearApexDirectionUniqueness.lean).** For all dimensions d≥2 and arbitrary asymptotically optimal admissible convex families, any actual point whose normalized outward height differs from the maximum by o(H) has direction within o(√H) of every genuine attaining outward axis. This strengthens exact-apex uniqueness to all near-attaining points. Eight exact source modules independently strictly verified; [scope and replay](steinerberger-28-sharp-local-geometry/review-r30/README.md).
+
+### Local radial-excess profile
+
+[SharpAsymptoticRadialProfile.lean](steinerberger-28-sharp-local-geometry/SharpAsymptoticRadialProfile.lean) gives local uniform convergence of the signed squared-radius excess of the actual upper graph (with the genuine attaining axis) to the calibrated cone/paraboloid profile on every fixed rescaled disk, for arbitrary asymptotically optimal convex families in every d≥2. [CalibratedRadialLevel.lean](steinerberger-28-sharp-local-geometry/CalibratedRadialLevel.lean) determines the exact positive superlevel radius of the limiting scalar profile; this does not yet assert convergence of the actual global angular superlevel sets. Three exact Lean modules independently replayed strictly, [scope and evidence](steinerberger-28-sharp-local-geometry/review-r31-radial/README.md).

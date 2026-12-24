@@ -150,3 +150,6 @@ SharpNearApexDirectionBound
 OutwardNearApexCoordinates
 OutwardNearApexActualGap
 SharpNearApexDirectionUniqueness
+CalibratedRadialLevel
+OutwardTopRadialExcess
+SharpAsymptoticRadialProfile

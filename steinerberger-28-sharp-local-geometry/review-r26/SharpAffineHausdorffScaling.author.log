@@ -1,0 +1,2 @@
+'SharpMomentGeometry.affine_infDist_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.affine_hausdorffDist_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

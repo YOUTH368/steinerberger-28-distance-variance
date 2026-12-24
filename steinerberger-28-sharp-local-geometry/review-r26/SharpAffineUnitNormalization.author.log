@@ -1,0 +1,1 @@
+'SharpMomentGeometry.actual_affine_unit_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]

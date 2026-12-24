@@ -1,0 +1,3 @@
+'SharpMomentGeometry.local_unit_variance_envelope_limit_of_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

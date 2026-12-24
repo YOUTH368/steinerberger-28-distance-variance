@@ -1,0 +1,4 @@
+'SharpMomentGeometry.local_scale_variance_values_eq_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.local_scale_variance_envelope_limit_of_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

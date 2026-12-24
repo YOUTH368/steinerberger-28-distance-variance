@@ -1,0 +1,3 @@
+'SharpMomentGeometry.all_scale_convex_sharp_variance_lower_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

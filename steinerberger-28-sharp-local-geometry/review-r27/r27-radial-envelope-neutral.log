@@ -1,0 +1,29 @@
+Checking SharpRadialCostExchange
+'ConvexDistancePolar.radial_cost_exchange_twoSided' depends on axioms: [propext, Classical.choice, Quot.sound]
+SharpRadialCostExchange PASS
+Checking SharpRawWitnessMomentTransfer
+'ConvexDistancePolar.actual_raw_witness_moment_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+SharpRawWitnessMomentTransfer PASS
+Checking SharpRadialCostHausdorff
+'SharpMomentGeometry.convex_radial_cost_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.outward_sharp_moment_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.all_convex_sharp_radial_cost_lower_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SharpRadialCostHausdorff PASS
+Checking SharpRadialCostOptimal
+'SharpMomentGeometry.sharp_quadratic_radial_moment_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.radial_cost_witness_limit_of_moment_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.sharp_radial_cost_optimal_local_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SharpRadialCostOptimal PASS
+'SharpMomentGeometry.universal_convex_radial_cost_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.sharp_radial_power_optimal_local_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SharpRadialPowerOptimal PASS
+'SharpMomentGeometry.local_radial_cost_envelope_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+SharpRadialCostEnvelope PASS

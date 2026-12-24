@@ -22,3 +22,18 @@ a488a6b7e9110a5ece2c849fc97646b02c83fbe4260949584959887c06f04225  SharpRadialCos
 Independent logs: [r27-rigidity-neutral.log](r27-rigidity-neutral.log) SHA-256 7455fe26bbde756e163428d9e7e8be4ad17379c61679b0094015a81ab6c3fb28; [r27-radial-neutral-replay.log](r27-radial-neutral-replay.log) SHA-256 8f374dd2242079447becda7b2a30a1dabf1720460e3bee83044ff91c2563910b.
 
 Scope: rigidity is the actual local transverse upper graph L² convergence, and radial costs are unit-volume-scale uniform local lower and universal centered witness. No global optimality or all-body finite-height classification.
+
+
+## Further uniform rigidity and radial envelope delta
+
+Five more exact sources compiled strictly by author and separately independently from source, incrementing the total new modules to 17. All eight new uniform checkpoints and one radial-envelope checkpoint standard only. The updated combined radial receipt also repeats the earlier five radial modules.
+
+```
+6307b26cca03a3196239b764a0ec10193a98d479d02a5967a0db16c1e96a75af  OutwardProfileLipschitz.lean
+448f967d2a22ba3728715d6ffd84a45741461d60afe485f1de708645c607ea7b  SharpLipschitzL2Lower.lean
+2b6b13d9d8de0775f9a70a180f89104805cd8e79d2c2b149bd67edeffa0c5f18  OutwardAmbientUniformResidual.lean
+e744a15dacbcdc58477b8122e31a4001595f4e62247bcf71cadeb1ee73af1f66  SharpAsymptoticProfileUniform.lean
+7720e217e83b9a2cc5bb7076c477ad348f4e14bee504d39b2351f3d187bf0e76  SharpRadialCostEnvelope.lean
+```
+
+[r27-uniform-neutral.log](r27-uniform-neutral.log) SHA-256 1ad26a05b45d89fa8c8efdf68296eb43d65fe5561d9264cbd3b4b827c9af9b80; [r27-radial-envelope-neutral.log](r27-radial-envelope-neutral.log) SHA-256 e5759c8b1b23b67f0925983379c8df6361a6d51fd69cd84a4587822522dcec76.

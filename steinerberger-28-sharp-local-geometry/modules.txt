@@ -114,3 +114,8 @@ SharpRawWitnessMomentTransfer
 SharpRadialCostHausdorff
 SharpRadialCostOptimal
 SharpRadialPowerOptimal
+OutwardProfileLipschitz
+SharpLipschitzL2Lower
+OutwardAmbientUniformResidual
+SharpAsymptoticProfileUniform
+SharpRadialCostEnvelope

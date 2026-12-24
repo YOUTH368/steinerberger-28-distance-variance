@@ -1,0 +1,18 @@
+=== OutwardProfileLipschitz ===
+PASS
+'OutwardTopGraph.normalizedTopHeight_concaveOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.normalizedTopHeight_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.normalizedTopDeviation_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== SharpLipschitzL2Lower ===
+PASS
+'SharpMomentGeometry.lipschitz_ball_L2_lower_of_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== OutwardAmbientUniformResidual ===
+PASS
+'OutwardTopGraph.axisTopDeviation_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.axisTopResidual_lower_of_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== SharpAsymptoticProfileUniform ===
+PASS
+'SharpMomentGeometry.asymptotic_optimal_outward_axis_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_profile_uniform_rigidity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

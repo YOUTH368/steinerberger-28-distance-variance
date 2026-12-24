@@ -1,0 +1,6 @@
+'SharpMomentGeometry.canonical_equal_volume_radius_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.canonical_positive_volume_sharp_variance_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.sharp_unit_coefficient_axis_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.sharp_unit_coefficient_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

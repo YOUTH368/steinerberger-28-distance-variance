@@ -361,3 +361,6 @@ the inward geometric lower is uniform over directions; the candidate scalar cone
 
 
 **[Complete arbitrary-volume local sharp coefficient and exact infimum limit](steinerberger-28-sharp-local-geometry/SharpVarianceAllScaleOptimal.lean)**: the same exact coefficient holds at every positive equal-volume radius and every centroid by verified affine transport. The true local variational infimum tends to that coefficient as the dimensionless Hausdorff threshold decreases to zero; no parameter-surjectivity assumption. Exact independently verified Lean SHA69a96cf3931eda5d92390e037dbab267004c5a2a4727da4de67fcc65fc23d932.
+
+
+[Maximality iff exact coefficient](steinerberger-28-sharp-local-geometry/SharpVarianceMaximalCoefficient.lean): κ is a valid uniform asymptotic local lower coefficient exactly when κ≤C_d, at all positive volumes and centers. Canonical equal-volume radius, strict positivity and axis independence also verified. Fully independent strict Lean checked.

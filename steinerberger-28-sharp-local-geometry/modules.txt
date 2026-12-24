@@ -100,3 +100,5 @@ SharpAffineWitnessTransport
 SharpAllScaleEnvelope
 SharpEqualVolumeRadius
 SharpVarianceAllScaleOptimal
+SharpCanonicalPositiveVolume
+SharpVarianceMaximalCoefficient

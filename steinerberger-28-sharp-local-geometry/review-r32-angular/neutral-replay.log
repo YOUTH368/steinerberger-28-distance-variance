@@ -1,0 +1,10 @@
+SharpNearRadialLevelAngularBound exit=0
+'SharpMomentGeometry.asymptotic_optimal_radial_level_angular_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SharpRadialLevelAngularLower exit=0
+'OutwardTopGraph.actual_top_direction_distance_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_radial_level_angular_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,6 @@
+'SharpMomentGeometry.asymptotic_optimal_apex_axes_uniformly_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_apex_axis_distance_little_o' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

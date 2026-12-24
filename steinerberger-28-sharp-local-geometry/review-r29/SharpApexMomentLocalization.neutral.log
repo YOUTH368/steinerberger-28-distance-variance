@@ -1,0 +1,2 @@
+'SharpMomentGeometry.local_patch_remainder_eq_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_patch_exhaustion' depends on axioms: [propext, Classical.choice, Quot.sound]

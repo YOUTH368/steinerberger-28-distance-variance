@@ -172,3 +172,12 @@ Seven exact new modules passed independent delta replay, standard axioms only; c
 
 
 Three further exact independent strict modules: [OutwardDisjointPatchBudget.lean](OutwardDisjointPatchBudget.lean) proves actual radius-4√h patches of sufficiently separated attaining axes are disjoint, and their weighted moments together are bounded by the true full radial moment deficit; [OutwardAxisGeometry.lean](OutwardAxisGeometry.lean) and [OutwardSecondApexScalarGap.lean](OutwardSecondApexScalarGap.lean) establish actual scaled second-apex coordinates and a positive scalar deviation for intermediate axis separations. These are rigorous ingredients of the angular-diameter o(√h) theorem; the complete endpoint is not independently replayed yet. [R28 verification](review-r28/README.md).
+
+
+## R29 complete apex-direction rigidity and localization
+
+[SharpApexDirectionUniqueness.lean](SharpApexDirectionUniqueness.lean) now proves genuinely **uniform asymptotic angular uniqueness**: for every actual asymptotically optimal unit-volume centered convex family in dimension d≥2, with H>0 tending to zero and normalized variance deficit tending to the sharp coefficient, eventually every pair of genuinely attaining outward unit axes e,f satisfies ‖e−f‖<ε√H for every ε>0. Thus arbitrary choices of attaining axes have normalized separation tending to zero. This is not exact uniqueness at a fixed height, and not a whole-body classification. Exact SHA-256 0ddaf15357cd51e24d715e23e4a06ef771095b2afb835d99aed126886f33b80e.
+
+[SharpApexMomentLocalization.lean](SharpApexMomentLocalization.lean) proves that for every choice of attaining axis in the same class the actual normalized weighted radial moment defect in the radius-4√H patch converges to the entire sharp moment coefficient D_d; the complement's normalized defect tends to zero. No extra moment-saturation assumption. Exact SHA-256 a65b437e7e0ea89a4084bdee320f37b97cc9f85c482ed976362ade71630fab10.
+
+All ten R28 apex-chain modules (six earlier plus four final here) and the new localization module have strict author and independent exact-source replay, standard axioms only. The previous six independently checked sources are in review-r28; [R29 final receipt](review-r29/README.md) records the five new replays. This is a delta replay against the prior verified prefix, not a new cold replay of the entire project.

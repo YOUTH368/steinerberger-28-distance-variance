@@ -385,3 +385,6 @@ the inward geometric lower is uniform over directions; the candidate scalar cone
 
 
 [Actual disjoint patch budget](steinerberger-28-sharp-local-geometry/OutwardDisjointPatchBudget.lean) and [second-apex geometry](steinerberger-28-sharp-local-geometry/OutwardSecondApexScalarGap.lean) verified independently: geometric support for asymptotic angular uniqueness, not a claim of the independently verified complete endpoint.
+
+
+**[Complete asymptotic apex-direction uniqueness](steinerberger-28-sharp-local-geometry/SharpApexDirectionUniqueness.lean)**: any pair of actual attaining outward axes is o(√H) apart, uniformly over all axes for every asymptotically optimal convex family. [Sharp moment localization](steinerberger-28-sharp-local-geometry/SharpApexMomentLocalization.lean) shows the leading defect is exhausted by the actual radius-4√H apex patch. All new exact endpoints independently strictly verified.

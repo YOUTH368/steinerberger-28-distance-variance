@@ -133,3 +133,8 @@ OutwardAmbientLocalPatch
 OutwardDisjointPatchBudget
 OutwardAxisGeometry
 OutwardSecondApexScalarGap
+OutwardSecondApexActualGap
+SharpApexDirectionBound
+SharpBoundedApexDirectionUniqueness
+SharpApexDirectionUniqueness
+SharpApexMomentLocalization

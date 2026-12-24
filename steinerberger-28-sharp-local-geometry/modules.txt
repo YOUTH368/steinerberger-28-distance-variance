@@ -155,3 +155,6 @@ OutwardTopRadialExcess
 SharpAsymptoticRadialProfile
 SharpActualRadialTopGraph
 SharpActualRadialLevelShape
+SymmetricInwardCapBudget
+SymmetricSharpMomentLower
+SymmetricSharpVarianceLower

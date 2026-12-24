@@ -1,0 +1,18 @@
+SymmetricInwardCapBudget exit=0
+'SharpMomentGeometry.originSymmetric_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.opposite_open_caps_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.symmetric_normalized_defect_ge_two_open_caps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_inward_branch_uniform_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SymmetricSharpMomentLower exit=0
+'SharpMomentGeometry.symmetric_outward_moment_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.symmetric_convex_sharp_moment_lower_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SymmetricSharpVarianceLower exit=0
+'SharpMomentGeometry.symmetric_convex_sharp_variance_lower_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

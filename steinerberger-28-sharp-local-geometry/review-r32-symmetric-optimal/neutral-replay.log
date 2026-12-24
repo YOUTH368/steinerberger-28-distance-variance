@@ -1,0 +1,36 @@
+SymmetricAxialBalanceGeometry exit=0
+'OutwardTopGraph.convex_vertical_segment_from_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.convex_axialBalancedBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.axialBalancedBody_neg_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.axialBalancedBody_mem_of_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.axialBalancedBody_ball_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.compact_axialBalancedBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SymmetricConeActualGeometry exit=0
+'OutwardTopGraph.eventually_symmetricConeWitness_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.coneWitness_nonpos_eq_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SymmetricConeDiff exit=0
+'OutwardTopGraph.eventually_symmetricWitnessDiff_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SymmetricConeMoments exit=0
+'OutwardTopGraph.eventually_symmetricWitnessDiff_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SymmetricAmbientReverse exit=0
+'OutwardTopGraph.ambient_reverse_symmetric_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SymmetricCalibratedRawWitness exit=0
+'OutwardTopGraph.calibrated_ambient_symmetric_raw_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SymmetricCentroid exit=0
+'ConvexDistancePolar.centrally_symmetric_centroid_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SymmetricRawVarianceTransfer exit=0
+'ConvexDistancePolar.actual_symmetric_raw_witness_variance_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SymmetricVarianceOptimalCoefficient exit=0
+'SharpMomentGeometry.symmetric_sharp_variance_optimal_local_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

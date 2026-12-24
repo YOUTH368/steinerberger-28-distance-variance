@@ -1,0 +1,31 @@
+SymmetricCanonicalOptimal exit=0
+'SharpMomentGeometry.is_symmetric_local_variance_lower_coefficient_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.canonical_positive_volume_symmetric_sharp_variance_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SymmetricAsymptoticMomentSaturation exit=0
+'SharpMomentGeometry.symmetric_asymptotic_optimal_moment_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SymmetricApexPatchBudget exit=0
+'SharpMomentGeometry.symmetric_patch_remainder_eq_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SymmetricApexPatchSaturation exit=0
+'SharpMomentGeometry.symmetric_asymptotic_optimal_patch_exhaustion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SymmetricApexExistence exit=0
+'SharpMomentGeometry.symmetric_asymptotic_optimal_no_inward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_eventual_outward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SymmetricApexLocalization exit=0
+'SharpMomentGeometry.symmetric_asymptotic_optimal_two_apex_localization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

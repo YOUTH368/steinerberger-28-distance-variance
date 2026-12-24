@@ -382,3 +382,6 @@ the inward geometric lower is uniform over directions; the candidate scalar cone
 
 
 [Actual sharp moment localization](steinerberger-28-sharp-local-geometry/OutwardAmbientLocalPatch.lean): the leading geometric lower bound already lies in the actual radius-4√h ambient patch about an attaining outward axis. Independently strict Lean verified. This is an ingredient, not yet the full apex uniqueness theorem.
+
+
+[Actual disjoint patch budget](steinerberger-28-sharp-local-geometry/OutwardDisjointPatchBudget.lean) and [second-apex geometry](steinerberger-28-sharp-local-geometry/OutwardSecondApexScalarGap.lean) verified independently: geometric support for asymptotic angular uniqueness, not a claim of the independently verified complete endpoint.

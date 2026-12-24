@@ -130,3 +130,6 @@ SharpFullProfileEndpoint
 OutwardLocalizedProductDefect
 OutwardLocalPatch
 OutwardAmbientLocalPatch
+OutwardDisjointPatchBudget
+OutwardAxisGeometry
+OutwardSecondApexScalarGap

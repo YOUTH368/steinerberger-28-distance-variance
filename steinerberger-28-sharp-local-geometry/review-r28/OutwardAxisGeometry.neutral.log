@@ -1,0 +1,2 @@
+'OutwardTopGraph.canonicalAxisCoordinates_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.second_apex_scaled_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -169,3 +169,7 @@ SymmetricCalibratedRawWitness
 SymmetricCentroid
 SymmetricRawVarianceTransfer
 SymmetricVarianceOptimalCoefficient
+SymmetricVarianceEnvelope
+SymmetricAffineNormalization
+SymmetricAllScaleEnvelope
+SymmetricAllScaleOptimal

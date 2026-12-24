@@ -1,0 +1,31 @@
+SymmetricVarianceEnvelope exit=0
+'SharpMomentGeometry.local_symmetric_unit_variance_envelope_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.local_symmetric_unit_variance_envelope_limit_of_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SymmetricAffineNormalization exit=0
+'SharpMomentGeometry.actual_symmetric_affine_unit_normalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SymmetricAllScaleEnvelope exit=0
+'SharpMomentGeometry.local_symmetric_scale_variance_envelope_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.local_symmetric_scale_variance_values_eq_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.local_symmetric_scale_variance_envelope_limit_of_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SymmetricAllScaleOptimal exit=0
+'SharpMomentGeometry.symmetric_sharp_variance_optimal_all_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.all_scale_symmetric_convex_sharp_variance_lower_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

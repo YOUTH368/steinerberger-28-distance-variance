@@ -1,0 +1,5 @@
+'ConeCalibrationIntegral.chord_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeCalibrationIntegral.chord_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeCalibrationIntegral.cross_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeCalibrationIntegral.weighted_square_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeCalibrationIntegral.weighted_square_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]

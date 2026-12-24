@@ -292,3 +292,12 @@ abstract symmetric moment-law remainder through degree ten, Homogeneous
 fifth kernel and exact fixed-shell coefficient algebra, both strict
 independently replayed. No actual fifth-order radial, mean-distance,
 variance or optimizing-shell asymptotic is yet claimed.
+
+
+**[Sharp scalar cone-profile calibration](steinerberger-28-sharp-cone-calibration/README.md)**:
+for every nonnegative integer k and continuous concave normalized real profile,
+Lean verifies the exact weighted quadratic lower bound and affine attainment,
+as well as a separate generic weighted L² remainder. Both standalone exact
+sources passed strict author and independent replay with standard axioms.
+This is an analytic ingredient for the sharp local Hausdorff coefficient;
+the full geometric coefficient theorem remains separate.

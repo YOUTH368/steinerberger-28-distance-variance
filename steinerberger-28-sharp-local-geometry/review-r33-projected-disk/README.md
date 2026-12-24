@@ -1,7 +1,7 @@
 # Independent strict replay — round 33: symmetric local variance rigidity
-**Status:** PASS of 21 exact new modules, 28 printed theorem-axiom checks. Source-first clean neutral build, no author .olean used. Prior dependencies use previously independently replayed exact-source artifacts; this is a delta replay and not an independent cold rebuild of all of Mathlib.
+**Status:** PASS of 23 exact new modules, 30 printed theorem-axiom checks. Source-first clean neutral build, no author .olean used. Prior dependencies use previously independently replayed exact-source artifacts; this is a delta replay and not an independent cold rebuild of all of Mathlib.
 
-The neutral runner uses the existing pinned Lean/mathlib environment from r26-full-cold-replay with -j1, -DElab.async=false, -DwarningAsError=true, one module at a time in topological order. Each new immutable source is independently checked against the author manifest/hash and author successful replay status, copied into new/, then freshly compiled with an isolated LEAN_PATH containing new/ and prior/. All fresh .neutral.exit receipts equal 0. All 28 explicit #print axioms endpoints report exactly [propext, Classical.choice, Quot.sound]; no sorryAx in them. Closure manifests bind 172 exact source files (151 verified prior independent artifacts and 21 fresh new), and bind new generated artifacts and replay logs. Scope is limited to these statements; the prior full closure is not newly rebuilt in this delta replay.
+The neutral runner uses the existing pinned Lean/mathlib environment from r26-full-cold-replay with -j1, -DElab.async=false, -DwarningAsError=true, one module at a time in topological order. Each new immutable source is independently checked against the author manifest/hash and author successful replay status, copied into new/, then freshly compiled with an isolated LEAN_PATH containing new/ and prior/. All fresh .neutral.exit receipts equal 0. All 30 explicit #print axioms endpoints report exactly [propext, Classical.choice, Quot.sound]; no sorryAx in them. Closure manifests bind 174 exact source files (151 verified prior independent artifacts and 23 fresh new), and bind new generated artifacts and replay logs. Scope is limited to these statements; the prior full closure is not newly rebuilt in this delta replay.
 
 ## Independent mathematical statement and proof review
 
@@ -22,13 +22,15 @@ The neutral runner uses the existing pinned Lean/mathlib environment from r26-fu
 - SymmetricProjectedInner: for any fixed positive τ with a small margin η such that τ+2η<1, every point x in the calibrated inner transverse disk at level τ+2η is within 2H of the rescaled transverse projection of an actual unit direction f with an actual radial point rf∈closure K, r≥1+τH, and positive hemisphere inner product with the chosen axis. The true top point gives squared radial excess ≥τ+η, and H<η converts that to radial height threshold τH; its transverse direction is exactly x/r and 1≤r≤1+H bounds the normalization error.
 - SymmetricProjectedDisk: the global set of all such actual radial-level directions, oriented by nonnegative inner product with the attaining axis and projected to its perpendicular subspace then scaled by 1/√H, converges in Hausdorff distance to the actual calibrated transverse closed disk of radius a_d(τ), for every fixed 0<τ<1. This is stronger than only maximum angular extent: both directed Hausdorff approximations are proved. Outer comparison uses all-level angular bound and hemisphere orientation to select the nearest antipodal sign; inner comparison uses the preceding interior approximation. Continuity of a_d at fixed τ controls the margin losses; no varying τ→0 or exact finite-H shape is claimed.
 
-All asymptotic conclusions here retain the exact unit-admissibility (convex, equal volume, centered), central symmetry, dimension d≥2, positive H→0 and variance-ratio optimality hypotheses in the Lean source. The top graph and angular statements retain the eventual genuine outward attaining apex assumption. The results do not by themselves establish central symmetry of all unconstrained near-minimizers, exact finite-H profiles, full unconstrained shape classification, or new numerical journal acceptance estimates.
+- ProjectedInner and ProjectedDisk: the same true normalized transverse directional projected-set Hausdorff result as above holds for all dimension d≥2 unconstrained asymptotically optimal convex bodies with the single (not doubled) sharp coefficient, eventual true outward apex, and fixed 0<τ<1. The source uses the same projected set definition with nonnegative inner product with the chosen apex; unrestricted global angular upper localization already forces all qualifying directions into that hemisphere eventually. This uses no central-symmetry hypothesis, no antipodal sign choice, and no extension to τ→0.
+
+All asymptotic conclusions here retain the exact unit-admissibility (convex, equal volume, centered), central symmetry where stated, dimension d≥2, positive H→0 and variance-ratio optimality hypotheses in the Lean source. The top graph and angular statements retain the eventual genuine outward attaining apex assumption. The results do not by themselves establish central symmetry of all unconstrained near-minimizers, exact finite-H profiles, full unconstrained shape classification, or new numerical journal acceptance estimates.
 
 ## Frozen replay artifacts
-- closure-SHA256SUMS SHA256 d3cd5427a8554370114c7101636418e6d0475ca50acf6bb345514e11f14ad146
-- receipt-SHA256SUMS SHA256 1fba3bdfa53acd7b879571160409d205368118587e79b5eddb7d640281a9ade6
-- source-SHA256SUMS SHA256 8da5ea16ec45dec3145dd01b0eef106e28f3d0a9f70077ffc3038f9e886ac393
+- closure-SHA256SUMS SHA256 ffc76e01fdd1355559744f731f3296602854ff2ca1cd62d9c37faf14ef97fd04
+- receipt-SHA256SUMS SHA256 9b298d216348311854113e0c46a3fe7df1a49a08057dda67db65a03ae0c2aadb
+- source-SHA256SUMS SHA256 400bc07612b6ede994c161a00396e771d3b400455ee9e3d4a795ab63b1c66932
 
-Exact extra sources:
-`730e3300fe890d6745b61045fff3aad0daf6718ad5480696e8db796afc2d93b7`  SymmetricProjectedInner.lean
-`9eb65f19dde0e2ea4a4be12bf580028044e8b8d10f37641dd1ab294514236ab8`  SymmetricProjectedDisk.lean
+Exact unrestricted sources:
+`1bfc676ee80def360613bfa027cd0aad22f9beed3275414c6df34b036d2010e8`  ProjectedInner.lean
+`bdd0d38d209f8c8a283e56c938556d6e9e95e81795cd766b42659a17d505c8cd`  ProjectedDisk.lean

@@ -203,3 +203,5 @@ SymmetricAngularUpper
 PositiveAngularUpper
 SymmetricProjectedInner
 SymmetricProjectedDisk
+ProjectedInner
+ProjectedDisk

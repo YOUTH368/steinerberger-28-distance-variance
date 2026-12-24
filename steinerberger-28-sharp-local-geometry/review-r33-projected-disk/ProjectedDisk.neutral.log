@@ -1,0 +1,3 @@
+'SharpMomentGeometry.projected_radial_superlevel_disk_hausdorff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

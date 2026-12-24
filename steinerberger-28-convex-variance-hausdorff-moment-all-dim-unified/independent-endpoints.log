@@ -1,0 +1,12 @@
+'ConvexDistancePolar.actual_finrank_ge_two_variance_hausdorff_moment_reconstructed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolar.actual_finrank_ge_four_unitBall_comparison_reconstructed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VarianceRegularizedAverage.strictConcaveOn_kernelAverage_norm_squared_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VarianceRegularizedAverage.bilaplacian_regularized_norm_average_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

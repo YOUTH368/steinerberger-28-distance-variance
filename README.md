@@ -301,3 +301,13 @@ as well as a separate generic weighted L² remainder. Both standalone exact
 sources passed strict author and independent replay with standard axioms.
 This is an analytic ingredient for the sharp local Hausdorff coefficient;
 the full geometric coefficient theorem remains separate.
+
+
+**[Uniform actual convex Hausdorff variance stability for all d≥2](steinerberger-28-convex-variance-hausdorff-moment-all-dim-unified/README.md)**:
+for any positive finite-volume convex K and its actual same-volume centroid ball B,
+the stated small variance-gap threshold yields H/r ≤ 32 (|V(K)−V(B)|/V(B))^(2/(d+3)).
+The native endpoint has no analytic criterion assumptions. All 41 prerequisites and
+new modules passed strict author replay; the three new exact sources passed
+independent fresh replay using exact prerequisite artifacts. Together with the
+separately verified cap witness, this gives the optimal local exponent in all d≥2,
+not an optimal leading coefficient or a global bound without the threshold.

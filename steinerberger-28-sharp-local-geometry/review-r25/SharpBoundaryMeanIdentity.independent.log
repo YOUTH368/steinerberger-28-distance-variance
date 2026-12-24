@@ -1,0 +1,5 @@
+'ConvexDistancePolar.actual_unitBall_radius_tie_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.actual_unitBall_mean_eq_boundaryPotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolar.actual_boundary_derivative_eq_pairMean' depends on axioms: [propext, Classical.choice, Quot.sound]

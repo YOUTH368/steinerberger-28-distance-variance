@@ -346,3 +346,6 @@ the inward geometric lower is uniform over directions; the candidate scalar cone
 
 
 **[All-convex uniform local radial-moment candidate coefficient lower](steinerberger-28-sharp-local-geometry/SharpAllConvexMomentLower.lean)**: for every dimension d≥2, all sufficiently Hausdorff-close arbitrary convex equal-volume bodies satisfy the candidate sharp leading radial-moment lower up to any positive loss. Both inward/outward cases and actual Hausdorff geometry proved. The exact geometric matching upper and final sharp variance coefficient remain separate. Actual boundary derivative is also identified with (d+1)/(2d) times the boundary ball potential.
+
+
+**[Unconditional native local variance sharp-candidate lower](steinerberger-28-sharp-local-geometry/SharpAllConvexVarianceLower.lean)**: for every d≥2 and all sufficiently Hausdorff-close actual centered convex equal-volume competitors, the normalized variance gap is bounded below by the explicit candidate sharp leading coefficient up to arbitrary loss. True ball boundary derivative evaluated exactly and positive conversion factor proved; no extra analytical hypotheses. The matching upper geometric witness remains to be formalized.

@@ -54,3 +54,7 @@ SharpAllConvexMomentLower
 SharpPolarRadialIntegral
 SharpTangentBallMoment
 SharpBoundaryDerivativeValue
+SharpBoundaryMeanRadial
+SharpBoundaryMeanIdentity
+SharpVarianceCoefficientExact
+SharpAllConvexVarianceLower

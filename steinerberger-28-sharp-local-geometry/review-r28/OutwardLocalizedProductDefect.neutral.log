@@ -1,0 +1,3 @@
+'OutwardTopGraph.product_localized_defect_ge_horizontal_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -164,3 +164,8 @@ Seven exact new modules passed independent delta replay, standard axioms only; c
 
 
 [SharpFullProfileEndpoint.lean](SharpFullProfileEndpoint.lean) adds unconditional actual outward-axis selection, every fixed bounded disk, and exact cone/paraboloid matching at U. Source SHA-256 001c3f83c490057a3ea6279c4627343e57c9873aa5082e55fc01297defd5396e; strict independent delta PASS.
+
+
+## R28 localized sharp moment bound
+
+[OutwardAmbientLocalPatch.lean](OutwardAmbientLocalPatch.lean) proves an actual geometric localized lower bound: for any genuine attaining outward unit axis e of an admissible convex body at small positive Hausdorff height h, the weighted symmetric-difference moment restricted to the actual ambient ball of radius 4√h about e is at least (D_d−h E_d)h^((d+3)/2), after unit-volume normalization. This is actual Haar transport, not an abstract patch. Its preceding localized Fubini and product patch lemmas are included. Three exact modules independently strictly replayed from source, standard axioms only. The full angular diameter o(√h) theorem is separate and not yet included as independently verified here. [R28 replay](review-r28/README.md).

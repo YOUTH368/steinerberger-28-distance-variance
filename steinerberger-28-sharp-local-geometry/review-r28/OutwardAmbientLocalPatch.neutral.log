@@ -1,0 +1,2 @@
+'OutwardTopGraph.local_patch_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.actual_local_patch_moment_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

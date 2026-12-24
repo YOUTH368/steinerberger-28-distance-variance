@@ -127,3 +127,6 @@ OutwardSphereProfileLipschitz
 SharpAsymptoticFullProfile
 SharpRealBallRadialMoment
 SharpFullProfileEndpoint
+OutwardLocalizedProductDefect
+OutwardLocalPatch
+OutwardAmbientLocalPatch

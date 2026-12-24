@@ -1,0 +1,2 @@
+'OutwardTopGraph.vertical_segment_in_local_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.local_product_patch_calibrated_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -379,3 +379,6 @@ the inward geometric lower is uniform over directions; the candidate scalar cone
 
 
 [Full profile endpoint](steinerberger-28-sharp-local-geometry/SharpFullProfileEndpoint.lean): actual attaining axes constructed and local convergence quantified on every fixed disk with explicit matching cone/paraboloid formula. Independently strict Lean verified.
+
+
+[Actual sharp moment localization](steinerberger-28-sharp-local-geometry/OutwardAmbientLocalPatch.lean): the leading geometric lower bound already lies in the actual radius-4√h ambient patch about an attaining outward axis. Independently strict Lean verified. This is an ingredient, not yet the full apex uniqueness theorem.

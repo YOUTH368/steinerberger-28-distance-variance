@@ -349,3 +349,6 @@ the inward geometric lower is uniform over directions; the candidate scalar cone
 
 
 **[Unconditional native local variance sharp-candidate lower](steinerberger-28-sharp-local-geometry/SharpAllConvexVarianceLower.lean)**: for every d≥2 and all sufficiently Hausdorff-close actual centered convex equal-volume competitors, the normalized variance gap is bounded below by the explicit candidate sharp leading coefficient up to arbitrary loss. True ball boundary derivative evaluated exactly and positive conversion factor proved; no extra analytical hypotheses. The matching upper geometric witness remains to be formalized.
+
+
+[Constructive cone witness geometry](steinerberger-28-sharp-local-geometry/OutwardConeWitnessOuter.lean): actual compact convex cone construction, calibrated quadratic join, exact inner/outer top and bottom. Strict independent Lean verified. Matching upper integral estimates remain in progress.

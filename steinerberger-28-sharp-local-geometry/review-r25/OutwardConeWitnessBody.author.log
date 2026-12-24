@@ -1,0 +1,3 @@
+'OutwardTopGraph.compact_convex_coneWitnessBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.rounded_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.coneWitness_top_inner' depends on axioms: [propext, Classical.choice, Quot.sound]

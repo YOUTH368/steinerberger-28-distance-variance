@@ -1,0 +1,10 @@
+'ConvexDistancePolar.actual_variance_conversion_factor_exact_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolar.actual_convex_variance_local_explicitLeadingFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolar.actual_convex_variance_witness_limit_explicitFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit=0

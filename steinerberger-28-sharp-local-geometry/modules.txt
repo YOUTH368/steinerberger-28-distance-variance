@@ -58,3 +58,6 @@ SharpBoundaryMeanRadial
 SharpBoundaryMeanIdentity
 SharpVarianceCoefficientExact
 SharpAllConvexVarianceLower
+OutwardConeWitnessBody
+OutwardConeWitnessRoot
+OutwardConeWitnessOuter

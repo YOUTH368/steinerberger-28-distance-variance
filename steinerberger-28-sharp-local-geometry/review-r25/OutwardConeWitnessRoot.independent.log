@@ -1,0 +1,3 @@
+'OutwardTopGraph.cone_root_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.eventually_cone_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.calibrated_root_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

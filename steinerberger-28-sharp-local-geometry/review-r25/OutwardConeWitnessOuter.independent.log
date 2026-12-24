@@ -1,0 +1,2 @@
+'OutwardTopGraph.coneWitness_top_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.coneWitness_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]

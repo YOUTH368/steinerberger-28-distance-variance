@@ -1,0 +1,23 @@
+=== SharpAsymptoticMomentSaturation ===
+PASS
+'SharpMomentGeometry.asymptotic_optimal_moment_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== OutwardAmbientDiskEnergy ===
+PASS
+'OutwardTopGraph.actual_axis_disk_energy_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.actual_axis_calibrated_disk_energy_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.axis_disk_energy_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== SharpAsymptoticAnnulusRigidity ===
+PASS
+'SharpMomentGeometry.asymptotic_optimal_annulus_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== SharpLipschitzAnnulusLower ===
+PASS
+'SharpMomentGeometry.lipschitz_annulus_L2_lower_of_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== OutwardSphereProfileLipschitz ===
+PASS
+'OutwardTopGraph.normalizedSphereDeviation_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== SharpAsymptoticFullProfile ===
+PASS
+'SharpMomentGeometry.asymptotic_optimal_annulus_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_full_profile_locally_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

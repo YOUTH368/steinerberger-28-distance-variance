@@ -152,3 +152,12 @@ All 12 new modules compiled strictly by their authors and were independently rep
 [SharpRadialCostEnvelope.lean](SharpRadialCostEnvelope.lean) proves actual local radial-cost variational infimum convergence to (u'(1)/2)D_d for any competitor constraint containing all unit-admissible centered convex sets, hence both the unrestricted equal-volume convex class and the centered class. No surjectivity assumption on witness height. Exact SHA-256 7720e217e83b9a2cc5bb7076c477ad348f4e14bee504d39b2351f3d187bf0e76.
 
 All five exact new sources freshly replayed independently, standard axioms only. The complete project source closure now contains 120 modules. [Verification receipt](review-r27/README.md).
+
+
+### Complete local blow-up rigidity on every fixed compact transverse disk
+
+[SharpAsymptoticFullProfile.lean](SharpAsymptoticFullProfile.lean) proves that every actual asymptotically optimal convex family has full normalized upper graph convergence **locally uniformly on every fixed bounded transverse disk**, not only the calibrated inner disk. For every selection of attaining outward axes, the limiting profile is the calibrated cone 1−c‖y‖ for ‖y‖≤U and the spherical paraboloid −‖y‖²/2 for ‖y‖≥U. The pieces meet continuously. This uses the actual moment-coefficient saturation, integrated outer-annulus residual, and a quantitative Lipschitz lower bound for the annulus. Equality of the whole body at a fixed finite Hausdorff height is not asserted. Exact SHA-256 f60a5e354d6d2fd7caef91195e5b6fe081d91b506dbd7e80de851320ccd36da9.
+
+[SharpRealBallRadialMoment.lean](SharpRealBallRadialMoment.lean) verifies the classical unit-ball mean radial power d/(d+q) for d>0 and every real q>0, supporting the explicit radial-power corollary. This classical identity is not a new originality claim. Exact SHA-256 58d789d96cb61bacc486d4b51842ed31c9b28bac4afc2ec9cbf1db60fea39dc7.
+
+Seven exact new modules passed independent delta replay, standard axioms only; cumulative R27 addition 24 modules, total 127 project modules. See [verification](review-r27/README.md).

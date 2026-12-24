@@ -373,3 +373,6 @@ the inward geometric lower is uniform over directions; the candidate scalar cone
 
 
 [Uniform sharp profile rigidity](steinerberger-28-sharp-local-geometry/SharpAsymptoticProfileUniform.lean): the local blown-up upper graph convergence is uniform on the whole calibrated closed disk for any actual attaining axes. [Exact radial variational envelope](steinerberger-28-sharp-local-geometry/SharpRadialCostEnvelope.lean): sharp coefficient is the true infimum limit for both all equal-volume convex sets and the centered subclass (and intermediate constraints containing the latter). Strict independent Lean delta verified.
+
+
+[Full locally uniform blow-up rigidity](steinerberger-28-sharp-local-geometry/SharpAsymptoticFullProfile.lean): actual normalized upper graphs of asymptotically optimal convex families converge uniformly on every fixed bounded transverse disk to a calibrated cone inside U and spherical paraboloid outside U. Also verified [classical real-power ball moment](steinerberger-28-sharp-local-geometry/SharpRealBallRadialMoment.lean). Independent strict Lean delta PASS.

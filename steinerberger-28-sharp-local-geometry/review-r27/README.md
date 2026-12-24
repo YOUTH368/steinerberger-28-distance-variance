@@ -37,3 +37,20 @@ e744a15dacbcdc58477b8122e31a4001595f4e62247bcf71cadeb1ee73af1f66  SharpAsymptoti
 ```
 
 [r27-uniform-neutral.log](r27-uniform-neutral.log) SHA-256 1ad26a05b45d89fa8c8efdf68296eb43d65fe5561d9264cbd3b4b827c9af9b80; [r27-radial-envelope-neutral.log](r27-radial-envelope-neutral.log) SHA-256 e5759c8b1b23b67f0925983379c8df6361a6d51fd69cd84a4587822522dcec76.
+
+
+## Full local profile and classical real-power identity delta
+
+Seven further exact modules independently strict source-copy replay passed (six full-profile modules, one classical moment module), using previous independently replayed R27 profile prerequisite and R26 cold prefix. All eleven printed endpoints standard only.
+
+```
+6bf1a700fb2cae56aa98bf053f7a0b7353c8072b7cc72dc82207757b86409709  SharpAsymptoticMomentSaturation.lean
+cad7f3eabac4c494beb7a3c7013bf1e7b1dfab9e8d4da465f43285f3d786a4c1  OutwardAmbientDiskEnergy.lean
+cdffd4d50cd05f78354cf0c0d62677d68e74fb747884489eecac318642920937  SharpAsymptoticAnnulusRigidity.lean
+9d7fea2816a27a5db3941473ebb9fb75d7f94c58e9994fdf051e560b9f0297db  SharpLipschitzAnnulusLower.lean
+441213ec63a334a5346fe32e079a7537407a18169a80d153d319b5f0dbbf90d1  OutwardSphereProfileLipschitz.lean
+f60a5e354d6d2fd7caef91195e5b6fe081d91b506dbd7e80de851320ccd36da9  SharpAsymptoticFullProfile.lean
+58d789d96cb61bacc486d4b51842ed31c9b28bac4afc2ec9cbf1db60fea39dc7  SharpRealBallRadialMoment.lean
+```
+
+[neutral-replay-fullprofile.log](neutral-replay-fullprofile.log) SHA-256 45e7dce28f696abf98cb8ad82c213ab66e2620fc8505c0965a1c03e5ebeb288e; [SharpRealBallRadialMoment.neutral.log](SharpRealBallRadialMoment.neutral.log) SHA-256 9792b04fb4c4fb9eca5325f028537247187564a96b5c66074372a8133c668b5f.

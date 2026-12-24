@@ -1,0 +1,4 @@
+'SharpVarianceLocal.polar_radial_real_power_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.actual_unitBall_radial_real_power_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

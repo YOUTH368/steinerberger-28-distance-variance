@@ -1,0 +1,2 @@
+'ConvexDistancePolar.pow_one_add_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.affine_normalization_mismatch_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

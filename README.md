@@ -355,3 +355,6 @@ the inward geometric lower is uniform over directions; the candidate scalar cone
 
 
 [Actual cone witness fiber and volume bound](steinerberger-28-sharp-local-geometry/OutwardConeWitnessVolume.lean): exact symmetric-difference fibers, uniform physical slice error and full Haar mismatch bound of order h^((d+1)/2). Strict independently verified. Integrated moment leading limit and normalization remain separate.
+
+
+**[Complete exact optimal local Hausdorff variance coefficient, all d≥2](steinerberger-28-sharp-local-geometry/SharpVarianceOptimalCoefficient.lean)**: the matching upper witness is now fully formalized, proving the explicit candidate lower constant is actually optimal. For every dimension d≥2, centered convex bodies with unit-ball volume and positive small Hausdorff distance h have the uniform lower kD* h^((d+3)/2) up to arbitrary relative coefficient loss, and an actual normalized compact convex family attains the same coefficient asymptotically at its own Hausdorff distance. k=2[1−(d+1)(2d+1)M_B²/(4d²)] and D*=8(ω_(d−1)/ω_d)U^(d−1)/(d²(d+1)(d+3)), U²=2(d+2)/d. Exact terminal source SHA-256 c91ee5287f6615fcde7f1ebe5dcb34b443a92ff8ee9910bb63073ffe89921fef, strict author and independent Lean verification. This resolves the local sharp coefficient without hidden analytic hypotheses; it is not a finite-H optimizer claim or peer review.

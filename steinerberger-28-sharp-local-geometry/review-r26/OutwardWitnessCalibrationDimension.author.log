@@ -1,0 +1,2 @@
+'OutwardTopGraph.calibrated_cone_slope_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.calibrated_cone_ambient_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]

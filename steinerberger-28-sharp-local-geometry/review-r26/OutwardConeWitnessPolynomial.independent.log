@@ -1,0 +1,3 @@
+'OutwardTopGraph.cone_radial_polynomial_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.calibrated_radial_polynomial_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.cone_radial_polynomial_haar' depends on axioms: [propext, Classical.choice, Quot.sound]

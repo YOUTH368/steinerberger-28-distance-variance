@@ -364,3 +364,6 @@ the inward geometric lower is uniform over directions; the candidate scalar cone
 
 
 [Maximality iff exact coefficient](steinerberger-28-sharp-local-geometry/SharpVarianceMaximalCoefficient.lean): κ is a valid uniform asymptotic local lower coefficient exactly when κ≤C_d, at all positive volumes and centers. Canonical equal-volume radius, strict positivity and axis independence also verified. Fully independent strict Lean checked.
+
+
+[Full 103-module fresh project-source replay passed](steinerberger-28-sharp-local-geometry/review-r26/cold-replay/README.md): 103/103 successful, 294 printed standard-axiom checkpoints, source hashes unchanged. Separately verified independent new-module replays also pass.

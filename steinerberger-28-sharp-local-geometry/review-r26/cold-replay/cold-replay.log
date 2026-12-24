@@ -1,0 +1,208 @@
+Validated 103 source-only DAG modules, no forward/missing local import.
+START SharpAffineHausdorffScaling
+START ConvexGeometryCore
+START RadialLawFubini
+START ConvexTwoShellProfileIndependent
+PASS SharpAffineHausdorffScaling elapsed 2.9 total 1
+START AxialCylinderHaarMass
+PASS RadialLawFubini elapsed 3.9 total 2
+START ConvexMissingInnerBall
+PASS ConvexTwoShellProfileIndependent elapsed 7.9 total 3
+START SharpPolarRadialIntegral
+PASS ConvexMissingInnerBall elapsed 4.3 total 4
+START ConvexAxialCylinderCaps
+PASS AxialCylinderHaarMass elapsed 6.8 total 5
+START ConvexMissingOuterBall
+PASS SharpPolarRadialIntegral elapsed 3.2 total 6
+START NegativeTypeVarianceNarrow
+PASS ConvexMissingOuterBall elapsed 4.1 total 7
+START ConvexHausdorffDeficit
+PASS ConvexAxialCylinderCaps elapsed 6.9 total 8
+START SharpRadialPotentialSlope
+PASS ConvexHausdorffDeficit elapsed 4.7 total 9
+START ConvexCylinderDeficitSquared
+PASS SharpRadialPotentialSlope elapsed 3.7 total 10
+START SharpVarianceWitnessLimitScalar
+PASS ConvexGeometryCore elapsed 19.7 total 11
+START UnitBallMomentComparison
+PASS NegativeTypeVarianceNarrow elapsed 10.6 total 12
+START ConvexWeightedMomentDefect
+PASS SharpVarianceWitnessLimitScalar elapsed 5.1 total 13
+START ConvexHausdorffAbsolute
+PASS UnitBallMomentComparison elapsed 4.3 total 14
+START UnitBallConvexVarianceStabilityNarrow
+PASS ConvexCylinderDeficitSquared elapsed 5.9 total 15
+START ConvexWeightedCylinderMass
+PASS ConvexWeightedMomentDefect elapsed 4.7 total 16
+START OutwardCompactTopGraph
+PASS ConvexHausdorffAbsolute elapsed 4.9 total 17
+START OutwardVerticalDefect
+PASS ConvexWeightedCylinderMass elapsed 6.6 total 18
+START ConvexHausdorffMomentPower
+PASS OutwardVerticalDefect elapsed 5.3 total 19
+START OutwardSphereSliceApprox
+PASS OutwardCompactTopGraph elapsed 7.9 total 20
+START OutwardPolarIntegralData
+PASS ConvexHausdorffMomentPower elapsed 5.1 total 21
+START ConvexHausdorffMomentAbsolute
+PASS UnitBallConvexVarianceStabilityNarrow elapsed 13.5 total 22
+START ConvexTwoShellVarianceProfileBridge
+PASS OutwardPolarIntegralData elapsed 4.4 total 23
+START SharpVariancePotentialExchange
+PASS OutwardSphereSliceApprox elapsed 6.4 total 24
+START OutwardTopSliceGeometry
+PASS ConvexHausdorffMomentAbsolute elapsed 5.1 total 25
+START ConeCalibrationProfileRigidity
+PASS ConvexTwoShellVarianceProfileBridge elapsed 3.7 total 26
+START ConvexCrossMomentActual
+PASS SharpVariancePotentialExchange elapsed 5.1 total 27
+START SharpBallPotentialDerivative
+PASS OutwardTopSliceGeometry elapsed 4.4 total 28
+START SharpHaarMismatchIntegral
+PASS ConvexCrossMomentActual elapsed 4.1 total 29
+START ConvexVarianceHausdorffMomentCriterion
+PASS SharpBallPotentialDerivative elapsed 4.9 total 30
+START SharpTangentBallMoment
+PASS ConeCalibrationProfileRigidity elapsed 8.5 total 31
+START SharpVarianceLocalNative
+PASS SharpHaarMismatchIntegral elapsed 5.1 total 32
+START OutwardProductDefectLower
+PASS ConvexVarianceHausdorffMomentCriterion elapsed 4.7 total 33
+START SharpAffineUnitNormalization
+PASS SharpAffineUnitNormalization elapsed 4.5 total 34
+START OutwardRadialCalibration
+PASS SharpVarianceLocalNative elapsed 5.6 total 35
+START SharpVarianceLocalHausdorff
+PASS OutwardRadialCalibration elapsed 3.7 total 36
+START OutwardAngularCalibration
+PASS SharpTangentBallMoment elapsed 10.0 total 37
+START SharpBoundaryDerivativeValue
+PASS SharpVarianceLocalHausdorff elapsed 5.4 total 38
+START SharpVarianceLocalTwoSided
+PASS OutwardProductDefectLower elapsed 10.9 total 39
+START SharpVarianceLocalLeadingFactor
+PASS SharpBoundaryDerivativeValue elapsed 4.4 total 40
+START SharpBoundaryMeanRadial
+PASS OutwardAngularCalibration elapsed 6.0 total 41
+START OutwardAmbientTransport
+PASS SharpVarianceLocalTwoSided elapsed 5.4 total 42
+START SharpVarianceTwoSidedNative
+PASS SharpVarianceLocalLeadingFactor elapsed 6.4 total 43
+START OutwardHorizontalDilation
+PASS SharpBoundaryMeanRadial elapsed 5.6 total 44
+START SharpBoundaryMeanIdentity
+PASS OutwardHorizontalDilation elapsed 3.4 total 45
+START OutwardHorizontalEnergy
+PASS SharpVarianceTwoSidedNative elapsed 5.0 total 46
+START SharpVarianceWitnessLimitNative
+PASS OutwardAmbientTransport elapsed 7.2 total 47
+START OutwardAmbientMomentLower
+PASS SharpBoundaryMeanIdentity elapsed 5.2 total 48
+START InwardCapTransverseMoment
+PASS SharpVarianceWitnessLimitNative elapsed 4.2 total 49
+START SharpVarianceCoefficientExact
+PASS OutwardHorizontalEnergy elapsed 4.9 total 50
+START InwardCapMomentLimit
+PASS OutwardAmbientMomentLower elapsed 5.2 total 51
+START OutwardActualSharpMomentLower
+PASS InwardCapTransverseMoment elapsed 4.4 total 52
+START InwardCapProductMoment
+PASS InwardCapMomentLimit elapsed 3.9 total 53
+START InwardCapAxialScaling
+PASS SharpVarianceCoefficientExact elapsed 6.1 total 54
+START InwardCapCoefficientGap
+PASS InwardCapAxialScaling elapsed 3.7 total 55
+START IsometryTransportCore
+PASS InwardCapProductMoment elapsed 5.5 total 56
+START InwardCapActualHaarMoment
+PASS OutwardActualSharpMomentLower elapsed 8.6 total 57
+START SharpHausdorffDichotomy
+PASS InwardCapCoefficientGap elapsed 5.0 total 58
+START SharpAffineWitnessTransport
+PASS IsometryTransportCore elapsed 3.6 total 59
+START OutwardConeWitnessBody
+PASS SharpHausdorffDichotomy elapsed 4.2 total 60
+START OutwardConeWitnessRoot
+PASS SharpAffineWitnessTransport elapsed 4.7 total 61
+START OutwardWitnessSignedMoment
+PASS InwardCapActualHaarMoment elapsed 8.1 total 62
+START InwardCapActualLimit
+PASS OutwardConeWitnessBody elapsed 6.7 total 63
+START OutwardConeWitnessOuter
+PASS OutwardConeWitnessRoot elapsed 5.6 total 64
+START SharpVolumeNormalizationScalar
+PASS OutwardWitnessSignedMoment elapsed 4.4 total 65
+START SharpVolumeNormalizationHaar
+PASS InwardCapActualLimit elapsed 6.3 total 66
+START InwardCapUniformDirection
+PASS OutwardConeWitnessOuter elapsed 5.5 total 67
+START OutwardConeWitnessSlice
+PASS SharpVolumeNormalizationHaar elapsed 5.5 total 68
+START SharpEqualVolumeRadius
+PASS SharpVolumeNormalizationScalar elapsed 6.1 total 69
+START SharpVolumeNormalizationActualError
+PASS InwardCapUniformDirection elapsed 6.6 total 70
+START SharpAllConvexMomentLower
+PASS SharpEqualVolumeRadius elapsed 4.3 total 71
+START SharpNormalizationLimit
+PASS SharpVolumeNormalizationActualError elapsed 4.9 total 72
+START SharpVolumeNormalizationGeometry
+PASS OutwardConeWitnessSlice elapsed 7.4 total 73
+START OutwardConeWitnessFibers
+PASS SharpNormalizationLimit elapsed 4.3 total 74
+PASS SharpAllConvexMomentLower elapsed 5.6 total 75
+START SharpAllConvexVarianceLower
+PASS OutwardConeWitnessFibers elapsed 4.9 total 76
+START OutwardConeWitnessMismatch
+PASS SharpVolumeNormalizationGeometry elapsed 6.4 total 77
+START SharpVolumeNormalizationGeometricError
+PASS SharpVolumeNormalizationGeometricError elapsed 4.8 total 78
+START SharpNormalizationHausdorff
+PASS SharpAllConvexVarianceLower elapsed 7.7 total 79
+START SharpAllScaleVarianceLower
+PASS SharpAllScaleVarianceLower elapsed 5.6 total 80
+START SharpLocalVarianceEnvelope
+PASS SharpNormalizationHausdorff elapsed 6.3 total 81
+START SharpNormalizationMismatch
+START SharpNormalizationHausdorffLimit
+PASS SharpNormalizationHausdorffLimit elapsed 3.9 total 82
+START SharpNormalizationNativeLimit
+PASS SharpLocalVarianceEnvelope elapsed 4.8 total 83
+START SharpAllScaleEnvelope
+PASS SharpNormalizationMismatch elapsed 5.2 total 84
+START SharpRawMismatch
+PASS OutwardConeWitnessMismatch elapsed 19.2 total 85
+START OutwardConeWitnessVolume
+PASS SharpNormalizationNativeLimit elapsed 5.4 total 86
+PASS SharpAllScaleEnvelope elapsed 6.0 total 87
+PASS OutwardConeWitnessVolume elapsed 4.2 total 88
+START OutwardConeWitnessAnnulus
+START OutwardConeWitnessMomentFubini
+PASS SharpRawMismatch elapsed 7.0 total 89
+START SharpNormalizationMismatchNative
+PASS SharpNormalizationMismatchNative elapsed 7.8 total 90
+START SharpRawWitnessVarianceTransfer
+PASS OutwardConeWitnessMomentFubini elapsed 10.6 total 91
+START OutwardConeWitnessMomentError
+PASS OutwardConeWitnessAnnulus elapsed 15.7 total 92
+START OutwardWitnessAmbientReverse
+PASS SharpRawWitnessVarianceTransfer elapsed 8.4 total 93
+PASS OutwardWitnessAmbientReverse elapsed 6.5 total 94
+PASS OutwardConeWitnessMomentError elapsed 16.0 total 95
+START OutwardConeWitnessPolynomial
+PASS OutwardConeWitnessPolynomial elapsed 4.5 total 96
+START OutwardConeWitnessMomentLimit
+PASS OutwardConeWitnessMomentLimit elapsed 5.8 total 97
+START OutwardWitnessCalibrationDimension
+PASS OutwardWitnessCalibrationDimension elapsed 6.1 total 98
+START SharpCalibratedRawWitness
+PASS SharpCalibratedRawWitness elapsed 4.9 total 99
+START SharpVarianceOptimalCoefficient
+PASS SharpVarianceOptimalCoefficient elapsed 4.2 total 100
+START SharpVarianceAllScaleOptimal
+PASS SharpVarianceAllScaleOptimal elapsed 4.7 total 101
+START SharpCanonicalPositiveVolume
+PASS SharpCanonicalPositiveVolume elapsed 4.4 total 102
+START SharpVarianceMaximalCoefficient
+PASS SharpVarianceMaximalCoefficient elapsed 3.4 total 103
+FINAL 103 / 103 failed {} elapsed 199.29023671150208

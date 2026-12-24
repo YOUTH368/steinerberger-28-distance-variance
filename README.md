@@ -340,3 +340,6 @@ the inward geometric lower is uniform over directions; the candidate scalar cone
 
 
 [Actual ambient outward moment lower bound](steinerberger-28-sharp-local-geometry/OutwardAmbientMomentLower.lean): exact ambient Haar-preserving transport and actual radial moment lower in terms of the physical top-profile integral, independently checked. Full scalar calibration and optimal actual variance coefficient remain separate.
+
+
+**[Sharp actual outward-apex radial moment lower](steinerberger-28-sharp-local-geometry/OutwardActualSharpMomentLower.lean)**: genuine equal-volume compact convex body with actual outward apex and ball sandwich satisfies the calibrated sharp leading radial defect bound with explicit O(h) normalized remainder. Physical Haar polar integration and angular calibration are formalized. Also [matching actual variance conversion](steinerberger-28-sharp-local-geometry/SharpVarianceWitnessLimitNative.lean) yields the two-sided leading factor from any witness family with the stated moment and mismatch rates. The explicit geometric matching witness and full unconditional sharp coefficient remain separate.

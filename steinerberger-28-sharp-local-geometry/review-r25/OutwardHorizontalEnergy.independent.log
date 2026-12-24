@@ -1,0 +1,2 @@
+'OutwardTopGraph.horizontal_energy_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.horizontal_calibrated_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

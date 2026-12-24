@@ -1,0 +1,3 @@
+'SharpVarianceLocal.variance_remainder_scaled_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpVarianceLocal.variance_remainder_scaled_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpVarianceLocal.variance_scaled_limit_from_moment' depends on axioms: [propext, Classical.choice, Quot.sound]

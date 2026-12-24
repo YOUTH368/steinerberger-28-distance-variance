@@ -87,3 +87,12 @@ Ten new exact modules passed strict author and separately compiled source-first 
 
 
 [OutwardAmbientMomentLower.lean](OutwardAmbientMomentLower.lean), SHA-256 f3001950b55b2e21d32eb19ec3c497904ef96d861f9ffd75bed3f8a86922cc20, proves the actual normalized ambient moment-defect lower bound in terms of the horizontal top-profile integral for a compact convex equal-volume competitor with a genuine outward apex and the stated ball sandwich. Actual Haar-preserving linear coordinates and exact weighted symmetric-difference identity included. Both new exact sources passed strict author and separate fresh review. Horizontal dilation/angular calibration and the sharp witness are not yet closed in Lean.
+
+
+## R25 Sharp outward-apex radial moment lower and matching variance conversion
+
+[OutwardActualSharpMomentLower.lean](OutwardActualSharpMomentLower.lean), SHA-256 745cd6efa4d2778f0497c0c54ceae757b256b55fac565d82574ea4426bab4e6a, proves the actual normalized radial defect G for d≥2 compact convex equal-volume K with ball sandwich B_(1−h)⊂K⊂B_(1+h), actual attaining outward apex (1+h)e, and 0<h≤1/64, obeys G/h^((d+3)/2)≥D*−h C(e), where D*=8(ω_(d−1)/ω_d)U^(d−1)/(d²(d+1)(d+3)), U²=2(d+2)/d, and C(e) is the explicit positive finite error constant. The actual Haar polar integration, horizontal scaling, and sharp concave-ray calibration have been formalized; no abstract profile condition remains. Full Hausdorff inward/outward case assembly and geometric matching witness remain separate.
+
+[SharpVarianceWitnessLimitNative.lean](SharpVarianceWitnessLimitNative.lean), SHA-256 957f88dd28ea3b97d33f0069e8f4e8495d9170400f9ea03bfc0c2718b33c45fa, proves actual two-sided leading variance transfer: for a family of centered normalized convex competitors with positive Hausdorff distances H tending to zero, G/H^A→D, G=O(H^A), mismatch fraction Δ=O(H^(A−1)), A>2, and a uniform radius bound, the true variance quotient tends to (2−2 M_B I)D. I is the actual boundary derivative integral; no signed-kernel theorem assumed. The numerical evaluation of I and constructing the explicit sharp witness with the needed actual rates remain separate.
+
+All twelve new modules passed author and fresh independent strict source-first compilation, with standard axioms only. One unchanged public scalar calibration source was independently recompiled as a prerequisite. See review-r25/ for exact logs. No claim of a fresh cold every-dependency replay. AI assistance used.

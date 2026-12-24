@@ -352,3 +352,6 @@ the inward geometric lower is uniform over directions; the candidate scalar cone
 
 
 [Constructive cone witness geometry](steinerberger-28-sharp-local-geometry/OutwardConeWitnessOuter.lean): actual compact convex cone construction, calibrated quadratic join, exact inner/outer top and bottom. Strict independent Lean verified. Matching upper integral estimates remain in progress.
+
+
+[Actual cone witness fiber and volume bound](steinerberger-28-sharp-local-geometry/OutwardConeWitnessVolume.lean): exact symmetric-difference fibers, uniform physical slice error and full Haar mismatch bound of order h^((d+1)/2). Strict independently verified. Integrated moment leading limit and normalization remain separate.

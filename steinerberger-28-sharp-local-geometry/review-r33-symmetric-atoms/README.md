@@ -1,0 +1,11 @@
+# R33 symmetric sharp defect localization and projective half-height bound neutral strict PASS
+Three exact author-confirmed modules fresh independently compiled sequential Lean4.33.1 -j1 warningAsError default async exit0, no author oleans reused, 5 standard printed checkpoints. Exact recursive closure 133 (130 prior independently verified actual geometry sources and their artifacts, 3 new).
+Mathematical audit PASS:
+1. SymmetricDefectTest: true weighted radial defect over measurable symmetric difference between K and unit ball, compact K ensures bounded/integrable. Two 4√h patch neighborhoods disjoint under named separation, complement partition. Continuous bounded Lipschitz f localization error each patch bounded by 4 L √h times actual patch moment, complement bounded by M times actual remainder. Positive unit ball volume & h^((d+3)/2) normalize. No supplied minimizer.
+2. SymmetricDefectAtoms: arbitrary dimension ≥2, admissible centrally symmetric asymptotically optimal filter families h>0→0 with variance ratio→2C_d, genuine selected attaining outward apices ±e. Prior independent exhaustion yields both patch masses→D_d and remainder→0; error estimate provides moving two-atom convergence for actual uniformly bounded uniformly Lipschitz continuous tests (test and axes may vary). Existential two-axis theorem uses true attaining apices from previous independent localization. No assertion arbitrary unbounded or discontinuous test; no named limiting axes or exact finite measure two-atom structure.
+3. SymmetricNearApexDirections: any actual point rf in closure body, unit f, r≥1+h/2, eventually min‖e−f‖,‖−e−f‖ ≤8√h. Contradiction: third patch disjoint from both existing patches if both distances larger; actual uniform positive near-apex patch moment lower versus o(1) exhausted remainder. Correct projective O(√h) bound, not sharper o(√h), no assertion for smaller heights or literal direction uniqueness. No public writes.
+
+Exact source hashes:
+`878cd7e768779e2dde4142dd35f97002b1e0e5df202a9178d4a7df86b334e1aa`  SymmetricDefectTest.lean
+`5b9c9b4c7f8e7314cf5ce15c8a4bd439699c40182ec50f7d46b1c135dab0fea6`  SymmetricDefectAtoms.lean
+`17aabfa7eb236e57ee8193f7ef6bbfd7158ddd3129c01eb923a4889971977f40`  SymmetricNearApexDirections.lean

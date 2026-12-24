@@ -1,0 +1,6 @@
+'SharpMomentGeometry.third_patch_moment_le_symmetric_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_near_apex_projective_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

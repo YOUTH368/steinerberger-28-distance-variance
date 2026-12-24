@@ -179,3 +179,6 @@ SymmetricApexPatchBudget
 SymmetricApexPatchSaturation
 SymmetricApexExistence
 SymmetricApexLocalization
+SymmetricDefectTest
+SymmetricDefectAtoms
+SymmetricNearApexDirections

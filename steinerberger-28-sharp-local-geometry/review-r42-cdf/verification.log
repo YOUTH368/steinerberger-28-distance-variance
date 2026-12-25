@@ -1,0 +1,19 @@
+AnnulusRadialCDF: exit 0
+'OutwardTopGraph.transverse_annulus_masked_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.transverse_annulus_positive_radial_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MaskedMeasureSymmDiff: exit 0
+'OutwardTopGraph.abs_measureReal_inter_sub_le_symmDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.normalized_abs_measureReal_inter_sub_le_symmDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+NegativeProjectedRadialCDF: exit 0
+'OutwardTopGraph.moving_transverse_masked_volume_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.moving_transverse_conditional_radial_cdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_projected_negative_conditional_radial_cdf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_projected_negative_conditional_radial_cdf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

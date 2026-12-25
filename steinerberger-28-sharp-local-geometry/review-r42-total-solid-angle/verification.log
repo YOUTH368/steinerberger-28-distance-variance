@@ -1,0 +1,25 @@
+TotalNegativeRayCone: exit 0
+'SharpMomentGeometry.measurableSet_totalNegativeRayCone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.rayDirection_neg_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.positive_inner_of_short_unit_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.totalNegativeRayCone_eq_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.totalNegativeRayCone_real_volume_eq_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+TotalSolidAngleLimit: exit 0
+'SharpMomentGeometry.asymptotic_optimal_total_solid_angle_volume_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_total_solid_angle_volume_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SolidAngleProbabilityFraction: exit 0
+'SharpMomentGeometry.scaledTotalSolidAngleFraction_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_total_solid_angle_fraction_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_total_solid_angle_fraction_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

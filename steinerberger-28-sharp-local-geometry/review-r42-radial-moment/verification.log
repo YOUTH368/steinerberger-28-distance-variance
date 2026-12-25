@@ -1,0 +1,20 @@
+RadialAnnulusHaarPowerMoment: exit 0
+'OutwardTopGraph.closedBall_haar_radial_power_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.ball_closedBall_haar_radial_power_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.radialAnnulus_normalized_haar_power_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.transverse_radialAnnulus_normalized_haar_power_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+TransverseAnnularMomentSqueeze: exit 0
+'OutwardTopGraph.transverse_haar_power_moment_tendsto_of_rescaled_negative_annular_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+ActualNegativeProjectedHaarPowerMoment: exit 0
+'SharpMomentGeometry.asymptotic_optimal_projected_negative_haar_power_moment_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_projected_negative_haar_power_moment_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

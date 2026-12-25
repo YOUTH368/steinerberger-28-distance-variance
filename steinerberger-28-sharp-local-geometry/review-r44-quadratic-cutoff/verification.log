@@ -1,0 +1,5 @@
+VarianceCutoffQuadratic: exit 0
+'ConvexDistancePolar.unitBall_innerSpaceMean_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.explicitVarianceConversionCutoff_ge_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

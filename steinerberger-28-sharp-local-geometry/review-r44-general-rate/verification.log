@@ -1,0 +1,6 @@
+ExplicitProfileSqrtHeightRate: exit 0
+'SharpMomentGeometry.profile_budget_sqrt_height_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.variance_profile_coercivity_sqrt_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.variance_profile_small_of_sqrt_height_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

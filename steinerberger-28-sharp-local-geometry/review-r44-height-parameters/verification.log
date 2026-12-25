@@ -1,0 +1,6 @@
+VarianceSqrtHeightScale: exit 0
+'SharpMomentGeometry.varianceSqrtHeightCutoff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.variance_sqrt_height_conversion_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.outward_profile_budget_constants_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -297,3 +297,6 @@ ExplicitVarianceRadialGap
 ExplicitVarianceConversionCutoff
 ExplicitUnitVarianceMomentConversion
 ExplicitQuantitativeVarianceProfile
+VarianceCutoffQuadratic
+VarianceSqrtHeightScale
+ExplicitProfileSqrtHeightRate

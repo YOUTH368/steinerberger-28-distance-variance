@@ -29,3 +29,15 @@ Lean 4.33.1; the exact Mathlib revision is in lakefile.toml. Run:
 Proof prose CC BY 4.0; Lean source MIT. AI assistance was used. No assertion of mathematical peer review or absolute priority.
 
 Compatibility note: CanonicalShellEquality and CanonicalShapeMaster each prove some of the same auxiliary declarations in the same namespace. They are independently replayable modules, but should not be imported together as-is into one Lean environment. The master imports the ball/isometry chain; the equality helper is an alternative proof path. A future fully linked assembly will share these helpers without duplicate declarations.
+
+## R50: completed Lebesgue sets and sharp physical-volume constants
+
+Five additional exact-source modules independently replayed with warnings as errors:
+
+- **CanonicalLineMaster:** unconditional common optimizer classification for every real finite-dimensional inner-product space of rank one, not merely a native-model premise.
+- **CanonicalPositiveValue:** actual extended variance is strictly positive for every positive finite-volume uniform law in nontrivial Euclidean space, even without a moment assumption.
+- **CanonicalCompletedMeasurable:** a set measurable in the completion of Borel Haar measure has an equal-volume Borel representative with exactly the same uniform law. Consequently the finite positive sharp value, complete equality criterion and nonconvexity conclusion transfer to all Lebesgue-measurable competitors, **conditional on** the Borel canonical-shape assertion.
+- **CanonicalDilationSharp:** any attained actual unit-physical-volume minimum transports by dilation to an attained minimum at each positive finite physical volume v, with the exact factor v^(2/d).
+- **UnitSharpValue:** defines the literal infimum of actual extended variance over Borel regions and proves it is the attained scaled value, with finite unit-volume coefficient, **conditional on** the unit-volume canonical-shape assertion.
+
+These five new exact source files passed independent delta replay against earlier exact independently verified prerequisites (eight standard-axiom endpoint checks). This is not a new cold build of every original dimension package; the genuinely unconditional all-dimension import assembly is still pending.

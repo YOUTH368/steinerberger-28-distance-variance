@@ -522,3 +522,8 @@ The original fixed-volume minimizing-shape classification was already proved in 
 [Canonical positive dilation](steinerberger-28-all-dimension-assembly/CanonicalDilation.lean) independently verifies the actual extended variance factor s², Haar volume factor s^d, exact uniform-law dilation and fixed-value transport. It includes infinite variance and is an exact general scaling theorem, not a replacement for the actual assembled dimensional minimizer theorem.
 
 [Actual dimension-one ambient transfer](steinerberger-28-all-dimension-assembly/CanonicalLineAnySpace.lean): the unchanged strict interval source and two new wrappers were independently rebuilt. The completed canonicalBallAt theorem now applies to every real finite-dimensional inner-product space of dimension one and positive finite volume, with no native-case theorem premise. Higher dimension actual branch assembly remains separate.
+
+
+### R50: positive sharp values, completed Lebesgue sets and exact scaling
+
+[Five further independently source-replayed modules](steinerberger-28-all-dimension-assembly/#r50-completed-lebesgue-sets-and-sharp-physical-volume-constants) complete the actual unconditional rank-one master theorem, strict positivity of extended uniform-law variance, completion-measurable representative and optimizer-equality transfer, and exact attained fixed-volume scaling for the literal variance infimum. The latter classification/infimum conclusions use the stated Borel or unit-volume canonical-shape premise. All eight fresh endpoint checks used standard axioms. The previously verified separate dimension packages remain the source of the all-dimensional mathematical classification; their single-environment unconditional import assembly is not yet complete.

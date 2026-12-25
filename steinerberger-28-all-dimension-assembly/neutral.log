@@ -68,3 +68,27 @@ Steinerberger28LineExtended.neutral.exit: 0
 CanonicalLineNative.neutral.exit: 0
 'ShellCanonicalIso.canonicalBallAt_dim_one' depends on axioms: [propext, Classical.choice, Quot.sound]
 CanonicalLineAnySpace.neutral.exit: 0
+
+R50 fresh independent source-first strict checks:
+CanonicalPositiveValue exact source SHA256: 9f080334b3a9059d1d8d6415cc72b3ed423802201177eddd833c74f0e61fd40d
+exit: 0
+'ShellCanonicalIso.fixedUniform_extendedVariance_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+CanonicalLineMaster exact source SHA256: 96d2156dc595b241e79213d4f837bd03ba6ed7672573873c6a70e94f8bb5bfea
+exit: 0
+'ShellCanonicalIso.canonicalShapeAt_dim_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+CanonicalDilationSharp exact source SHA256: fd9d969bae4d14c638468cd7002879f1d608bb0b3dc73b11c4231074f00b9fbd
+exit: 0
+'ShellCanonicalIso.attained_fixedValue_scale_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+CanonicalCompletedMeasurable exact source SHA256: f677f93a06b91c2ff46be9bd2ab3f6747be2e82cf35473f033e0659fba3986b8
+exit: 0
+'ShellCanonicalIso.fixedUniform_borel_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShapeAt_completed_exact_value_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnitSharpValue exact source SHA256: 85d0c3ae61365326b4eeea9a7c35f1cd7bb8e84d39aa2032e090802bd308de4d
+exit: 0
+'ShellCanonicalIso.fixedSharpValue_eq_of_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpValue_scaling_of_canonical_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpValue_real_coefficient_of_canonical_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

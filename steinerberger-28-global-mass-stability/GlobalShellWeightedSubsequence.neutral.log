@@ -1,0 +1,3 @@
+'Steinerberger28Stability.centered_minimizing_sequence_weighted_shell_subseq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

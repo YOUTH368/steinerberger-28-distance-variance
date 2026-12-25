@@ -26,5 +26,10 @@ cp "$here/../steinerberger-28-convex-gap/Steinerberger28ConvexGap.leanpart" "$tm
 } > "$tmp/Full.lean"
 (cd "$tmp" && printf '%s\n' '582028b21042c409f76540182c4559bbb25f83fd3292776c331eb758397b96a9  Full.lean' | sha256sum -c -)
 sha256sum -c SHA256SUMS
-cp GlobalShellMassStability.lean GlobalShellMassActual.lean "$tmp/"
-lake env sh -c 'cd "$1"; export LEAN_PATH="$1:$LEAN_PATH"; for m in Full GlobalShellMassStability GlobalShellMassActual; do lean -j1 -DElab.async=false -DwarningAsError=true -o "$m.olean" "$m.lean"; done' sh "$tmp"
+cp GlobalShellMassStability.lean GlobalShellMassActual.lean GlobalShellWeightedSubsequence.lean "$tmp/"
+(
+ cd "$here/../steinerberger-28-global-stability-moments"
+ sha256sum -c SHA256SUMS
+ cp WeakFirstMoment.lean WeakPairMoment.lean WeightedSymmDiff.lean "$tmp/"
+)
+lake env sh -c 'cd "$1"; export LEAN_PATH="$1:$LEAN_PATH"; for m in Full GlobalShellMassStability GlobalShellMassActual WeakFirstMoment WeakPairMoment WeightedSymmDiff GlobalShellWeightedSubsequence; do lean -j1 -DElab.async=false -DwarningAsError=true -o "$m.olean" "$m.lean"; done' sh "$tmp"

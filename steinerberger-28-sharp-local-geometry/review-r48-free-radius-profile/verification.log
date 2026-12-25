@@ -1,0 +1,20 @@
+Independent strict replay; exact source hashes in SOURCE-SHA256SUMS.
+RadiusSupportExtrema: exit 0
+'SharpMomentGeometry.closedBall_radius_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.hausdorffDist_closedBall_radius_eq_support_extrema' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ActualFreeRadiusProfile: exit 0
+'SharpMomentGeometry.asymptotic_optimal_freeRadiusBall_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_freeRadiusBall_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+FreeRadiusMinimaxCore: exit 0
+'SharpMomentGeometry.center_norm_le_sum_free_radius_hausdorff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.oneTip_free_radius_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.twoTip_free_radius_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.twoTip_free_radius_attains' depends on axioms: [propext, Classical.choice, Quot.sound]

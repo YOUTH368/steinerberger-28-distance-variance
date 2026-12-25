@@ -343,3 +343,6 @@ HausdorffSupportShift
 ActualTranslatedHausdorffProfile
 TranslatedBallMinimaxCore
 ActualTranslatedBallMinimax
+RadiusSupportExtrema
+ActualFreeRadiusProfile
+FreeRadiusMinimaxCore

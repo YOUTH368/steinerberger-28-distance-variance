@@ -1,0 +1,77 @@
+r45-support-next-neutral
+SupportAxisCore: exit 0
+'SharpMomentGeometry.bodySupport_lower_of_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.bodySupport_excess_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SupportAxisActual: exit 0
+'SharpMomentGeometry.asymptotic_optimal_support_axis_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_support_projective_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_support_away_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_support_away_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+r45-centered-depth-neutral
+CenteredSupportDepth: exit 0
+'SharpMomentGeometry.centeredSupportSlack_eq_centeredInradius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_centeredSupportSlack_depth_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_centeredSupportSlack_depth_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_support_min_axis_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_support_min_projective_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SupportMinSelection: exit 0
+'SharpMomentGeometry.asymptotic_optimal_support_min_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_freeInradius_depth_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+r45-free-slack-neutral
+FreeInballTransfer: exit 0
+'SharpMomentGeometry.freeInradius_support_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.freeInradius_support_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FreeInballRadiusLimit: exit 0
+'SharpMomentGeometry.opposite_direction_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.freeInradius_depth_limit_of_support_localization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+r45-actual-free-radius-neutral
+ActualFreeInballRadius: exit 0
+'SharpMomentGeometry.actual_sharp_support_localization_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_freeInradius_depth_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+r45-off-tip-neutral
+OffTipDirection: exit 0
+'SharpMomentGeometry.exists_unit_orthogonal_of_dim_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.unit_approx_away_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.near_max_dot_away_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+r45-free-center-generic-neutral
+FreeInballCenterConstraint: exit 0
+'SharpMomentGeometry.inscribed_center_norm_le_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.inscribed_center_norm_le_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.inscribed_center_scaled_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FreeInballCenterLimit: exit 0
+'SharpMomentGeometry.freeInball_center_distance_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.freeInball_center_shift_of_support_localization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+

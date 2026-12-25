@@ -1,0 +1,8 @@
+CouplingTranslation: exit 0
+'GlobalVarianceStability.translated_coupling_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalVarianceStability.couplingSquaredCost_translate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalVarianceStability.couplingSquaredCost_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CouplingWeightedBound: exit 0
+'GlobalVarianceStability.restricted_set_mass_transport_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalVarianceStability.restricted_set_mass_transport_lt' depends on axioms: [propext, Classical.choice, Quot.sound]

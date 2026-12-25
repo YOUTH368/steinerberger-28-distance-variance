@@ -316,3 +316,13 @@ LinearVarianceConversionCutoff
 VarianceCutoffLinear
 LinearProfileCoercivity
 LinearProfileDirect
+SupportAxisCore
+SupportAxisActual
+CenteredSupportDepth
+SupportMinSelection
+FreeInballTransfer
+FreeInballRadiusLimit
+ActualFreeInballRadius
+OffTipDirection
+FreeInballCenterConstraint
+FreeInballCenterLimit

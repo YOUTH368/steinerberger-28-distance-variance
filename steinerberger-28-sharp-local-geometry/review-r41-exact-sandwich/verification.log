@@ -1,0 +1,16 @@
+NegativeProjectedParametrization: exit 0
+'SharpMomentGeometry.projected_unit_ray_parametrization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.strict_top_radius_forces_missing_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NegativeProjectedExactSandwich: exit 0
+'SharpMomentGeometry.projected_negative_exact_rescaled_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+NegativeProjectedExactSandwichActual: exit 0
+'SharpMomentGeometry.asymptotic_optimal_projected_negative_exact_annular_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_projected_negative_exact_annular_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,15 @@
+NearDeepestRayTransfer: exit 0
+'SharpMomentGeometry.near_deepest_ray_of_localized_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NearDeepestRayActual: exit 0
+'SharpMomentGeometry.asymptotic_optimal_near_deepest_ray_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_near_deepest_ray_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+NearDeepestRaySymmetricUnoriented: exit 0
+'SharpMomentGeometry.symmetric_asymptotic_optimal_near_deepest_ray_radius_unoriented' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

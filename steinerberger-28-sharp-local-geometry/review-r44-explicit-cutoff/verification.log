@@ -1,0 +1,31 @@
+ExplicitDistanceKernelRemainder: exit 0
+'ConvexDistancePolar.radialKernelSlope_abs_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.distanceKernelRemainder_coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.distanceKernelRemainder_fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.distanceKernelRemainder_far_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ExplicitBallPotentialRemainder: exit 0
+'ConvexDistancePolar.unitBallProb_real_closedBall_le_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.actual_ball_potential_explicit_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+ExplicitBallSquaredLinearization: exit 0
+'ConvexDistancePolar.explicitRadialLinearizationCutoff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.actual_unitBall_radial_derivative_abs_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolar.actual_unitBall_radial_linearization_explicit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+ExplicitVarianceRadialGap: exit 0
+'ConvexDistancePolar.actual_variance_local_radial_gap_explicit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+ExplicitVarianceConversionCutoff: exit 0
+'ConvexDistancePolar.explicitVarianceConversionCutoff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.actual_convex_variance_local_explicitLeadingFactor_with_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

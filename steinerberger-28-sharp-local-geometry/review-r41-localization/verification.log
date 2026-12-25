@@ -1,0 +1,30 @@
+InwardRadialSeparation: exit 0
+'SharpMomentGeometry.projection_support_inner_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.inward_radial_deficiency_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+InwardLocalizedCap: exit 0
+'SharpMomentGeometry.inward_cap_subset_local_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.localized_inward_cap_moment_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.inward_cap_coefficient_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+InwardScaledCapUniform: exit 0
+'SharpMomentGeometry.inward_level_cap_coefficient_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.inward_scaled_cap_eventual_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NegativeRadialLevelAxisBound: exit 0
+'SharpMomentGeometry.asymptotic_optimal_negative_radial_axis_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SymmetricNegativeRadialLevelAxisBound: exit 0
+'SharpMomentGeometry.symmetric_asymptotic_optimal_negative_radial_projective_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SignedRadialLocalization: exit 0
+'SharpMomentGeometry.asymptotic_optimal_signed_radial_localization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_signed_radial_localization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

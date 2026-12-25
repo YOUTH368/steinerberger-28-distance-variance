@@ -1,0 +1,31 @@
+NegativeRadialTopRay: exit 0
+'OutwardTopGraph.top_ray_no_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.axis_top_point_no_radial_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NegativeRadialProjectedInner: exit 0
+'OutwardTopGraph.axis_top_missing_radial_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NegativeRadialProjectedOuter: exit 0
+'OutwardTopGraph.missing_radial_direction_axis_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NegativeRadialUnitAnnulus: exit 0
+'SharpMomentGeometry.unit_admissible_closure_annulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NegativeRadialProjectionDefs: exit 0
+'SharpMomentGeometry.negative_proj_norm_le_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.projective_chord_eq_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.local_negative_top_to_projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.projected_negative_to_local_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NegativeProjectedAnnulus: exit 0
+'SharpMomentGeometry.projected_negative_radial_annulus_of_localization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+NegativeProjectedAnnulusActual: exit 0
+'SharpMomentGeometry.asymptotic_optimal_projected_negative_radial_annulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_projected_negative_radial_annulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

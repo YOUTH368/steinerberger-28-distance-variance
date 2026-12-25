@@ -1,0 +1,53 @@
+CalibratedNegativeRadialLevel: exit 0
+'OutwardTopGraph.calibrated_negative_depth_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.calibrated_negative_radial_level_radius_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+CalibratedNegativeDimension: exit 0
+'OutwardTopGraph.calibratedRadius_sq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.calibratedRadius_sq_gt_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.calibratedNegativeDepth_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.calibratedNegativeDimension_radius_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RadialAnnulusClamp: exit 0
+'OutwardTopGraph.continuous_negative_inner_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.continuous_negative_outer_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.radial_rescale_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.radial_annulus_clamp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.radial_annulus_hausdorff_le_of_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CalibratedNegativeRadiusContinuity: exit 0
+'OutwardTopGraph.calibrated_negative_radii_nearby' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NegativeAnnulusHausdorffTransfer: exit 0
+'OutwardTopGraph.negative_annuli_tendsto_of_eventually_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SharpActualNegativeLevelShape: exit 0
+'OutwardTopGraph.calibrated_radial_profile_negative_level_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OutwardTopGraph.negative_annulus_sandwich_of_signed_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_actual_radial_negative_sublevel_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SharpActualNegativeAnnulusHausdorff: exit 0
+'OutwardTopGraph.actualNegativeTopSublevel_sandwich_of_pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_actual_negative_annulus_hausdorff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SymmetricActualNegativeLevelShape: exit 0
+'SharpMomentGeometry.symmetric_asymptotic_optimal_actual_radial_negative_sublevel_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SymmetricActualNegativeAnnulusHausdorff: exit 0
+'SharpMomentGeometry.symmetric_asymptotic_optimal_actual_negative_annulus_hausdorff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

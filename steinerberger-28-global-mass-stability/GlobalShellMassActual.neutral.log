@@ -1,0 +1,3 @@
+'Steinerberger28Stability.prescribed_volume_extended_shell_mass_stability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

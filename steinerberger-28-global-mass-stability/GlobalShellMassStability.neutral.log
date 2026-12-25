@@ -1,0 +1,5 @@
+'Steinerberger28Stability.translate_finite_pair_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Steinerberger28Stability.map_translated_open_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Steinerberger28Stability.near_minimizers_close_to_minimizing_shell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

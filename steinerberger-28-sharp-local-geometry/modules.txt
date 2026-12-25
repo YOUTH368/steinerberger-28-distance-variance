@@ -305,3 +305,5 @@ ExplicitQuantitativeSymmetricVarianceProfile
 ExplicitSymmetricProfileSqrtHeightRate
 ExplicitProfileRootModulus
 ExplicitSymmetricProfileRootModulus
+BodySupportCore
+FreeInball

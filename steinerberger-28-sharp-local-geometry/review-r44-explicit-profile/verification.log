@@ -1,0 +1,11 @@
+ExplicitUnitVarianceMomentConversion: exit 0
+'SharpMomentGeometry.unit_variance_moment_conversion_with_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.unit_moment_profile_residual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ExplicitQuantitativeVarianceProfile: exit 0
+'SharpMomentGeometry.variance_profile_coercivity_with_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.variance_profile_small_of_budget_with_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -295,3 +295,5 @@ ExplicitBallPotentialRemainder
 ExplicitBallSquaredLinearization
 ExplicitVarianceRadialGap
 ExplicitVarianceConversionCutoff
+ExplicitUnitVarianceMomentConversion
+ExplicitQuantitativeVarianceProfile

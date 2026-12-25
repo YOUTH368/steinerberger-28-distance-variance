@@ -1,0 +1,10 @@
+ExplicitProfileRootModulus: exit 0
+'SharpMomentGeometry.truncated_profile_power_implies_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.variance_profile_root_modulus_sqrt_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+ExplicitSymmetricProfileRootModulus: exit 0
+'SharpMomentGeometry.symmetric_variance_profile_root_modulus_sqrt_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

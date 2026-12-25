@@ -1,0 +1,16 @@
+ProjectedHemisphereHomeomorph: exit 0
+'SharpMomentGeometry.projectedRayHemisphereHomeomorph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.isOpen_projectedNegativeRadialSet_of_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+ProjectedNegativeActualOpen: exit 0
+'SharpMomentGeometry.projectedNegativeRadialSet_eventually_open_of_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_projected_negative_radial_open' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_projected_negative_radial_open' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

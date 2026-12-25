@@ -1,0 +1,41 @@
+RadialAnnulusHaarVolume: exit 0
+'OutwardTopGraph.radialAnnulus_normalized_haar_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.transverse_radialAnnulus_normalized_haar_volume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OutwardTopGraph.radialAnnulus_measureReal_mono_of_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+TransverseAnnularVolumeSqueeze: exit 0
+'OutwardTopGraph.transverse_haar_volume_tendsto_of_rescaled_negative_annular_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+ActualNegativeProjectedHaarVolume: exit 0
+'SharpMomentGeometry.asymptotic_optimal_projected_negative_haar_volume_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_projected_negative_haar_volume_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+AnnularSymmDiffBudget: exit 0
+'OutwardTopGraph.measureReal_symmDiff_le_common_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.normalized_symmDiff_le_common_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NegativeAnnulusEndpointOrder: exit 0
+'OutwardTopGraph.negative_radii_strictly_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.eventual_rescaled_negative_endpoints_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.radial_annulus_subset_of_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NegativeAnnulusSymmDiffLimit: exit 0
+'OutwardTopGraph.normalized_annular_symmDiff_tendsto_of_rescaled_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+NegativeProjectedSymmDiffActual: exit 0
+'SharpMomentGeometry.asymptotic_optimal_projected_negative_symmDiff_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_projected_negative_symmDiff_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

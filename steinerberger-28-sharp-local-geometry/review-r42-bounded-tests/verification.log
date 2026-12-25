@@ -1,0 +1,19 @@
+BoundedSetIntegralSymmDiff: exit 0
+'OutwardTopGraph.bounded_setIntegral_sub_le_symmDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MovingNormalizedSetIntegrals: exit 0
+'OutwardTopGraph.moving_normalized_setIntegral_diff_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ActualNegativeProjectedTests: exit 0
+'SharpMomentGeometry.projectedNegativeRadialSet_volume_lt_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.projected_negative_tests_of_symmDiff_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_projected_negative_bounded_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_projected_negative_bounded_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

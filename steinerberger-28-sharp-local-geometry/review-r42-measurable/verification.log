@@ -1,0 +1,16 @@
+ProjectedHemisphereChart: exit 0
+'SharpMomentGeometry.projectedRayChart_is_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.projectedRayProjection_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ProjectedNegativeMeasurable: exit 0
+'SharpMomentGeometry.continuous_projectedRayChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.continuous_projectedRayProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.projectedNegativeRadialSet_eq_chart_preimage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.measurableSet_projectedNegativeRadialSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.measurableSet_actual_projectedNegativeRadialSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

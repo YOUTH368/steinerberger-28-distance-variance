@@ -315,3 +315,4 @@ LinearVarianceRadialGap
 LinearVarianceConversionCutoff
 VarianceCutoffLinear
 LinearProfileCoercivity
+LinearProfileDirect

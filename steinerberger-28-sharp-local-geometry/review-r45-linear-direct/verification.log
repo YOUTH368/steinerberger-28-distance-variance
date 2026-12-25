@@ -1,0 +1,24 @@
+LinearProfileDirect: exit 0
+'SharpMomentGeometry.varianceLinearHeightCutoff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.variance_linear_height_conversion_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.profile_budget_linear_height_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.variance_profile_coercivity_linear_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.variance_profile_small_of_linear_height_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_variance_profile_coercivity_linear_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_variance_profile_small_of_linear_height_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.variance_profile_root_modulus_linear_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_variance_profile_root_modulus_linear_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

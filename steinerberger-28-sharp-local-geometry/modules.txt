@@ -336,3 +336,10 @@ InballCenterProfiles
 InballCenterSetError
 ActualOneTipCenterSet
 ActualTwoTipCenterSet
+OuterSupportCore
+OuterSupportProfile
+ActualOuterSupportProfile
+HausdorffSupportShift
+ActualTranslatedHausdorffProfile
+TranslatedBallMinimaxCore
+ActualTranslatedBallMinimax

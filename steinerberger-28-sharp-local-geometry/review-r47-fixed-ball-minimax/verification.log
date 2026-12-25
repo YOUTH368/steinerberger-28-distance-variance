@@ -1,0 +1,46 @@
+OuterSupportCore: independent exit 0
+'SharpMomentGeometry.bodyOuterSupport_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.body_subset_closedBall_iff_outerSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OuterSupportProfile: independent exit 0
+'SharpMomentGeometry.outerSupport_profile_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.outerSupport_single_tip_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.outerSupport_two_tip_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ActualOuterSupportProfile: independent exit 0
+'SharpMomentGeometry.asymptotic_optimal_uniformOuterSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_uniformOuterSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+HausdorffSupportShift: independent exit 0
+'SharpMomentGeometry.bodySupport_sub_le_hausdorff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.hausdorffDist_closedBall_eq_support_extrema' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+ActualTranslatedHausdorffProfile: independent exit 0
+'SharpMomentGeometry.asymptotic_optimal_translatedUnitBall_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_translatedUnitBall_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+TranslatedBallMinimaxCore: independent exit 0
+'SharpMomentGeometry.center_norm_le_sum_hausdorff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.translated_profile_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.symmetric_bestTranslatedUnitBallHausdorff_eq_centered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+ActualTranslatedBallMinimax: independent exit 0
+'SharpMomentGeometry.asymptotic_optimal_bestTranslatedUnitBall_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_axialTranslatedUnitBall_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_unit_bestTranslatedUnitBall_ratio_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,29 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+# Canonical optimizer transport and dimension-family interfaces
+
+The main problem in Steinerberger §28 is already covered by separate exact dimension-specific Lean theorems documented in the repository README. The source inventory in this directory records the **earlier public case-wise** classification and the scope of the proofs, at the specified fixed revision. It is an endpoint/byte audit, not a fresh all-case compiler run.
+
+The following new independently source-replayed modules formalize reusable, actual geometric transfer and optimizer-equality obligations for a consolidated statement:
+
+- CanonicalIsometry: actual extended pair-distance variance is preserved by a linear isometry equivalence, including infinite second moment, and canonical positive-hole shell optimization transports isometrically.
+- CanonicalModelDispatch: every equal-dimensional finite real inner-product space has a linear isometry equivalence; the exhaustive d≥5 model-dimension dispatch transfers the canonical-shell conclusion *given the case-specific canonical optimizer hypotheses*.
+- CanonicalFromSharp: obtains a common positive-hole shell canonical optimization statement from an actual sharp inequality/equality characterization and its stated witness hypotheses.
+- CanonicalShellEquality: upgrades canonical shell attainment and optimizer-to-translate classification to an exact optimizer iff translated-shell-a.e. statement, using actual extended variance invariance under translation and equality of uniform laws under null modifications.
+- EvenCertificateTransfer: conditional real-polynomial approximation sign and derivative transfer yielding a unique simple crossing. This is a generic ingredient for the alternative full-interval finite-even stationary proof; the arithmetic and actual analytic hypotheses are not discharged here.
+- CanonicalBallTransfer and CanonicalBallIsometry: actual closed ball finite benchmark, open/closed sphere-null equivalence, transfer of the sharp equality criterion to canonical ball optimization, and exact isometry transport, under the stated sharp-model hypotheses.
+- CanonicalShapeMaster: one actual common shape and optimizer characterization in all dimensions, including a finite benchmark, zero inner radius exactly in dimensions 1–4, positive hole and no convex representative in higher dimensions, and optimizer iff a.e. translated shell. This theorem is conditional on the earlier low/high native case assertions; it is not yet a compiled use of all of those source packages.
+- CanonicalShapeValue: from the common shape assertion, there is a finite sharp extended variance value and literal inequality/equality-if-and-only-if for all same-volume Borel competitors. Conditional on that canonical-shape assertion.
+
+These modules **do not claim** a single fully linked unconditional all-dimensional formal theorem or prove the cases from scratch. The actual case-specific endpoints in the preceding public releases cover the mathematical dimensional classification; the fresh modules simplify the pending combined source assembly and establish general transport and equality infrastructure. Source-level independent replay was strict (exit 0, standard axioms only); see neutral.log and SHA256SUMS.
+
+## Reproduce
+
+Lean 4.33.1; the exact Mathlib revision is in lakefile.toml. Run:
+
+    lake update
+    lake exe cache get
+    sh replay.sh
+
+Proof prose CC BY 4.0; Lean source MIT. AI assistance was used. No assertion of mathematical peer review or absolute priority.
+
+Compatibility note: CanonicalShellEquality and CanonicalShapeMaster each prove some of the same auxiliary declarations in the same namespace. They are independently replayable modules, but should not be imported together as-is into one Lean environment. The master imports the ball/isometry chain; the equality helper is an alternative proof path. A future fully linked assembly will share these helpers without duplicate declarations.

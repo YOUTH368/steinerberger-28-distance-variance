@@ -1,0 +1,39 @@
+Independent source-only replay: r49-canonical-isometry-neutral
+'ShellCanonicalIso.pairExtendedVariance_map_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.pairSecond_map_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_of_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_iff_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+CanonicalIsometry.neutral.exit: 0
+Independent source-only replay: r49-canonical-dispatch-neutral
+'ShellCanonicalIso.sameFinrankIsometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_iff_finrank_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.finrank_productModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_of_productModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+CanonicalModelDispatch.neutral.exit: 0
+Independent source-only replay: r49-canonical-from-sharp-neutral
+'ShellCanonicalIso.canonicalShellAt_from_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+CanonicalFromSharp.neutral.exit: 0
+Independent source-only replay: r49-shell-equality-independent
+'ShellCanonicalIso.pairExtendedVariance_map_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedUniform_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedUniform_ae_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_exact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+CanonicalShellEquality.neutral.exit: 0
+Independent source-only replay: r49-even-transfer-neutral
+'EvenShellCertificate.transfer_sign_and_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenShellCertificate.unique_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+EvenCertificateTransfer.neutral.exit: 0
+'ShellCanonicalIso.canonicalBallAt_of_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalBallAt_iff_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.closedBall_fixedCompetitor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.openBall_ae_eq_closedBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalBallAt_of_sharp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalBallAt_of_open_sharp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+CanonicalBallIsometry.neutral.exit: 0
+CanonicalBallTransfer.neutral.exit: 0
+'ShellCanonicalIso.translated_fixedValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShapeAt_of_dimension_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+CanonicalShapeMaster.neutral.exit: 0
+'ShellCanonicalIso.canonicalShapeAt_exact_value_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+CanonicalShapeValue.neutral.exit: 0

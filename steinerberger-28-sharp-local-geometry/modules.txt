@@ -329,3 +329,5 @@ FreeInballCenterLimit
 ActualFreeInballCenter
 UniformSupportSlack
 ActualUniformSupportSlack
+SymmetricUniformSupportSlack
+ActualSymmetricUniformSupportSlack

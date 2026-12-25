@@ -493,4 +493,8 @@ For actual calibrated near-extremizing convex bodies, support excess away from t
 
 The global moment package also includes exact generic coupling translation invariance and the weighted transport bound; no actual uniform global transport theorem is claimed.
 
-R45 follow-up independently verifies the actual unrestricted free-center limit: every maximal inball center x satisfies x/h + (D/2)e → 0, without claiming finite-height uniqueness. It also verifies the actual uniform bounded-center support-slack profile max(||z||, D + ⟨e,z⟩) for z in every fixed bounded ball (unrestricted). The symmetric two-tip uniform profile is not included in this strict independent snapshot.
+R45 follow-up independently verifies the actual unrestricted free-center limit: every maximal inball center x satisfies x/h + (D/2)e → 0, without claiming finite-height uniqueness. It also verifies the actual uniform bounded-center support-slack profile max(||z||, D + ⟨e,z⟩) for z in every fixed bounded ball (unrestricted). The symmetric two-tip uniform profile is included in the R46 follow-up below.
+
+
+### R46 symmetric uniform slack profile
+For actual origin-symmetric asymptotically optimal unit convex bodies, with the chosen exact outward apex e, the scaled centered-shift slack deficit tends uniformly over every fixed bounded ball of centers z to max(||z||, D + |⟨e,z⟩|), where D = 1/[d(d+2)]. Both the generic and actual symmetric modules passed independent strict Lean replay (the reused OffTipDirection prerequisite had already been published). No uniformity over unbounded z or finite-height uniqueness is claimed.

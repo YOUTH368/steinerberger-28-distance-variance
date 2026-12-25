@@ -1,0 +1,5 @@
+UnitBallInverseDistance: exit 0
+'ConvexDistancePolar.unitBall_inverse_distance_lintegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.unitBall_inverse_distance_integrable_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

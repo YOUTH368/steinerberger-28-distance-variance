@@ -1,0 +1,4 @@
+UnitBallQuadraticPotential: exit 0
+'ConvexDistancePolar.actual_ball_potential_quadratic_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,21 @@
+LinearBallSquaredRadius: exit 0
+'ConvexDistancePolar.linearRadialLinearizationCutoff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.actual_unitBall_radial_linearization_linear_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+LinearVarianceRadialGap: exit 0
+'ConvexDistancePolar.actual_variance_local_radial_gap_linear_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+LinearVarianceConversionCutoff: exit 0
+'ConvexDistancePolar.linearVarianceConversionCutoff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.actual_convex_variance_local_leadingFactor_linear_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+VarianceCutoffLinear: exit 0
+'ConvexDistancePolar.linearVarianceConversionCutoff_ge_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

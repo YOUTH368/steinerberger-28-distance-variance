@@ -1,0 +1,12 @@
+package	source_only_dry_run_exit	module_count	textual_scope
+steinerberger-28-dim5-exact	0	1	clean
+steinerberger-28-dim6	0	29	clean
+steinerberger-28-dim7	0	10	clean
+steinerberger-28-dim8	0	41	clean
+steinerberger-28-dim9	0	15	clean
+steinerberger-28-dim10	0	44	clean
+steinerberger-28-dim11	0	15	clean
+steinerberger-28-middle-even	0	32	exact EvenMiddleRaw unsafe tactic exception (kernel checked proof)
+steinerberger-28-middle-odd	0	22	exact EvenMiddleRaw unsafe tactic exception (kernel checked proof)
+steinerberger-28-ge33-canonical	0	9	clean
+steinerberger-28-ge33-explicit	0	19	clean

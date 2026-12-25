@@ -92,3 +92,20 @@ exit: 0
 'ShellCanonicalIso.fixedSharpValue_real_coefficient_of_canonical_unit' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+
+R50 subsequent independent source-first strict checks:
+UnitSharpIsometry exact source SHA256: 1e61592c17cdd1b2fc4d86b6a27988b15ee16e7287c54e32b00fcac9c62147b8
+exit: 0
+'ShellCanonicalIso.fixedSharpValue_le_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpValue_eq_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpValue_eq_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.unitSharpCoefficient_eq_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnitSharpCompleted exact source SHA256: ff53a9a7bcb6365ab93dd0a0c08979b8c7580df39766d0ebae4f6124c7652252
+exit: 0
+'ShellCanonicalIso.fixedSharpCompletedValue_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpCompletedValue_pos_finite_of_canonical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShellCanonicalIso.fixedSharpCompletedValue_scale_of_canonical_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

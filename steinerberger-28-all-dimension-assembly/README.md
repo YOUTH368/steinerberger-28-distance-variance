@@ -41,3 +41,8 @@ Five additional exact-source modules independently replayed with warnings as err
 - **UnitSharpValue:** defines the literal infimum of actual extended variance over Borel regions and proves it is the attained scaled value, with finite unit-volume coefficient, **conditional on** the unit-volume canonical-shape assertion.
 
 These five new exact source files passed independent delta replay against earlier exact independently verified prerequisites (eight standard-axiom endpoint checks). This is not a new cold build of every original dimension package; the genuinely unconditional all-dimension import assembly is still pending.
+
+Two more independently replayed R50 modules (seven standard-axiom endpoints):
+
+- **UnitSharpIsometry:** exact sharp extended infimum is invariant under linear isometry and identical in any two real finite-dimensional inner-product spaces of equal rank. This statement does not assume existence or classification of an optimizer. The real unit-volume coefficient is therefore dimension-only.
+- **UnitSharpCompleted:** the literal extended infimum over completed Lebesgue-measurable sets equals that over Borel sets unconditionally at every volume. With canonical classification at unit physical volume in positive dimension, the coefficient is positive, finite and yields an attained exact sharp value at every positive finite volume.

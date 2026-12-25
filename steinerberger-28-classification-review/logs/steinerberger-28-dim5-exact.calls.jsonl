@@ -1,0 +1,1 @@
+{"module": "ASSEMBLED_STDIN", "sha256": "879de9d001fdab675e997e003c446c9443feeb7c6f0568056ffbe50fc4a7641c", "local_imports": [], "external_imports": ["Mathlib"], "strict_flags": true, "prohibited_token_scan": "clean", "note": "SOURCE-ONLY DRY RUN; not a Lean compiler"}

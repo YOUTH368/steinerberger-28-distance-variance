@@ -17,6 +17,9 @@ In particular, a hole becomes necessary in dimension 5. For d≥5 no optimizer h
 
 [Frank and Matzke](https://doi.org/10.1007/s00205-025-02084-1) solve an optimization problem for the same attractive–repulsive pair kernel over unconstrained probability measures, and derive the angular hypergeometric expression used here. This differs from fixed-volume optimization over uniform distributions on regions. Their results also imply a positive lower bound for each dimension and, with elementary one-dimensional comparison, the sharp interval result. [Bakó–Szabó and Fodor](https://doi.org/10.30757/ALEA.v23-21) compute the distance distribution in prescribed shells, rather than minimizing variance across all regions. The emphasis here is sharp fixed-volume classification and its formal verification. No priority claim is made.
 
+
+[Antoine Lavault's preprint](https://hexagonmath.org/2612.04687v1) (December 20, 2026) independently establishes interval optimality, failure of the ball in dimensions at least five, local ball results and a fixed-radial-profile high-dimensional coefficient. Its abstract leaves unrestricted global ball optimality in dimensions 2–4, actual globally optimal annulus in finite d≥5, and necessity of nonconvex minimizers open. The all-dimensional global classification, uniqueness and sharp value here address those open conclusions. There is overlap in the interval and ball-failure results; no absolute priority is claimed.
+
 Proof prose: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Lean sources: MIT, with licenses in the proof packages. AI assistance was used.
 
 ## Further result: a strict gap for convex competitors
@@ -527,3 +530,8 @@ The original fixed-volume minimizing-shape classification was already proved in 
 ### R50: positive sharp values, completed Lebesgue sets and exact scaling
 
 [Five further independently source-replayed modules](steinerberger-28-all-dimension-assembly/#r50-completed-lebesgue-sets-and-sharp-physical-volume-constants) complete the actual unconditional rank-one master theorem, strict positivity of extended uniform-law variance, completion-measurable representative and optimizer-equality transfer, and exact attained fixed-volume scaling for the literal variance infimum. The latter classification/infimum conclusions use the stated Borel or unit-volume canonical-shape premise. All eight fresh endpoint checks used standard axioms. The previously verified separate dimension packages remain the source of the all-dimensional mathematical classification; their single-environment unconditional import assembly is not yet complete.
+
+
+[Native case replay and exact endpoint index](steinerberger-28-classification-review/) records all historical dimension-specific theorems, fixed source revisions, exact reproducibility commands and the eleven source-only assembly/hash/import-order audits. These source-only dry-runs are not new Lean kernel replays. The index also identifies the historical certificate-witness metaprogram, whose proof is checked by the kernel (`decide +kernel`), rather than implying that every historical file excludes the `unsafe` token.
+
+[UnitSharpIsometry](steinerberger-28-all-dimension-assembly/UnitSharpIsometry.lean) and [UnitSharpCompleted](steinerberger-28-all-dimension-assembly/UnitSharpCompleted.lean) independently replayed seven standard-axiom endpoints: equal-dimensional actual infima are identical and completing Lebesgue measurability does not alter the infimum, both without a classification premise. The positive finite attained coefficient and scaling at all volumes follow from the explicitly stated unit-volume canonical classification.

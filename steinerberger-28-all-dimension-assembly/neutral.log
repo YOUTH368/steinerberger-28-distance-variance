@@ -37,3 +37,8 @@ CanonicalBallTransfer.neutral.exit: 0
 CanonicalShapeMaster.neutral.exit: 0
 'ShellCanonicalIso.canonicalShapeAt_exact_value_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 CanonicalShapeValue.neutral.exit: 0
+'ShellCanonicalIso.pairExtendedVariance_map_dilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.volume_dilatedSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedUniform_dilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedValue_dilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+CanonicalDilation.neutral.exit: 0

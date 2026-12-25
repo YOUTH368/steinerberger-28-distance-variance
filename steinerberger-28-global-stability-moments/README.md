@@ -14,3 +14,6 @@ Exact source-first independent replay of both modules (five printed standard-axi
 
 
 R45 adds translation invariance of the true extended optimal squared coupling cost, and a generic bound: normalized symmetric-difference mass plus transport cost is at most twice the sum of mass and quadratic weighted symmetric-difference budgets. These are independently strict Lean; the actual uniform arbitrary-set transport-stability endpoint is not included here.
+
+### R48: exact generic quadratic stability bridges
+These three independently source-replayed Lean modules verify the generic quadratic increment from explicit limiting margins, the conditional mean-envelope algebra and pure-gap transfer, the exact unit-window symmetric-difference parameter relation, a local differentiability secant bound and subsequence-to-locality transfer. They are ingredients for the actual pure variance quantitative shell stability theorem; that full actual theorem, all-dimensional uniqueness, and the quadratic Wasserstein inequality are not established by these generic modules.

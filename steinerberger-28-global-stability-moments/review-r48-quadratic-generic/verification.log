@@ -1,0 +1,14 @@
+QuadraticIncrementLimits: independent strict exit0
+'VarianceQuantitativeConcavity.quadratic_increment_of_replacement_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+MeanEnvelopeAlgebra: independent strict exit0
+'QuantitativeBathtub.mean_deviation_sq_of_shell_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantitativeBathtub.pure_gap_from_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WindowAndScalarLocality: independent strict exit0
+'QuantitativeBathtub.window_mass_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantitativeBathtub.window_mass_small_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantitativeBathtub.local_deriv_difference_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantitativeBathtub.parameter_locality_of_subseq' depends on axioms: [propext, Classical.choice, Quot.sound]

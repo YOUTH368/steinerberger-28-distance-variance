@@ -509,3 +509,6 @@ For actual sharp near-extremizing unit convex bodies with selected outward apex 
 
 ### R48: arbitrary-radius uniform Hausdorff profile
 Three exact Lean modules independently replayed: support extrema for arbitrary nonnegative ball radius, actual asymptotically optimal one-tip and symmetric two-tip Hausdorff profiles uniformly over every allowed radius perturbation and bounded center shift, and the generic scalar minimax core. The actual final unrestricted-radius minimax wrapper has not completed independent replay and is not included. See the source manifest and verification log.
+
+### R48: exact generic quadratic stability bridges
+These three independently source-replayed Lean modules verify the generic quadratic increment from explicit limiting margins, the conditional mean-envelope algebra and pure-gap transfer, the exact unit-window symmetric-difference parameter relation, a local differentiability secant bound and subsequence-to-locality transfer. They are ingredients for the actual pure variance quantitative shell stability theorem; that full actual theorem, all-dimensional uniqueness, and the quadratic Wasserstein inequality are not established by these generic modules.

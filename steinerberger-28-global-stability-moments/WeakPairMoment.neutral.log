@@ -1,0 +1,5 @@
+'GlobalVarianceStability.center_map_eq_zero_of_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalVarianceStability.pair_mean_tendsto_of_weak_bdd_norm_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GlobalVarianceStability.second_moment_tendsto_of_cost_mean' depends on axioms: [propext, Classical.choice, Quot.sound]

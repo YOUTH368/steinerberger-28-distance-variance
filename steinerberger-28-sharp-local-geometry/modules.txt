@@ -331,3 +331,8 @@ UniformSupportSlack
 ActualUniformSupportSlack
 SymmetricUniformSupportSlack
 ActualSymmetricUniformSupportSlack
+CenterSublevelStability
+InballCenterProfiles
+InballCenterSetError
+ActualOneTipCenterSet
+ActualTwoTipCenterSet

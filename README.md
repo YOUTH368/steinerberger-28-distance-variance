@@ -498,3 +498,7 @@ R45 follow-up independently verifies the actual unrestricted free-center limit: 
 
 ### R46 symmetric uniform slack profile
 For actual origin-symmetric asymptotically optimal unit convex bodies, with the chosen exact outward apex e, the scaled centered-shift slack deficit tends uniformly over every fixed bounded ball of centers z to max(||z||, D + |⟨e,z⟩|), where D = 1/[d(d+2)]. Both the generic and actual symmetric modules passed independent strict Lean replay (the reused OffTipDirection prerequisite had already been published). No uniformity over unbounded z or finite-height uniqueness is claimed.
+
+
+### R47: actual feasible inball center sets
+At each fixed scaled radius deficit t > D/2 (unrestricted) or t > D (origin-symmetric), with D = 1/[d(d+2)], the scaled centers of the actual contained balls of radius 1−th are eventually nonempty and converge in Hausdorff distance to the moving-axis model sets. The unrestricted set is the ball ||z||≤t intersected with ⟨e,z⟩≤t−D; the symmetric set instead satisfies |⟨e,z⟩|≤t−D. This uses actual sharp near-extremizer families and their exact selected apex e. The strict threshold is essential; no finite-height existence at critical t or uniqueness of centers is claimed. Five exact source modules, thirteen standard-axiom checkpoints, independently strict replay; see `review-r47-center-sets/`.

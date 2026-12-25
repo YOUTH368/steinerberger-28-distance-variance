@@ -1,0 +1,22 @@
+CenterSublevelStability: independent exit 0
+'SharpMomentGeometry.center_mix_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.bounded_sublevel_hausdorff_of_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+InballCenterProfiles: independent exit 0
+'SharpMomentGeometry.oneTip_sublevel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.twoTip_sublevel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.oneTip_profile_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.twoTip_profile_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.oneTip_profile_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.scaledInballCenters_eq_sublevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.scaledInballDefect_coercive' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+InballCenterSetError: independent exit 0
+'SharpMomentGeometry.oneTip_center_set_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.twoTip_center_set_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ActualOneTipCenterSet: independent exit 0
+'SharpMomentGeometry.asymptotic_optimal_oneTip_center_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ActualTwoTipCenterSet: independent exit 0
+'SharpMomentGeometry.asymptotic_optimal_twoTip_center_sets' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,27 @@
+WeightedSymmDiff: exit 0
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'GlobalVarianceStability.weighted_symmDiff_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalVarianceStability.weighted_symmDiff_lintegral_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OverlapCoupling: exit 0
+'GlobalVarianceStability.common_part_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalVarianceStability.restricted_set_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalVarianceStability.restricted_set_coupling_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+CouplingInf: exit 0
+'GlobalVarianceStability.restricted_set_squared_transport_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GlobalVarianceStability.restricted_set_squared_transport_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+WeightedQuantitative: exit 0
+'GlobalVarianceStability.weighted_symmDiff_le_moment_error' depends on axioms: [propext, Classical.choice, Quot.sound]

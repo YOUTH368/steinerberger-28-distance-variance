@@ -1,0 +1,34 @@
+PositiveDiskHaarSqueeze: exit 0
+'OutwardTopGraph.transverse_closedBall_normalized_haar_volume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OutwardTopGraph.normalized_positive_disk_volume_and_symmDiff_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+PositiveProjectedRayMembership: exit 0
+'SharpMomentGeometry.positive_radial_membership_iff_top_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.radial_mem_of_larger_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PositiveProjectedExactSandwich: exit 0
+'SharpMomentGeometry.projected_positive_exact_rescaled_disk_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+PositiveProjectedExactSandwichActual: exit 0
+'SharpMomentGeometry.asymptotic_optimal_projected_positive_exact_disk_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_projected_positive_exact_disk_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+PositiveProjectedHaarActual: exit 0
+'SharpMomentGeometry.asymptotic_optimal_projected_positive_haar_volume_and_symmDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_projected_positive_haar_volume_and_symmDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

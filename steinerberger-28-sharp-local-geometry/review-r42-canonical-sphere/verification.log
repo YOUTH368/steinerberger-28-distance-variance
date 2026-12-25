@@ -1,0 +1,16 @@
+CanonicalSphereMissingFraction: exit 0
+'SharpMomentGeometry.measurableSet_missingSphereDirections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.open_rayCone_eq_sphere_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.totalRayCone_volume_open_eq_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.canonicalSphereMissingFraction_eq_volumeFraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+CanonicalSphereLimitActual: exit 0
+'SharpMomentGeometry.scaledCanonicalSphereMissingFraction_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_canonical_sphere_fraction_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_canonical_sphere_fraction_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

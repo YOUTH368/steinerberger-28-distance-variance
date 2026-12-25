@@ -1,0 +1,27 @@
+NegativeRadialDepthThresholds: exit 0
+'SharpMomentGeometry.dimension_negative_depth_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.dimension_negative_depth_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.calibrated_profile_global_depth_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.no_oriented_negative_radial_above_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.exists_negative_radial_below_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NegativeRadialDepthActual: exit 0
+'SharpMomentGeometry.oriented_of_short_unit_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_global_negative_depth_thresholds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_global_negative_depth_thresholds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+GlobalInwardDepthLimit: exit 0
+'SharpMomentGeometry.inward_ray_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.inward_radial_depth_tendsto_of_thresholds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_global_inward_depth_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_global_inward_depth_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

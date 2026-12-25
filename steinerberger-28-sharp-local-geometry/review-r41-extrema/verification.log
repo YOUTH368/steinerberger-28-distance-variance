@@ -1,0 +1,42 @@
+CalibratedNegativeVertex: exit 0
+'OutwardTopGraph.calibratedNegativeVertex_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.calibrated_negative_vertex_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.calibrated_negative_near_min_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NegativeProfileExtrema: exit 0
+'OutwardTopGraph.inf_image_uniform_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.calibrated_profile_min_on_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.calibrated_actual_infimum_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NegativeProfileNearMinimum: exit 0
+'OutwardTopGraph.calibrated_profile_near_minimum_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.calibrated_actual_near_min_radius_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NegativeVertexSphere: exit 0
+'OutwardTopGraph.negative_vertex_sphere_hausdorff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SharpActualNegativeExtrema: exit 0
+'SharpMomentGeometry.asymptotic_optimal_actual_negative_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_actual_near_negative_min_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SharpActualNegativeVertexSphere: exit 0
+'SharpMomentGeometry.asymptotic_optimal_actual_negative_vertex_sphere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SymmetricActualNegativeExtrema: exit 0
+'SharpMomentGeometry.symmetric_asymptotic_optimal_actual_negative_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_actual_near_negative_min_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+SymmetricActualNegativeVertexSphere: exit 0
+'SharpMomentGeometry.symmetric_asymptotic_optimal_actual_negative_vertex_sphere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

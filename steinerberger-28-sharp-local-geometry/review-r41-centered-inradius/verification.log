@@ -1,0 +1,11 @@
+CenteredInradiusDepthLimit: exit 0
+'SharpMomentGeometry.ball_subset_from_unit_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.centered_inradius_depth_tendsto_of_thresholds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.asymptotic_optimal_centered_inradius_depth_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.symmetric_asymptotic_optimal_centered_inradius_depth_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

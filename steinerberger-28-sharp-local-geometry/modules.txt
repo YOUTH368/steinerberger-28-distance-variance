@@ -287,3 +287,6 @@ PositiveProjectedExactSandwich
 PositiveProjectedExactSandwichActual
 PositiveProjectedHaarActual
 PositiveProjectedMeasurable
+QuantitativeProfileResidual
+QuantitativeVarianceProfile
+UniformVarianceMomentConversion

@@ -1,0 +1,15 @@
+QuantitativeProfileResidual: exit 0
+'SharpMomentGeometry.profileResidualCoercivity_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.profileResidualCoercivity_direction_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.axisTopResidual_quantitative_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuantitativeVarianceProfile: exit 0
+'SharpMomentGeometry.uniform_variance_profile_coercivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.uniform_variance_profile_small_of_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+UniformVarianceMomentConversion: exit 0
+'SharpMomentGeometry.uniform_unit_variance_moment_conversion' depends on axioms: [propext, Classical.choice, Quot.sound]

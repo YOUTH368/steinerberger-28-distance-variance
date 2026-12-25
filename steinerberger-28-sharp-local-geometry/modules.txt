@@ -286,3 +286,4 @@ PositiveProjectedRayMembership
 PositiveProjectedExactSandwich
 PositiveProjectedExactSandwichActual
 PositiveProjectedHaarActual
+PositiveProjectedMeasurable

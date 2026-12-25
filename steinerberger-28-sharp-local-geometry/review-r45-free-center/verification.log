@@ -1,0 +1,13 @@
+r45-actual-center-neutral
+ActualFreeInballCenter: exit 0
+'SharpMomentGeometry.asymptotic_optimal_freeInball_center_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+r45-uniform-slack-neutral
+UniformSupportSlack: exit 0
+'SharpMomentGeometry.supportSlack_single_tip_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ActualUniformSupportSlack: exit 0
+'SharpMomentGeometry.asymptotic_optimal_uniformSupportSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+

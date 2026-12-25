@@ -326,3 +326,6 @@ ActualFreeInballRadius
 OffTipDirection
 FreeInballCenterConstraint
 FreeInballCenterLimit
+ActualFreeInballCenter
+UniformSupportSlack
+ActualUniformSupportSlack

@@ -1,0 +1,5 @@
+'VarianceShellSeries.low_even_actual_station_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.low_even_abs_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.low_even_normalized_optimal_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.low_even_normalized_benchmark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_dim_low_even' depends on axioms: [propext, Classical.choice, Quot.sound]

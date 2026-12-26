@@ -1,0 +1,6 @@
+'VarianceMiddleEvenCut.lowEven_gamma_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleEvenCut.lowEven_cutoff_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleEvenCut.even_low_actual_shell_above_ball_space' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VarianceMiddleEvenCut.even_low_actual_shell_above_ball' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,146 @@
+[
+  {
+    "name": "VarianceCut.capped_integral_ge_restrict_of_threshold",
+    "source_planar": [
+      3552,
+      3582
+    ],
+    "source_three": [
+      2997,
+      3027
+    ],
+    "skipped_lines": [
+      2997,
+      3027
+    ],
+    "declaration_sha256": "22b1029d85ab470106eedd8ae581f6c8660620e2331bfd605d7ce8633a98b0ab"
+  },
+  {
+    "name": "VarianceCut.center_capped_law",
+    "source_planar": [
+      4099,
+      4135
+    ],
+    "source_three": [
+      4018,
+      4054
+    ],
+    "skipped_lines": [
+      4016,
+      4054
+    ],
+    "declaration_sha256": "5e7cb7940b11f576192152f01b88578c51c612347793bf95e8d629a52c9e18a7"
+  },
+  {
+    "name": "VarianceCut.coordinate_second_moment_of_pair_second",
+    "source_planar": [
+      4749,
+      4762
+    ],
+    "source_three": [
+      4084,
+      4097
+    ],
+    "skipped_lines": [
+      4082,
+      4097
+    ],
+    "declaration_sha256": "ac95b0d12bf4e3bbd12684c321b071e06aeeef4692f9dc526554496de20760c1"
+  },
+  {
+    "name": "VarianceCut.finite_second_moment_map_positive_smul",
+    "source_planar": [
+      4532,
+      4539
+    ],
+    "source_three": [
+      2937,
+      2944
+    ],
+    "skipped_lines": [
+      2937,
+      2944
+    ],
+    "declaration_sha256": "818c6c2475639647bb1514a3577c9de31f1a5c5b3ee1d94e98e6964e69a4c315"
+  },
+  {
+    "name": "VarianceCut.pairDistanceVariance_map_add_left",
+    "source_planar": [
+      4136,
+      4152
+    ],
+    "source_three": [
+      4055,
+      4071
+    ],
+    "skipped_lines": [
+      4055,
+      4071
+    ],
+    "declaration_sha256": "420c971347d85b6ed78660da7b7bececbd5c1b6849fe2c0b84e7539624eb3fc0"
+  },
+  {
+    "name": "VarianceCut.pairDistanceVariance_map_positive_smul",
+    "source_planar": [
+      4512,
+      4531
+    ],
+    "source_three": [
+      2917,
+      2936
+    ],
+    "skipped_lines": [
+      2917,
+      2936
+    ],
+    "declaration_sha256": "efff94e6319ba80de7bfb73021ee1144c84db6080e828edd121ad3f68d6a508b"
+  },
+  {
+    "name": "VarianceCut.planar_map_radius_to_unit_cap",
+    "source_planar": [
+      4542,
+      4556
+    ],
+    "source_three": [
+      2947,
+      2961
+    ],
+    "skipped_lines": [
+      2947,
+      2961
+    ],
+    "declaration_sha256": "80d611f0bcce82af87d24cbe0264992a85fb855c47924db77adf1290f14727b0"
+  },
+  {
+    "name": "VarianceCut.planar_map_radius_to_unit_disk",
+    "source_planar": [
+      4557,
+      4582
+    ],
+    "source_three": [
+      2962,
+      2987
+    ],
+    "skipped_lines": [
+      2962,
+      2987
+    ],
+    "declaration_sha256": "2be7c89f23bad025c18b7bdcd37d8ce372c91c4d1135bbaa7362082e53708b78"
+  },
+  {
+    "name": "VarianceCut.restrict_eq_restrict_measurable_iff",
+    "source_planar": [
+      4845,
+      4862
+    ],
+    "source_three": [
+      4381,
+      4399
+    ],
+    "skipped_lines": [
+      4381,
+      4399
+    ],
+    "declaration_sha256": "9905e679cc39aa37df155d196b3954c8e4209a9fb1c54ae346141824f290c53c"
+  }
+]

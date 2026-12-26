@@ -1,0 +1,17 @@
+'NativeLow.VarianceCut.center_capped_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.pairDistanceVariance_map_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.coordinate_second_moment_of_pair_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.three_ball_radius_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.three_finite_volume_set_ball_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.three_finite_volume_set_ball_extended_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.threeUniformOn_ae_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.threeUniformOn_ball_map_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.three_finite_volume_set_ball_variance_eq_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

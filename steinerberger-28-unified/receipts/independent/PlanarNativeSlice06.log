@@ -1,0 +1,16 @@
+'NativeLow.VarianceCut.planar_ball_strict_of_secants_and_reference_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceRadialCalculus.planar_radial_secants_of_laplacian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.disk_radial_weighted_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.planar_regularized_radial_laplacian_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.planar_disk_potential_minus_quadratic_antitone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.planar_disk_strict_optimality_of_mean_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

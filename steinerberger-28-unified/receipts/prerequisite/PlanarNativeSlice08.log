@@ -1,0 +1,28 @@
+'NativeLow.VarianceCut.planar_normalized_disk_optimality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.pairDistanceVariance_map_positive_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.planar_map_radius_to_unit_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.planar_disk_radius_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.planar_disk_optimality_at_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.planar_bounded_set_disk_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.coordinate_second_moment_of_pair_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.planar_finite_area_set_disk_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.planar_finite_area_set_disk_extended_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.planarUniformOn_ae_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.planarUniformOn_closedBall_map_add_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.planar_finite_area_set_disk_variance_eq_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.evariance_eq_extendedPairDistanceVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.planar_finite_area_set_disk_extended_variance_eq_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

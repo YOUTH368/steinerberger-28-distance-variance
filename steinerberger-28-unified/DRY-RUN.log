@@ -1,0 +1,662 @@
+CHECK-AXIOMS-RETAINED.log: OK
+ENDPOINT-INITIAL-REVIEW.md: OK
+FINAL-SELECTED-PREDECESSORS.tsv: OK
+LICENSE: OK
+PREREQUISITE-VERIFICATION.tsv: OK
+PROVENANCE.md: OK
+README.md: OK
+RETAINED-AXIOM-REPORTS.log: OK
+SOURCE-SHA256SUMS: OK
+VERIFICATION-SCOPE.md: OK
+author.artifact.sha256: OK
+author.exit: OK
+author.log: OK
+author.source.sha256: OK
+check-axioms.py: OK
+endpoint-final-neutral.artifact.sha256: OK
+endpoint-final-neutral.exit: OK
+endpoint-final-neutral.log: OK
+endpoint-final-neutral.timing.log: OK
+endpoint-initial-neutral.artifact.sha256: OK
+endpoint-initial-neutral.exit: OK
+endpoint-initial-neutral.log: OK
+lakefile.toml: OK
+lean-toolchain: OK
+lean-version.txt: OK
+mathlib-commit.txt: OK
+modules.txt: OK
+receipts/independent/AngularActual.log: OK
+receipts/independent/AngularActualComparison.log: OK
+receipts/independent/AngularExplicitSeries.log: OK
+receipts/independent/AngularSeriesBridge.log: OK
+receipts/independent/AngularSeriesJets.log: OK
+receipts/independent/AngularVolumeSeries.log: OK
+receipts/independent/AngularWronskian.log: OK
+receipts/independent/BandBase.log: OK
+receipts/independent/CanonicalBallIsometry.exit: OK
+receipts/independent/CanonicalBallIsometry.log: OK
+receipts/independent/CanonicalBallTransfer.exit: OK
+receipts/independent/CanonicalBallTransfer.log: OK
+receipts/independent/CanonicalCompletedMeasurable.exit: OK
+receipts/independent/CanonicalCompletedMeasurable.log: OK
+receipts/independent/CanonicalDilation.exit: OK
+receipts/independent/CanonicalDilation.log: OK
+receipts/independent/CanonicalDilationSharp.exit: OK
+receipts/independent/CanonicalDilationSharp.log: OK
+receipts/independent/CanonicalDomainInfimum.exit: OK
+receipts/independent/CanonicalDomainInfimum.log: OK
+receipts/independent/CanonicalFourNative.exit: OK
+receipts/independent/CanonicalFourNative.log: OK
+receipts/independent/CanonicalGe33Native.exit: OK
+receipts/independent/CanonicalGe33Native.log: OK
+receipts/independent/CanonicalIsometry.exit: OK
+receipts/independent/CanonicalIsometry.log: OK
+receipts/independent/CanonicalLineAnySpace.exit: OK
+receipts/independent/CanonicalLineAnySpace.log: OK
+receipts/independent/CanonicalLineMaster.exit: OK
+receipts/independent/CanonicalLineMaster.log: OK
+receipts/independent/CanonicalLineNative.exit: OK
+receipts/independent/CanonicalLineNative.log: OK
+receipts/independent/CanonicalLowEvenNativeFullGroupedDraft.exit: OK
+receipts/independent/CanonicalLowEvenNativeFullGroupedDraft.log: OK
+receipts/independent/CanonicalLowOddAndAllGroupedDraft.exit: OK
+receipts/independent/CanonicalLowOddAndAllGroupedDraft.log: OK
+receipts/independent/CanonicalMidOddNative.exit: OK
+receipts/independent/CanonicalMidOddNative.log: OK
+receipts/independent/CanonicalModelDispatch.exit: OK
+receipts/independent/CanonicalModelDispatch.log: OK
+receipts/independent/CanonicalOpenDomains.exit: OK
+receipts/independent/CanonicalOpenDomains.log: OK
+receipts/independent/CanonicalPlanarNative.exit: OK
+receipts/independent/CanonicalPlanarNative.log: OK
+receipts/independent/CanonicalPositiveValue.exit: OK
+receipts/independent/CanonicalPositiveValue.log: OK
+receipts/independent/CanonicalScaleShape.exit: OK
+receipts/independent/CanonicalScaleShape.log: OK
+receipts/independent/CanonicalShapeMaster.exit: OK
+receipts/independent/CanonicalShapeMaster.log: OK
+receipts/independent/CanonicalShapeValue.exit: OK
+receipts/independent/CanonicalShapeValue.log: OK
+receipts/independent/CanonicalThreeNative.exit: OK
+receipts/independent/CanonicalThreeNative.log: OK
+receipts/independent/CanonicalUnitShape.exit: OK
+receipts/independent/CanonicalUnitShape.log: OK
+receipts/independent/CompletedMainFromUnit.exit: OK
+receipts/independent/CompletedMainFromUnit.log: OK
+receipts/independent/Dim6Coeffs.exit: OK
+receipts/independent/Dim6Coeffs.log: OK
+receipts/independent/Dim6HighCutoff.log: OK
+receipts/independent/Dim6RadialTerm.exit: OK
+receipts/independent/Dim6RadialTerm.log: OK
+receipts/independent/Dim6SphereHeight.log: OK
+receipts/independent/DimensionDispatch.exit: OK
+receipts/independent/DimensionDispatch.log: OK
+receipts/independent/EvenMiddleData.log: OK
+receipts/independent/EvenMiddleJet.log: OK
+receipts/independent/EvenMiddleMath.log: OK
+receipts/independent/EvenMiddleRaw.log: OK
+receipts/independent/EvenMiddleWrappers.log: OK
+receipts/independent/FourNativeSlice01.exit: OK
+receipts/independent/FourNativeSlice01.log: OK
+receipts/independent/FourNativeSlice02.exit: OK
+receipts/independent/FourNativeSlice02.log: OK
+receipts/independent/FourNativeSlice03.exit: OK
+receipts/independent/FourNativeSlice03.log: OK
+receipts/independent/FourNativeSlice04.exit: OK
+receipts/independent/FourNativeSlice04.log: OK
+receipts/independent/FourNativeSlice05.exit: OK
+receipts/independent/FourNativeSlice05.log: OK
+receipts/independent/FourNativeSlice06.exit: OK
+receipts/independent/FourNativeSlice06.log: OK
+receipts/independent/FourNativeSlice07.exit: OK
+receipts/independent/FourNativeSlice07.log: OK
+receipts/independent/FourNativeSlice08.exit: OK
+receipts/independent/FourNativeSlice08.log: OK
+receipts/independent/FourNativeSlice09.exit: OK
+receipts/independent/FourNativeSlice09.log: OK
+receipts/independent/FourNativeSlice10.exit: OK
+receipts/independent/FourNativeSlice10.log: OK
+receipts/independent/GeFiveAll.log: OK
+receipts/independent/GenericSphereHeight.log: OK
+receipts/independent/LowEvenHighCutoffDraft.exit: OK
+receipts/independent/LowEvenHighCutoffDraft.log: OK
+receipts/independent/LowEvenScalarBridgeGrouped.exit: OK
+receipts/independent/LowEvenScalarBridgeGrouped.log: OK
+receipts/independent/MiddleEvenErrors.log: OK
+receipts/independent/MiddleEvenGeometricWithCanonical.exit: OK
+receipts/independent/MiddleEvenGeometricWithCanonical.log: OK
+receipts/independent/MiddleEvenHighCutoff.log: OK
+receipts/independent/MiddleEvenRadial.log: OK
+receipts/independent/MiddleEvenStation.log: OK
+receipts/independent/MiddleOddGeometric.log: OK
+receipts/independent/MiddleShellGeometry.log: OK
+receipts/independent/OddLowCertificates.log: OK
+receipts/independent/OddMiddleData.log: OK
+receipts/independent/OddMiddleDerivative.log: OK
+receipts/independent/OddMiddleMath.log: OK
+receipts/independent/OddMiddleRaw.log: OK
+receipts/independent/OddMiddleWrappers.log: OK
+receipts/independent/PlanarNativeSlice01.exit: OK
+receipts/independent/PlanarNativeSlice01.log: OK
+receipts/independent/PlanarNativeSlice02.exit: OK
+receipts/independent/PlanarNativeSlice02.log: OK
+receipts/independent/PlanarNativeSlice03.exit: OK
+receipts/independent/PlanarNativeSlice03.log: OK
+receipts/independent/PlanarNativeSlice04.exit: OK
+receipts/independent/PlanarNativeSlice04.log: OK
+receipts/independent/PlanarNativeSlice05.exit: OK
+receipts/independent/PlanarNativeSlice05.log: OK
+receipts/independent/PlanarNativeSlice06.exit: OK
+receipts/independent/PlanarNativeSlice06.log: OK
+receipts/independent/PlanarNativeSlice07.exit: OK
+receipts/independent/PlanarNativeSlice07.log: OK
+receipts/independent/PlanarNativeSlice08.exit: OK
+receipts/independent/PlanarNativeSlice08.log: OK
+receipts/independent/PlanarNativeSlice09.exit: OK
+receipts/independent/PlanarNativeSlice09.log: OK
+receipts/independent/ScalarD6Grouped.exit: OK
+receipts/independent/ScalarD6Grouped.log: OK
+receipts/independent/ScalarD8Grouped.exit: OK
+receipts/independent/ScalarD8Grouped.log: OK
+receipts/independent/Steinerberger28LineExtended.exit: OK
+receipts/independent/Steinerberger28LineExtended.log: OK
+receipts/independent/ThreeNativeSlice01.exit: OK
+receipts/independent/ThreeNativeSlice01.log: OK
+receipts/independent/ThreeNativeSlice02.exit: OK
+receipts/independent/ThreeNativeSlice02.log: OK
+receipts/independent/ThreeNativeSlice03.exit: OK
+receipts/independent/ThreeNativeSlice03.log: OK
+receipts/independent/ThreeNativeSlice04.exit: OK
+receipts/independent/ThreeNativeSlice04.log: OK
+receipts/independent/UniqueMomentBase.log: OK
+receipts/independent/UniqueSphereIsotropy.log: OK
+receipts/independent/UniqueVerifiedCoupledGamma.log: OK
+receipts/independent/UnitSharpCompleted.exit: OK
+receipts/independent/UnitSharpCompleted.log: OK
+receipts/independent/UnitSharpValue.exit: OK
+receipts/independent/UnitSharpValue.log: OK
+receipts/prerequisite/AngularActual.log: OK
+receipts/prerequisite/AngularActual.progress.txt: OK
+receipts/prerequisite/AngularActualComparison.log: OK
+receipts/prerequisite/AngularActualComparison.progress.txt: OK
+receipts/prerequisite/AngularExplicitSeries.log: OK
+receipts/prerequisite/AngularExplicitSeries.progress.txt: OK
+receipts/prerequisite/AngularSeriesBridge.log: OK
+receipts/prerequisite/AngularSeriesBridge.progress.txt: OK
+receipts/prerequisite/AngularSeriesJets.log: OK
+receipts/prerequisite/AngularSeriesJets.progress.txt: OK
+receipts/prerequisite/AngularVolumeSeries.log: OK
+receipts/prerequisite/AngularVolumeSeries.progress.txt: OK
+receipts/prerequisite/AngularWronskian.log: OK
+receipts/prerequisite/AngularWronskian.progress.txt: OK
+receipts/prerequisite/BandBase.log: OK
+receipts/prerequisite/BandBase.progress.txt: OK
+receipts/prerequisite/CanonicalBallIsometry.exit: OK
+receipts/prerequisite/CanonicalBallIsometry.log: OK
+receipts/prerequisite/CanonicalBallTransfer.exit: OK
+receipts/prerequisite/CanonicalBallTransfer.log: OK
+receipts/prerequisite/CanonicalCompletedMeasurable.exit: OK
+receipts/prerequisite/CanonicalCompletedMeasurable.log: OK
+receipts/prerequisite/CanonicalDilation.exit: OK
+receipts/prerequisite/CanonicalDilation.log: OK
+receipts/prerequisite/CanonicalDilationSharp.exit: OK
+receipts/prerequisite/CanonicalDilationSharp.log: OK
+receipts/prerequisite/CanonicalDomainInfimum.exit: OK
+receipts/prerequisite/CanonicalDomainInfimum.log: OK
+receipts/prerequisite/CanonicalFourNative.exit: OK
+receipts/prerequisite/CanonicalFourNative.log: OK
+receipts/prerequisite/CanonicalGe33Native.log: OK
+receipts/prerequisite/CanonicalGe33Native.progress.txt: OK
+receipts/prerequisite/CanonicalIsometry.exit: OK
+receipts/prerequisite/CanonicalIsometry.log: OK
+receipts/prerequisite/CanonicalLineAnySpace.exit: OK
+receipts/prerequisite/CanonicalLineAnySpace.log: OK
+receipts/prerequisite/CanonicalLineMaster.exit: OK
+receipts/prerequisite/CanonicalLineMaster.log: OK
+receipts/prerequisite/CanonicalLineNative.exit: OK
+receipts/prerequisite/CanonicalLineNative.log: OK
+receipts/prerequisite/CanonicalLowEvenNativeFullGroupedDraft.exit: OK
+receipts/prerequisite/CanonicalLowEvenNativeFullGroupedDraft.log: OK
+receipts/prerequisite/CanonicalLowOddAndAllGroupedDraft.exit: OK
+receipts/prerequisite/CanonicalLowOddAndAllGroupedDraft.log: OK
+receipts/prerequisite/CanonicalMidOddNative.log: OK
+receipts/prerequisite/CanonicalMidOddNative.progress.txt: OK
+receipts/prerequisite/CanonicalModelDispatch.exit: OK
+receipts/prerequisite/CanonicalModelDispatch.log: OK
+receipts/prerequisite/CanonicalOpenDomains.exit: OK
+receipts/prerequisite/CanonicalOpenDomains.log: OK
+receipts/prerequisite/CanonicalPlanarNative.exit: OK
+receipts/prerequisite/CanonicalPlanarNative.log: OK
+receipts/prerequisite/CanonicalPositiveValue.exit: OK
+receipts/prerequisite/CanonicalPositiveValue.log: OK
+receipts/prerequisite/CanonicalScaleShape.exit: OK
+receipts/prerequisite/CanonicalScaleShape.log: OK
+receipts/prerequisite/CanonicalShapeMaster.exit: OK
+receipts/prerequisite/CanonicalShapeMaster.log: OK
+receipts/prerequisite/CanonicalShapeValue.exit: OK
+receipts/prerequisite/CanonicalShapeValue.log: OK
+receipts/prerequisite/CanonicalThreeNative.exit: OK
+receipts/prerequisite/CanonicalThreeNative.log: OK
+receipts/prerequisite/CanonicalUnitShape.exit: OK
+receipts/prerequisite/CanonicalUnitShape.log: OK
+receipts/prerequisite/CompletedMainFromUnit.exit: OK
+receipts/prerequisite/CompletedMainFromUnit.log: OK
+receipts/prerequisite/Dim6Coeffs.exit: OK
+receipts/prerequisite/Dim6Coeffs.log: OK
+receipts/prerequisite/Dim6HighCutoff.log: OK
+receipts/prerequisite/Dim6HighCutoff.progress.txt: OK
+receipts/prerequisite/Dim6RadialTerm.exit: OK
+receipts/prerequisite/Dim6RadialTerm.log: OK
+receipts/prerequisite/Dim6SphereHeight.log: OK
+receipts/prerequisite/Dim6SphereHeight.progress.txt: OK
+receipts/prerequisite/DimensionDispatch.exit: OK
+receipts/prerequisite/DimensionDispatch.log: OK
+receipts/prerequisite/EvenMiddleData.log: OK
+receipts/prerequisite/EvenMiddleData.progress.txt: OK
+receipts/prerequisite/EvenMiddleJet.exit: OK
+receipts/prerequisite/EvenMiddleJet.log: OK
+receipts/prerequisite/EvenMiddleMath.log: OK
+receipts/prerequisite/EvenMiddleMath.progress.txt: OK
+receipts/prerequisite/EvenMiddleRaw.log: OK
+receipts/prerequisite/EvenMiddleRaw.progress.txt: OK
+receipts/prerequisite/EvenMiddleWrappers.log: OK
+receipts/prerequisite/EvenMiddleWrappers.progress.txt: OK
+receipts/prerequisite/FourNativeSlice01.exit: OK
+receipts/prerequisite/FourNativeSlice01.log: OK
+receipts/prerequisite/FourNativeSlice02.exit: OK
+receipts/prerequisite/FourNativeSlice02.log: OK
+receipts/prerequisite/FourNativeSlice03.exit: OK
+receipts/prerequisite/FourNativeSlice03.log: OK
+receipts/prerequisite/FourNativeSlice04.exit: OK
+receipts/prerequisite/FourNativeSlice04.log: OK
+receipts/prerequisite/FourNativeSlice05.exit: OK
+receipts/prerequisite/FourNativeSlice05.log: OK
+receipts/prerequisite/FourNativeSlice06.exit: OK
+receipts/prerequisite/FourNativeSlice06.log: OK
+receipts/prerequisite/FourNativeSlice07.exit: OK
+receipts/prerequisite/FourNativeSlice07.log: OK
+receipts/prerequisite/FourNativeSlice08.exit: OK
+receipts/prerequisite/FourNativeSlice08.log: OK
+receipts/prerequisite/FourNativeSlice09.exit: OK
+receipts/prerequisite/FourNativeSlice09.log: OK
+receipts/prerequisite/FourNativeSlice10.exit: OK
+receipts/prerequisite/FourNativeSlice10.log: OK
+receipts/prerequisite/GeFiveAll.log: OK
+receipts/prerequisite/GeFiveAll.progress.txt: OK
+receipts/prerequisite/GenericSphereHeight.log: OK
+receipts/prerequisite/GenericSphereHeight.progress.txt: OK
+receipts/prerequisite/LowEvenHighCutoffDraft.log: OK
+receipts/prerequisite/LowEvenHighCutoffDraft.progress.txt: OK
+receipts/prerequisite/LowEvenScalarBridgeGrouped.exit: OK
+receipts/prerequisite/LowEvenScalarBridgeGrouped.log: OK
+receipts/prerequisite/MiddleEvenErrors.exit: OK
+receipts/prerequisite/MiddleEvenErrors.log: OK
+receipts/prerequisite/MiddleEvenGeometricWithCanonical.exit: OK
+receipts/prerequisite/MiddleEvenGeometricWithCanonical.log: OK
+receipts/prerequisite/MiddleEvenHighCutoff.log: OK
+receipts/prerequisite/MiddleEvenHighCutoff.progress.txt: OK
+receipts/prerequisite/MiddleEvenRadial.exit: OK
+receipts/prerequisite/MiddleEvenRadial.log: OK
+receipts/prerequisite/MiddleEvenStation.exit: OK
+receipts/prerequisite/MiddleEvenStation.log: OK
+receipts/prerequisite/MiddleOddGeometric.log: OK
+receipts/prerequisite/MiddleOddGeometric.progress.txt: OK
+receipts/prerequisite/MiddleShellGeometry.log: OK
+receipts/prerequisite/MiddleShellGeometry.progress.txt: OK
+receipts/prerequisite/OddLowCertificates.log: OK
+receipts/prerequisite/OddLowCertificates.progress.txt: OK
+receipts/prerequisite/OddMiddleData.log: OK
+receipts/prerequisite/OddMiddleData.progress.txt: OK
+receipts/prerequisite/OddMiddleDerivative.log: OK
+receipts/prerequisite/OddMiddleDerivative.progress.txt: OK
+receipts/prerequisite/OddMiddleMath.log: OK
+receipts/prerequisite/OddMiddleMath.progress.txt: OK
+receipts/prerequisite/OddMiddleRaw.log: OK
+receipts/prerequisite/OddMiddleRaw.progress.txt: OK
+receipts/prerequisite/OddMiddleWrappers.log: OK
+receipts/prerequisite/OddMiddleWrappers.progress.txt: OK
+receipts/prerequisite/PlanarNativeSlice01.exit: OK
+receipts/prerequisite/PlanarNativeSlice01.log: OK
+receipts/prerequisite/PlanarNativeSlice02.exit: OK
+receipts/prerequisite/PlanarNativeSlice02.log: OK
+receipts/prerequisite/PlanarNativeSlice03.exit: OK
+receipts/prerequisite/PlanarNativeSlice03.log: OK
+receipts/prerequisite/PlanarNativeSlice04.exit: OK
+receipts/prerequisite/PlanarNativeSlice04.log: OK
+receipts/prerequisite/PlanarNativeSlice05.exit: OK
+receipts/prerequisite/PlanarNativeSlice05.log: OK
+receipts/prerequisite/PlanarNativeSlice06.exit: OK
+receipts/prerequisite/PlanarNativeSlice06.log: OK
+receipts/prerequisite/PlanarNativeSlice07.exit: OK
+receipts/prerequisite/PlanarNativeSlice07.log: OK
+receipts/prerequisite/PlanarNativeSlice08.exit: OK
+receipts/prerequisite/PlanarNativeSlice08.log: OK
+receipts/prerequisite/PlanarNativeSlice09.exit: OK
+receipts/prerequisite/PlanarNativeSlice09.log: OK
+receipts/prerequisite/ScalarD6Grouped.exit: OK
+receipts/prerequisite/ScalarD6Grouped.log: OK
+receipts/prerequisite/ScalarD8Grouped.exit: OK
+receipts/prerequisite/ScalarD8Grouped.log: OK
+receipts/prerequisite/Steinerberger28LineExtended.exit: OK
+receipts/prerequisite/Steinerberger28LineExtended.log: OK
+receipts/prerequisite/ThreeNativeSlice01.exit: OK
+receipts/prerequisite/ThreeNativeSlice01.log: OK
+receipts/prerequisite/ThreeNativeSlice02.exit: OK
+receipts/prerequisite/ThreeNativeSlice02.log: OK
+receipts/prerequisite/ThreeNativeSlice03.exit: OK
+receipts/prerequisite/ThreeNativeSlice03.log: OK
+receipts/prerequisite/ThreeNativeSlice04.exit: OK
+receipts/prerequisite/ThreeNativeSlice04.log: OK
+receipts/prerequisite/UniqueDGe33Borel.log: OK
+receipts/prerequisite/UniqueDGe33Borel.progress.txt: OK
+receipts/prerequisite/UniqueDGe33Final.log: OK
+receipts/prerequisite/UniqueDGe33Final.progress.txt: OK
+receipts/prerequisite/UniqueDGe33Thick.log: OK
+receipts/prerequisite/UniqueDGe33Thick.progress.txt: OK
+receipts/prerequisite/UniqueMomentBase.log: OK
+receipts/prerequisite/UniqueMomentBase.progress.txt: OK
+receipts/prerequisite/UniqueSphereIsotropy.log: OK
+receipts/prerequisite/UniqueSphereIsotropy.progress.txt: OK
+receipts/prerequisite/UniqueThinGeometric.log: OK
+receipts/prerequisite/UniqueThinGeometric.progress.txt: OK
+receipts/prerequisite/UniqueVerifiedCoupledGamma.log: OK
+receipts/prerequisite/UniqueVerifiedCoupledGamma.progress.txt: OK
+receipts/prerequisite/UnitSharpCompleted.exit: OK
+receipts/prerequisite/UnitSharpCompleted.log: OK
+receipts/prerequisite/UnitSharpValue.exit: OK
+receipts/prerequisite/UnitSharpValue.log: OK
+replay.sh: OK
+source/AngularActual.lean: OK
+source/AngularActualComparison.lean: OK
+source/AngularExplicitSeries.lean: OK
+source/AngularSeriesBridge.lean: OK
+source/AngularSeriesJets.lean: OK
+source/AngularVolumeSeries.lean: OK
+source/AngularWronskian.lean: OK
+source/BandBase.lean: OK
+source/CanonicalAllDimensionsWithDomain.lean: OK
+source/CanonicalBallIsometry.lean: OK
+source/CanonicalBallTransfer.lean: OK
+source/CanonicalCompletedMeasurable.lean: OK
+source/CanonicalDilation.lean: OK
+source/CanonicalDilationSharp.lean: OK
+source/CanonicalDomainInfimum.lean: OK
+source/CanonicalFourNative.lean: OK
+source/CanonicalGe33Native.lean: OK
+source/CanonicalIsometry.lean: OK
+source/CanonicalLineAnySpace.lean: OK
+source/CanonicalLineMaster.lean: OK
+source/CanonicalLineNative.lean: OK
+source/CanonicalLowEvenNativeFullGroupedDraft.lean: OK
+source/CanonicalLowOddAndAllGroupedDraft.lean: OK
+source/CanonicalMidOddNative.lean: OK
+source/CanonicalModelDispatch.lean: OK
+source/CanonicalOpenDomains.lean: OK
+source/CanonicalPlanarNative.lean: OK
+source/CanonicalPositiveValue.lean: OK
+source/CanonicalScaleShape.lean: OK
+source/CanonicalShapeMaster.lean: OK
+source/CanonicalShapeValue.lean: OK
+source/CanonicalThreeNative.lean: OK
+source/CanonicalUnitShape.lean: OK
+source/CompletedMainFromUnit.lean: OK
+source/Dim6Coeffs.lean: OK
+source/Dim6HighCutoff.lean: OK
+source/Dim6RadialTerm.lean: OK
+source/Dim6SphereHeight.lean: OK
+source/DimensionDispatch.lean: OK
+source/EvenMiddleData.lean: OK
+source/EvenMiddleJet.lean: OK
+source/EvenMiddleMath.lean: OK
+source/EvenMiddleRaw.lean: OK
+source/EvenMiddleWrappers.lean: OK
+source/FourNativeSlice01.lean: OK
+source/FourNativeSlice02.lean: OK
+source/FourNativeSlice03.lean: OK
+source/FourNativeSlice04.lean: OK
+source/FourNativeSlice05.lean: OK
+source/FourNativeSlice06.lean: OK
+source/FourNativeSlice07.lean: OK
+source/FourNativeSlice08.lean: OK
+source/FourNativeSlice09.lean: OK
+source/FourNativeSlice10.lean: OK
+source/GeFiveAll.lean: OK
+source/GenericSphereHeight.lean: OK
+source/LowEvenHighCutoffDraft.lean: OK
+source/LowEvenScalarBridgeGrouped.lean: OK
+source/MiddleEvenErrors.lean: OK
+source/MiddleEvenGeometricWithCanonical.lean: OK
+source/MiddleEvenHighCutoff.lean: OK
+source/MiddleEvenRadial.lean: OK
+source/MiddleEvenStation.lean: OK
+source/MiddleOddGeometric.lean: OK
+source/MiddleShellGeometry.lean: OK
+source/OddLowCertificates.lean: OK
+source/OddMiddleData.lean: OK
+source/OddMiddleDerivative.lean: OK
+source/OddMiddleMath.lean: OK
+source/OddMiddleRaw.lean: OK
+source/OddMiddleWrappers.lean: OK
+source/PlanarNativeSlice01.lean: OK
+source/PlanarNativeSlice02.lean: OK
+source/PlanarNativeSlice03.lean: OK
+source/PlanarNativeSlice04.lean: OK
+source/PlanarNativeSlice05.lean: OK
+source/PlanarNativeSlice06.lean: OK
+source/PlanarNativeSlice07.lean: OK
+source/PlanarNativeSlice08.lean: OK
+source/PlanarNativeSlice09.lean: OK
+source/ScalarD6Grouped.lean: OK
+source/ScalarD8Grouped.lean: OK
+source/Steinerberger28LineExtended.lean: OK
+source/ThreeNativeSlice01.lean: OK
+source/ThreeNativeSlice02.lean: OK
+source/ThreeNativeSlice03.lean: OK
+source/ThreeNativeSlice04.lean: OK
+source/UniqueDGe33Borel.lean: OK
+source/UniqueDGe33Final.lean: OK
+source/UniqueDGe33Thick.lean: OK
+source/UniqueMomentBase.lean: OK
+source/UniqueSphereIsotropy.lean: OK
+source/UniqueThinGeometric.lean: OK
+source/UniqueVerifiedCoupledGamma.lean: OK
+source/UnitSharpCompleted.lean: OK
+source/UnitSharpValue.lean: OK
+verify-replay.py: OK
+source/CanonicalIsometry.lean: OK
+source/CanonicalBallTransfer.lean: OK
+source/Steinerberger28LineExtended.lean: OK
+source/CanonicalLineNative.lean: OK
+source/CanonicalBallIsometry.lean: OK
+source/CanonicalModelDispatch.lean: OK
+source/CanonicalLineAnySpace.lean: OK
+source/CanonicalShapeMaster.lean: OK
+source/CanonicalLineMaster.lean: OK
+source/PlanarNativeSlice01.lean: OK
+source/PlanarNativeSlice02.lean: OK
+source/PlanarNativeSlice03.lean: OK
+source/PlanarNativeSlice04.lean: OK
+source/PlanarNativeSlice05.lean: OK
+source/PlanarNativeSlice06.lean: OK
+source/PlanarNativeSlice07.lean: OK
+source/PlanarNativeSlice08.lean: OK
+source/PlanarNativeSlice09.lean: OK
+source/CanonicalPlanarNative.lean: OK
+source/ThreeNativeSlice01.lean: OK
+source/ThreeNativeSlice02.lean: OK
+source/ThreeNativeSlice03.lean: OK
+source/ThreeNativeSlice04.lean: OK
+source/CanonicalThreeNative.lean: OK
+source/FourNativeSlice01.lean: OK
+source/FourNativeSlice02.lean: OK
+source/FourNativeSlice03.lean: OK
+source/FourNativeSlice04.lean: OK
+source/FourNativeSlice05.lean: OK
+source/FourNativeSlice06.lean: OK
+source/FourNativeSlice07.lean: OK
+source/FourNativeSlice08.lean: OK
+source/FourNativeSlice09.lean: OK
+source/FourNativeSlice10.lean: OK
+source/CanonicalFourNative.lean: OK
+source/BandBase.lean: OK
+source/UniqueMomentBase.lean: OK
+source/GeFiveAll.lean: OK
+source/UniqueVerifiedCoupledGamma.lean: OK
+source/UniqueSphereIsotropy.lean: OK
+source/GenericSphereHeight.lean: OK
+source/AngularActual.lean: OK
+source/AngularWronskian.lean: OK
+source/AngularActualComparison.lean: OK
+source/AngularSeriesJets.lean: OK
+source/AngularSeriesBridge.lean: OK
+source/AngularVolumeSeries.lean: OK
+source/AngularExplicitSeries.lean: OK
+source/MiddleShellGeometry.lean: OK
+source/MiddleEvenRadial.lean: OK
+source/EvenMiddleRaw.lean: OK
+source/OddMiddleRaw.lean: OK
+source/OddMiddleData.lean: OK
+source/EvenMiddleMath.lean: OK
+source/OddMiddleMath.lean: OK
+source/OddMiddleWrappers.lean: OK
+source/OddMiddleDerivative.lean: OK
+source/MiddleOddGeometric.lean: OK
+source/EvenMiddleData.lean: OK
+source/EvenMiddleWrappers.lean: OK
+source/MiddleEvenStation.lean: OK
+source/EvenMiddleJet.lean: OK
+source/MiddleEvenErrors.lean: OK
+source/Dim6SphereHeight.lean: OK
+source/Dim6HighCutoff.lean: OK
+source/MiddleEvenHighCutoff.lean: OK
+source/MiddleEvenGeometricWithCanonical.lean: OK
+source/Dim6RadialTerm.lean: OK
+source/Dim6Coeffs.lean: OK
+source/ScalarD6Grouped.lean: OK
+source/ScalarD8Grouped.lean: OK
+source/LowEvenScalarBridgeGrouped.lean: OK
+source/LowEvenHighCutoffDraft.lean: OK
+source/CanonicalLowEvenNativeFullGroupedDraft.lean: OK
+source/CanonicalMidOddNative.lean: OK
+source/OddLowCertificates.lean: OK
+source/CanonicalLowOddAndAllGroupedDraft.lean: OK
+source/UniqueDGe33Thick.lean: OK
+source/UniqueThinGeometric.lean: OK
+source/UniqueDGe33Final.lean: OK
+source/UniqueDGe33Borel.lean: OK
+source/CanonicalGe33Native.lean: OK
+source/CanonicalShapeValue.lean: OK
+source/CanonicalDilation.lean: OK
+source/CanonicalScaleShape.lean: OK
+source/CanonicalUnitShape.lean: OK
+source/CanonicalDilationSharp.lean: OK
+source/UnitSharpValue.lean: OK
+source/CanonicalPositiveValue.lean: OK
+source/CanonicalCompletedMeasurable.lean: OK
+source/UnitSharpCompleted.lean: OK
+source/CompletedMainFromUnit.lean: OK
+source/CanonicalOpenDomains.lean: OK
+source/CanonicalDomainInfimum.lean: OK
+source/DimensionDispatch.lean: OK
+source/CanonicalAllDimensionsWithDomain.lean: OK
+96-module exact serial source graph; 740 axiom-print directives.
+Verified all 740 expected printed checkpoints: axiom-free or only standard propext, Classical.choice, Quot.sound.
+Retained receipt audit only; no new Lean compilation.
+CanonicalIsometry	4	STANDARD ONLY
+CanonicalBallTransfer	4	STANDARD ONLY
+Steinerberger28LineExtended	17	STANDARD ONLY
+CanonicalLineNative	1	STANDARD ONLY
+CanonicalBallIsometry	2	STANDARD ONLY
+CanonicalModelDispatch	5	STANDARD ONLY
+CanonicalLineAnySpace	1	STANDARD ONLY
+CanonicalShapeMaster	2	STANDARD ONLY
+CanonicalLineMaster	1	STANDARD ONLY
+PlanarNativeSlice01	2	STANDARD ONLY
+PlanarNativeSlice02	2	STANDARD ONLY
+PlanarNativeSlice03	4	STANDARD ONLY
+PlanarNativeSlice04	2	STANDARD ONLY
+PlanarNativeSlice05	10	STANDARD ONLY
+PlanarNativeSlice06	6	STANDARD ONLY
+PlanarNativeSlice07	6	STANDARD ONLY
+PlanarNativeSlice08	14	STANDARD ONLY
+PlanarNativeSlice09	5	STANDARD ONLY
+CanonicalPlanarNative	4	STANDARD ONLY
+ThreeNativeSlice01	13	STANDARD ONLY
+ThreeNativeSlice02	8	STANDARD ONLY
+ThreeNativeSlice03	9	STANDARD ONLY
+ThreeNativeSlice04	4	STANDARD ONLY
+CanonicalThreeNative	4	STANDARD ONLY
+FourNativeSlice01	8	STANDARD ONLY
+FourNativeSlice02	10	STANDARD ONLY
+FourNativeSlice03	11	STANDARD ONLY
+FourNativeSlice04	9	STANDARD ONLY
+FourNativeSlice05	6	STANDARD ONLY
+FourNativeSlice06	4	STANDARD ONLY
+FourNativeSlice07	6	STANDARD ONLY
+FourNativeSlice08	9	STANDARD ONLY
+FourNativeSlice09	4	STANDARD ONLY
+FourNativeSlice10	4	STANDARD ONLY
+CanonicalFourNative	3	STANDARD ONLY
+BandBase	17	STANDARD ONLY
+UniqueMomentBase	21	STANDARD ONLY
+GeFiveAll	43	STANDARD ONLY
+UniqueVerifiedCoupledGamma	10	STANDARD ONLY
+UniqueSphereIsotropy	4	STANDARD ONLY
+GenericSphereHeight	8	STANDARD ONLY
+AngularActual	5	STANDARD ONLY
+AngularWronskian	1	STANDARD ONLY
+AngularActualComparison	2	STANDARD ONLY
+AngularSeriesJets	2	STANDARD ONLY
+AngularSeriesBridge	3	STANDARD ONLY
+AngularVolumeSeries	2	STANDARD ONLY
+AngularExplicitSeries	1	STANDARD ONLY
+MiddleShellGeometry	20	STANDARD ONLY
+MiddleEvenRadial	4	STANDARD ONLY
+EvenMiddleRaw	0	STANDARD ONLY
+OddMiddleRaw	0	STANDARD ONLY
+OddMiddleData	40	STANDARD ONLY
+EvenMiddleMath	5	STANDARD ONLY
+OddMiddleMath	1	STANDARD ONLY
+OddMiddleWrappers	10	STANDARD ONLY
+OddMiddleDerivative	12	STANDARD ONLY
+MiddleOddGeometric	10	STANDARD ONLY
+EvenMiddleData	48	STANDARD ONLY
+EvenMiddleWrappers	12	STANDARD ONLY
+MiddleEvenStation	5	STANDARD ONLY
+EvenMiddleJet	6	STANDARD ONLY
+MiddleEvenErrors	5	STANDARD ONLY
+Dim6SphereHeight	2	STANDARD ONLY
+Dim6HighCutoff	10	STANDARD ONLY
+MiddleEvenHighCutoff	10	STANDARD ONLY
+MiddleEvenGeometricWithCanonical	4	STANDARD ONLY
+Dim6RadialTerm	6	STANDARD ONLY
+Dim6Coeffs	5	STANDARD ONLY
+ScalarD6Grouped	35	STANDARD ONLY
+ScalarD8Grouped	34	STANDARD ONLY
+LowEvenScalarBridgeGrouped	12	STANDARD ONLY
+LowEvenHighCutoffDraft	4	STANDARD ONLY
+CanonicalLowEvenNativeFullGroupedDraft	5	STANDARD ONLY
+CanonicalMidOddNative	1	STANDARD ONLY
+OddLowCertificates	20	STANDARD ONLY
+CanonicalLowOddAndAllGroupedDraft	4	STANDARD ONLY
+UniqueDGe33Thick	34	STANDARD ONLY
+UniqueThinGeometric	8	STANDARD ONLY
+UniqueDGe33Final	11	STANDARD ONLY
+UniqueDGe33Borel	4	STANDARD ONLY
+CanonicalGe33Native	1	STANDARD ONLY
+CanonicalShapeValue	1	STANDARD ONLY
+CanonicalDilation	4	STANDARD ONLY
+CanonicalScaleShape	3	STANDARD ONLY
+CanonicalUnitShape	1	STANDARD ONLY
+CanonicalDilationSharp	1	STANDARD ONLY
+UnitSharpValue	3	STANDARD ONLY
+CanonicalPositiveValue	1	STANDARD ONLY
+CanonicalCompletedMeasurable	2	STANDARD ONLY
+UnitSharpCompleted	3	STANDARD ONLY
+CompletedMainFromUnit	1	STANDARD ONLY
+CanonicalOpenDomains	4	STANDARD ONLY
+CanonicalDomainInfimum	1	STANDARD ONLY
+DimensionDispatch	1	STANDARD ONLY
+CanonicalAllDimensionsWithDomain	3	STANDARD ONLY
+PASS 96 modules, 740 axiom reports: 662 standard-dependent and 78 axiom-free
+Source and retained receipt dry-run PASSED; no Lean compilation.

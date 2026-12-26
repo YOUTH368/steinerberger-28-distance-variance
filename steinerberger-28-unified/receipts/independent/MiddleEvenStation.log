@@ -1,0 +1,5 @@
+'VarianceShellSeries.shell_station_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.shellVarianceScalar_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.shell_station_of_local_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.stationShell_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.qev_fTrunc_eq_station' depends on axioms: [propext, Classical.choice, Quot.sound]

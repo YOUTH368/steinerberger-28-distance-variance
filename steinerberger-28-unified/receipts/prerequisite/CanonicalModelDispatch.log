@@ -1,0 +1,5 @@
+'ShellCanonicalIso.sameFinrankIsometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_iff_finrank_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.finrank_productModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_of_productModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]

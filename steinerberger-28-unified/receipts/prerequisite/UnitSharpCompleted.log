@@ -1,0 +1,7 @@
+'ShellCanonicalIso.fixedSharpCompletedValue_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpCompletedValue_pos_finite_of_canonical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShellCanonicalIso.fixedSharpCompletedValue_scale_of_canonical_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

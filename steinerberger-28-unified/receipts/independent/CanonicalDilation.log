@@ -1,0 +1,4 @@
+'ShellCanonicalIso.pairExtendedVariance_map_dilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.volume_dilatedSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedUniform_dilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedValue_dilate' depends on axioms: [propext, Classical.choice, Quot.sound]

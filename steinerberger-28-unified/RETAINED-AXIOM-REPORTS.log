@@ -1,0 +1,1190 @@
+MODULE CanonicalIsometry
+'ShellCanonicalIso.pairExtendedVariance_map_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.pairSecond_map_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_of_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_iff_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE CanonicalBallTransfer
+'ShellCanonicalIso.closedBall_fixedCompetitor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.openBall_ae_eq_closedBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalBallAt_of_sharp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalBallAt_of_open_sharp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE Steinerberger28LineExtended
+'DistanceVarianceGini.gini_rank_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceGini.gini_rank_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceGini.gini_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceGini.gini_of_rank_pushforward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceGini.gini_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceGini.rankQuantile_gap_of_cdf_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceGini.lipschitz_cdf_of_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceGini.integral_pair_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceGini.rankVariance_quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceGini.lineVariance_cap_lower_and_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceGini.lineVariance_cap_interval_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceGini.lineVariance_rankInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceGini.line_uniform_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceGini.line_uniform_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceGini.line_uniform_sharp_of_pair_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceGini.line_fixedVolume_minimum_and_all_optima' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistanceVarianceGini.line_uniform_extendedVariance_sharp_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+MODULE CanonicalLineNative
+'ShellCanonicalIso.canonicalBallAt_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE CanonicalBallIsometry
+'ShellCanonicalIso.canonicalBallAt_of_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalBallAt_iff_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE CanonicalModelDispatch
+'ShellCanonicalIso.sameFinrankIsometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_iff_finrank_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.finrank_productModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_of_productModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE CanonicalLineAnySpace
+'ShellCanonicalIso.canonicalBallAt_dim_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE CanonicalShapeMaster
+'ShellCanonicalIso.translated_fixedValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShapeAt_of_dimension_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE CanonicalLineMaster
+'ShellCanonicalIso.canonicalShapeAt_dim_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE PlanarNativeSlice01
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'NativeLow.VarianceRadialCalculus.radialPower_grad_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceRadialCalculus.radialPower_gradDer_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+MODULE PlanarNativeSlice02
+'NativeLow.VarianceRegularizedAverage.strictConcaveOn_kernelAverage_norm_squared_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceRegularizedAverage.bilaplacian_regularized_norm_average_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+MODULE PlanarNativeSlice03
+'NativeLow.VarianceCut.pair_variance_minimizer_rotation_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.pair_variance_minimizer_first_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.radial_coercive_unit_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.pair_variance_minimizer_shell_if_profile_strictly_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+MODULE PlanarNativeSlice04
+'NativeLow.VarianceCut.pair_variance_minimizer_shell_dim_ge_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.pair_variance_minimizer_shell_dim_ge_four_pos_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+MODULE PlanarNativeSlice05
+'NativeLow.DistanceVarianceGini.gini_rank_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.DistanceVarianceGini.gini_rank_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.DistanceVarianceGini.gini_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.DistanceVarianceGini.gini_of_rank_pushforward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.DistanceVarianceGini.gini_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.DistanceVarianceGini.directional_gini' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.DistanceVarianceGini.integral_abs_planarProj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.DistanceVarianceGini.integral_sq_planarProj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.DistanceVarianceGini.gini_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.DistanceVarianceGini.gini_complex_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE PlanarNativeSlice06
+'NativeLow.VarianceCut.planar_ball_strict_of_secants_and_reference_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceRadialCalculus.planar_radial_secants_of_laplacian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.disk_radial_weighted_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.planar_regularized_radial_laplacian_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.planar_disk_potential_minus_quadratic_antitone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.planar_disk_strict_optimality_of_mean_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+MODULE PlanarNativeSlice07
+'NativeLow.VarianceCut.planar_disk_centered_capped_of_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.planar_normalized_disk_centered_capped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.center_capped_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.pairDistanceVariance_map_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.planar_normalized_disk_optimality_of_mean_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.PlanarDiskMoments.actual_planar_disk_mean_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE PlanarNativeSlice08
+'NativeLow.VarianceCut.planar_normalized_disk_optimality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.pairDistanceVariance_map_positive_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.planar_map_radius_to_unit_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.planar_disk_radius_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.planar_disk_optimality_at_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.planar_bounded_set_disk_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.coordinate_second_moment_of_pair_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.planar_finite_area_set_disk_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.planar_finite_area_set_disk_extended_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.planarUniformOn_ae_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.planarUniformOn_closedBall_map_add_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.planar_finite_area_set_disk_variance_eq_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.evariance_eq_extendedPairDistanceVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.planar_finite_area_set_disk_extended_variance_eq_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+MODULE PlanarNativeSlice09
+'NativeLow.DiskMeanProof.unitDisk_exact_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.DiskMeanProof.unitDisk_exact_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.DiskMeanProof.closedDisk_pairDistanceVariance_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DiskMeanProof.sharp_planar_c2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.DiskMeanProof.planar_area_evariance_sharp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE CanonicalPlanarNative
+'ShellCanonicalIso.fixedUniform_eq_planarNative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalBallAt_planar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalBallAt_dim_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShapeAt_dim_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE ThreeNativeSlice01
+'NativeLow.VarianceCut.pairDistanceVariance_map_positive_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.planar_map_radius_to_unit_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.volume_integral_unit_ball_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.ball_axial_integral_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.weighted_radial_complex_ball_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.weighted_sqrt_planar_radius_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.ball_axis_potential_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.volume_ball_three_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.radial_moment_normalized_ball_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.normalized_ball_three_axis_potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.vertical_integral_normalized_ball_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.vertical_moment_normalized_ball_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.normalized_ball_three_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE ThreeNativeSlice02
+'NativeLow.VarianceDThree.normalized_ball_three_pair_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.shellProfile_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.shellProfile_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.shellA_le_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.shellB_le_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.normalized_annulus_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.three_mean_square_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.normalized_three_ball_strict_optimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+MODULE ThreeNativeSlice03
+'NativeLow.VarianceCut.center_capped_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.pairDistanceVariance_map_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.coordinate_second_moment_of_pair_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.three_ball_radius_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.three_finite_volume_set_ball_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.three_finite_volume_set_ball_extended_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.threeUniformOn_ae_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.threeUniformOn_ball_map_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.three_finite_volume_set_ball_variance_eq_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+MODULE ThreeNativeSlice04
+'NativeLow.VarianceDThree.three_evariance_eq_extendedPairDistanceVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.three_finite_volume_set_ball_extended_variance_eq_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.normalized_ball_three_variance_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.three_finite_volume_set_sharp_evariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+MODULE CanonicalThreeNative
+'ShellCanonicalIso.fixedUniform_eq_threeNative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalBallAt_threeNative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalBallAt_dim_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShapeAt_dim_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE FourNativeSlice01
+'NativeLow.VarianceCut.pairDistanceVariance_map_positive_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.planar_map_radius_to_unit_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFive.volume_integral_unit_ball_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFive.vertical_integral_normalized_ball_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFive.mean_abs_coordinate_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFive.mean_abs_coordinate_diff_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFive.normalized_ball_five_pair_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFive.normalized_ball_five_endpoint_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE FourNativeSlice02
+'NativeLow.VarianceHole.center_le_boundary_of_sublevel_eq_unitBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFive.normalized_ball_five_not_minimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFive.five_centered_minimizer_shell_positive_hole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFive.centered_minimizer_shell_dim_five_positive_hole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceTail.capacity_replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceTail.no_increase_from_tail_moment_identities' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.pair_square_sub_centroid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.distancePotential_deviation_at_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.mean_replacement_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.capped_tail_variance_nonincrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE FourNativeSlice03
+'NativeLow.DistanceVarianceCoercive.distance_variance_controls_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceCoercive.uniform_distance_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceTight.compact_closure_of_uniform_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceTight.measure_cap_of_weak_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.DistanceVarianceTight.exists_compact_capped_variance_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceTight.exists_supported_capped_variance_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceTight.exists_supported_capped_variance_min_of_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceTight.exists_global_capped_variance_min_of_replacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceTight.exists_global_capped_variance_min_of_good_replacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceTight.secondMoment_of_compact_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceTight.recenter_capped_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE FourNativeSlice04
+'NativeLow.VarianceCut.exists_centered_capped_minimizer_of_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceTail.exists_capped_unit_ball_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.exists_centered_capped_minimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.DistanceVarianceSet.global_capped_minimizer_to_sets_positive_hole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceSet.prescribed_volume_five_positive_hole_shell_from_capped_existence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceSet.prescribed_volume_five_positive_hole_shell_minimizer_and_all_optima' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFive.convex_not_ae_eq_positive_hole_shell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceSet.five_optimizer_no_convex_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceSet.prescribed_volume_five_positive_hole_evariance_minimizer_and_all_optima' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+MODULE FourNativeSlice05
+'NativeLow.VarianceDFour.rational_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.high_mean_excludes_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.spherical_mean_dominates_unit_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFour.quantitative_potential_concavity_of_bilaplacian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFour.outward_corrected_secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.comparison_excludes_strictly_larger_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+MODULE FourNativeSlice06
+'NativeLow.VarianceDFour.volume_integral_unit_ball_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.vertical_integral_normalized_ball_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFour.integral_ball_homogeneous_eq_polar_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFour.scalar_sphere_mean_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE FourNativeSlice07
+'NativeLow.VarianceDFour.short_inward_ray_mem_unit_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.sphere_cubic_constant_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.projected_even_radical_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.sphere_moment_from_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.double_height_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.normalized_ball_four_pair_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE FourNativeSlice08
+'NativeLow.VarianceDFour.sphere_height_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.sphere_height_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.sphere_transverse_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.regularized_radial_density_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.normalized_sphere_four_pair_mean_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFour.variance_lower_from_sphere_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFour.integrable_polar_volume_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.sphere_height_abs_fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.normalized_ball_four_boundary_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+MODULE FourNativeSlice09
+'NativeLow.VarianceDFour.regularized_inverse_cube_unit_ball_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFour.cap_restrict_balanced_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.absolute_competing_law_mean_deficit_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFour.ballProfileFour_quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE FourNativeSlice10
+'NativeLow.VarianceDFour.normalized_ball_four_unique_centered_minimizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFour.scaled_ball_four_unique_centered_minimizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFour.prescribed_volume_ball_four_centered_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceSet.explicit_sharp_evariance_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE CanonicalFourNative
+'ShellCanonicalIso.canonicalBallAt_fourNative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalBallAt_dim_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShapeAt_dim_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE BandBase
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'VarianceRadialCalculus.radialPower_grad_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceRadialCalculus.radialPower_gradDer_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceRegularizedAverage.strictConcaveOn_kernelAverage_norm_squared_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VarianceRegularizedAverage.bilaplacian_regularized_norm_average_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VarianceCut.pair_variance_minimizer_rotation_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceCut.pair_variance_minimizer_first_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceCut.radial_coercive_unit_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceCut.pair_variance_minimizer_shell_if_profile_strictly_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VarianceCut.pair_variance_minimizer_shell_dim_ge_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceCut.pair_variance_minimizer_shell_dim_ge_four_pos_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VarianceCut.pairDistanceVariance_map_positive_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceCut.planar_map_radius_to_unit_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceHole.center_le_boundary_of_sublevel_eq_unitBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Steinerberger28.noBall_of_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Steinerberger28.sufficient_of_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Steinerberger28.noBall_of_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Steinerberger28.noBall_of_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE UniqueMomentBase
+'VarianceQuantitativeConcavity.centered_bilaplace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.centered_quadratic_concavity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.linear_exp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.high_dim_curvature_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.convex_quadratic_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.centered_variance_replacement_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistanceVariancePolar.map_radialPowerCoordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.stationary_unique_of_strict_local_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistanceVariancePolar.sphereLaw_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.measurePreserving_polarVolumeCoordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistanceVariancePolar.map_reconstructPoint_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.mixed_unit_sphere_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.stationary_ratio_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.stationary_margin_ge33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.sphereAmbientLaw_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.map_reconstructReal_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.integral_shell_volumeCoordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.intervalIntegral_swap_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.moving_interval_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.shell_pair_mean_volume_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.kernelWindow_diagonal_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE GeFiveAll
+'VarianceDGeFive.centered_minimizer_shell_positive_hole_of_gamma_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VarianceDGeFive.unit_ball_law_endpoint_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDGeFive.unit_ball_center_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDGeFive.centered_minimizer_shell_positive_hole_of_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VarianceDGeFive.unit_ball_mean_lintegral_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDGeFive.unit_ball_mean_radial_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDGeFive.lens_slice_cap_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDGeFive.lens_cap_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDGeFive.lens_volume_twice_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDGeFive.lens_volume_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDGeFive.lens_volume_real_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDGeFive.nested_lens_quadrature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDGeFive.sqrt_power_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDGeFive.unit_ball_mean_linearIsometryEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDGeFive.exists_slicedSpace_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDGeFive.unit_ball_mean_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDGeFive.centered_minimizer_shell_positive_hole_dim_ge_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VarianceTail.capacity_replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceTail.no_increase_from_tail_moment_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceCut.pair_square_sub_centroid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceCut.distancePotential_deviation_at_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceCut.mean_replacement_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceCut.capped_tail_variance_nonincrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceCoercive.distance_variance_controls_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceCoercive.uniform_distance_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceTight.compact_closure_of_uniform_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceTight.measure_cap_of_weak_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceTight.exists_compact_capped_variance_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceTight.exists_supported_capped_variance_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceTight.exists_supported_capped_variance_min_of_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistanceVarianceTight.exists_global_capped_variance_min_of_replacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistanceVarianceTight.exists_global_capped_variance_min_of_good_replacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistanceVarianceTight.secondMoment_of_compact_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceTight.recenter_capped_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceCut.exists_centered_capped_minimizer_of_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceTail.exists_capped_unit_ball_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceCut.exists_centered_capped_minimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceSet.global_capped_minimizer_to_sets_positive_hole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VarianceDFive.convex_not_ae_eq_positive_hole_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceSet.prescribed_volume_dim_ge_five_positive_hole_shell_from_capped_existence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistanceVarianceSet.prescribed_volume_dim_ge_five_positive_hole_shell_minimizer_and_all_optima' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistanceVarianceSet.optimizer_dim_ge_five_no_convex_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistanceVarianceSet.prescribed_volume_dim_ge_five_positive_hole_evariance_minimizer_and_all_optima' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+MODULE UniqueVerifiedCoupledGamma
+'DistanceVariancePolar.spherePotential_mono_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.angularVolumeKernel_mono₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.angularVolumeKernel_mono₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.angularKernel_shell_ge_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.repaired_thick_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.repaired_thin_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.sharper_gap_pointwise_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.pair_sqrt_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.repaired_local_margin_convert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.volumeShell_mean_lower_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE UniqueSphereIsotropy
+'DistanceVariancePolar.sphere_product_sqrt_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.sphere_product_inner_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.sphere_product_inner_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.sphere_inner_second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE GenericSphereHeight
+'VarianceSphereHeight.volume_integral_unit_ball_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceSphereHeight.vertical_integral_unitBallLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceSphereHeight.sphere_height_ball_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceSphereHeight.sphere_height_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceSphereHeight.sphere_average_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceSphereHeight.sphere_height_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceSphereHeight.sphere_average_chord_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceSphereHeight.angular_volume_kernel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE AngularActual
+'GenericAngularODE.angular_ibp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericAngularODE.angular_ode_kernels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericAngularODE.angular_hasDerivAt_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericAngularODE.angular_hasDerivAt_A₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericAngularODE.angular_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE AngularWronskian
+'GenericAngularODE.angular_ode_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE AngularActualComparison
+'GenericAngularODE.angular_integral_eq_of_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericAngularODE.angular_integral_eq_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE AngularSeriesJets
+'GenericAngularODE.angJet_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericAngularODE.ang_jet_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE AngularSeriesBridge
+'GenericAngularODE.angular_integral_eq_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericAngularODE.normalized_angular_integral_eq_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericAngularODE.odd_angular_integral_eq_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE AngularVolumeSeries
+'VarianceAngularSeries.sphere_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceAngularSeries.angular_volume_kernel_eq_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE AngularExplicitSeries
+'GenericAngularODE.angular_integral_eq_explicit_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE MiddleShellGeometry
+'VarianceAngularSeries.angular_volume_coeff_nonresonance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceAngularSeries.angular_volume_kernel_power_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceAngularSeries.angular_volume_coeff_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceRadialSeries.pairPower_volume_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceRadialSeries.pairPower_dim_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceRadialSeries.shell_mean_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceRadialSeries.shell_second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceRadialSeries.normalizedRatio_surjOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceRadialSeries.shell_variance_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceRadialSeries.nonresonance_of_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceRadialSeries.nonresonance_of_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellReduction.normalizedRatio_injOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellReduction.centered_normalized_shell_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellReduction.centered_minimizer_ratio_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellReduction.centered_minimizer_ratio_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellReduction.unique_centered_minimizer_of_unique_stationary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VarianceShellSeries.actual_shell_variance_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.volumeShellMeasure_map_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.pairDistanceVariance_map_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.actual_shell_variance_explicit_ambient' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE MiddleEvenRadial
+'VarianceShellSeries.seriesJ_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.seriesW_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.seriesJ_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.seriesW_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE EvenMiddleRaw
+
+MODULE OddMiddleRaw
+
+MODULE OddMiddleData
+'MiddleZ.Odd.factor13' does not depend on any axioms
+'MiddleZ.Odd.norm13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.cert13' does not depend on any axioms
+'MiddleZ.Odd.endpoints13' does not depend on any axioms
+'MiddleZ.Odd.factor15' does not depend on any axioms
+'MiddleZ.Odd.norm15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.cert15' does not depend on any axioms
+'MiddleZ.Odd.endpoints15' does not depend on any axioms
+'MiddleZ.Odd.factor17' does not depend on any axioms
+'MiddleZ.Odd.norm17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.cert17' does not depend on any axioms
+'MiddleZ.Odd.endpoints17' does not depend on any axioms
+'MiddleZ.Odd.factor19' does not depend on any axioms
+'MiddleZ.Odd.norm19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.cert19' does not depend on any axioms
+'MiddleZ.Odd.endpoints19' does not depend on any axioms
+'MiddleZ.Odd.factor21' does not depend on any axioms
+'MiddleZ.Odd.norm21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.cert21' does not depend on any axioms
+'MiddleZ.Odd.endpoints21' does not depend on any axioms
+'MiddleZ.Odd.factor23' does not depend on any axioms
+'MiddleZ.Odd.norm23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.cert23' does not depend on any axioms
+'MiddleZ.Odd.endpoints23' does not depend on any axioms
+'MiddleZ.Odd.factor25' does not depend on any axioms
+'MiddleZ.Odd.norm25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.cert25' does not depend on any axioms
+'MiddleZ.Odd.endpoints25' does not depend on any axioms
+'MiddleZ.Odd.factor27' does not depend on any axioms
+'MiddleZ.Odd.norm27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.cert27' does not depend on any axioms
+'MiddleZ.Odd.endpoints27' does not depend on any axioms
+'MiddleZ.Odd.factor29' does not depend on any axioms
+'MiddleZ.Odd.norm29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.cert29' does not depend on any axioms
+'MiddleZ.Odd.endpoints29' does not depend on any axioms
+'MiddleZ.Odd.factor31' does not depend on any axioms
+'MiddleZ.Odd.norm31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.cert31' does not depend on any axioms
+'MiddleZ.Odd.endpoints31' does not depend on any axioms
+
+MODULE EvenMiddleMath
+'MiddleZ.checks_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.checkFast_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.radixCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.rootFromIntegerRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.rootFromExactRationalRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE OddMiddleMath
+'MiddleZ.Odd.exactScalar_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE OddMiddleWrappers
+'MiddleZ.Odd.scalar_root13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.scalar_root15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.scalar_root17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.scalar_root19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.scalar_root21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.scalar_root23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.scalar_root25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.scalar_root27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.scalar_root29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.scalar_root31' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE OddMiddleDerivative
+'MiddleZ.Odd.objective_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.objective_unique_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.objective_stationary13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.objective_stationary15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.objective_stationary17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.objective_stationary19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.objective_stationary21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.objective_stationary23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.objective_stationary25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.objective_stationary27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.objective_stationary29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.objective_stationary31' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE MiddleOddGeometric
+'VarianceMiddleBorel.centered_optimal_map_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleBorel.map_scaled_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleBorel.volume_scale_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleBorel.exact_shell_benchmark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleBorel.canonical_shell_finite_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleBorel.prescribed_volume_canonical_shell_evariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VarianceShellSeries.actual_odd_shell_variance_objective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.actual_odd_unique_centered_of_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VarianceShellSeries.middle_odd_normalized_benchmark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.prescribed_volume_middle_odd_canonical_shell_evariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+MODULE EvenMiddleData
+'MiddleZ.left10' does not depend on any axioms
+'MiddleZ.mid10' does not depend on any axioms
+'MiddleZ.right10' does not depend on any axioms
+'MiddleZ.poly10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.left12' does not depend on any axioms
+'MiddleZ.mid12' does not depend on any axioms
+'MiddleZ.right12' does not depend on any axioms
+'MiddleZ.poly12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.left14' does not depend on any axioms
+'MiddleZ.mid14' does not depend on any axioms
+'MiddleZ.right14' does not depend on any axioms
+'MiddleZ.poly14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.left16' does not depend on any axioms
+'MiddleZ.mid16' does not depend on any axioms
+'MiddleZ.right16' does not depend on any axioms
+'MiddleZ.poly16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.left18' does not depend on any axioms
+'MiddleZ.mid18' does not depend on any axioms
+'MiddleZ.right18' does not depend on any axioms
+'MiddleZ.poly18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.left20' does not depend on any axioms
+'MiddleZ.mid20' does not depend on any axioms
+'MiddleZ.right20' does not depend on any axioms
+'MiddleZ.poly20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.left22' does not depend on any axioms
+'MiddleZ.mid22' does not depend on any axioms
+'MiddleZ.right22' does not depend on any axioms
+'MiddleZ.poly22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.left24' does not depend on any axioms
+'MiddleZ.mid24' does not depend on any axioms
+'MiddleZ.right24' does not depend on any axioms
+'MiddleZ.poly24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.left26' does not depend on any axioms
+'MiddleZ.mid26' does not depend on any axioms
+'MiddleZ.right26' does not depend on any axioms
+'MiddleZ.poly26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.left28' does not depend on any axioms
+'MiddleZ.mid28' does not depend on any axioms
+'MiddleZ.right28' does not depend on any axioms
+'MiddleZ.poly28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.left30' does not depend on any axioms
+'MiddleZ.mid30' does not depend on any axioms
+'MiddleZ.right30' does not depend on any axioms
+'MiddleZ.poly30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.left32' does not depend on any axioms
+'MiddleZ.mid32' does not depend on any axioms
+'MiddleZ.right32' does not depend on any axioms
+'MiddleZ.poly32' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE EvenMiddleWrappers
+'MiddleZ.conditional_station_root10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.conditional_station_root12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.conditional_station_root14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.conditional_station_root16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.conditional_station_root18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.conditional_station_root20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.conditional_station_root22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.conditional_station_root24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.conditional_station_root26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.conditional_station_root28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.conditional_station_root30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.conditional_station_root32' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE MiddleEvenStation
+'VarianceShellSeries.shell_station_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.shellVarianceScalar_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.shell_station_of_local_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.stationShell_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.qev_fTrunc_eq_station' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE EvenMiddleJet
+'VarianceEvenMiddle.station_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceEvenMiddle.ratio_nonneg_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceEvenMiddle.coeff_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceEvenMiddle.reciprocal_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceEvenMiddle.coeff_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceEvenMiddle.angular_jet_truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE MiddleEvenErrors
+'VarianceShellSeries.even_coeff_rat_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.evenCoeffEnvelope_of_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.midpoint_jet_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.even_station_series_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.actualEvenStation_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE Dim6SphereHeight
+'VarianceDSix.volume_integral_unit_ball_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.sphere_six_height_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE Dim6HighCutoff
+'VarianceDSix.sphere_six_unit_distance_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.unit_ball_mean_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.six_sphere_chord_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.fixed_second_moment_sphere_bound_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.pair_variance_lower_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.sixSecond_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.sixSecond_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.sixSecond_cut_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.sixShell_pairVariance_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.six_shell_high_ratio_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE MiddleEvenHighCutoff
+'VarianceMiddleEvenCut.sphereMean_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleEvenCut.sphereGammaMean_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleEvenCut.sphereGammaMean_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleEvenCut.shellSecond_cut_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleEvenCut.shellVariance_ball_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleEvenCut.pairVariance_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleEvenCut.middleEven_gamma_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleEvenCut.middleEven_cutoff_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleEvenCut.even_middle_actual_shell_above_ball_space' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VarianceMiddleEvenCut.even_middle_actual_shell_above_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE MiddleEvenGeometricWithCanonical
+'VarianceShellSeries.even_actual_station_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.middle_even_normalized_benchmark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.prescribed_volume_middle_even_canonical_shell_evariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_dim_middle_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE Dim6RadialTerm
+'VarianceDSix.radialJDTerm_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.radialWTerm_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.radialJTerm_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.radialWTerm_nonneg_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.radialJTerm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.radialJDTerm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE Dim6Coeffs
+'VarianceDSix.binomial_sqrt_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.chord_sqrt_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.binCoeff_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.rawAngularCoeff_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.rawAngularCoeff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE ScalarD6Grouped
+'Stein28Even.six_angular_tail_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stein28Even.six_angular_tail_absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stein28Even.angular_tail_tsum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stein28Even.inverse_square_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stein28Even.eq_of_window_sign_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stein28Even.positive_of_mobius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stein28Even.angular_ratio_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stein28Even.angular_tail_term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.truncW_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.truncJ_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.series_trunc_envelopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.sixC_abs_tsum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.sixC_finite_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.sixC_tail_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.seriesW_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.seriesJ_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.varianceNumeratorUser_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.stationF_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.six_station_approx_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.six_station_deriv_approx_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stein28Even.six_polynomial_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stein28Even.six_candidate_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stein28Even.six_unique_stationarity_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stein28Even.six_horner_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stein28Even.meshCert_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stein28Even.hornerEval_wTrunc6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stein28Even.hornerEval_sixF_of_numerator_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stein28Even.hornerEval_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stein28Even.hornerEval_fTrunc_sixF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stein28Even.hornerEval_nTrunc_deriv_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.six_series_horner_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.six_series_horner_deriv_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.six_series_continuous_station' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.six_station_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.optimalRatioSix_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE ScalarD8Grouped
+'VarianceDEight.radialJDTerm_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.radialWTerm_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.radialJTerm_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.radialWTerm_nonneg_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.radialJTerm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.radialJDTerm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.rawAngularCoeff_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.rawAngularCoeff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.eight_coefficient_tail_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.eight_polynomial_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.eight_horner_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.eight_horner_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.eight_horner_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.eight_horner_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.eight_cutoff_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.truncW_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.truncJ_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.series_trunc_envelopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.eightC_abs_tsum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.eightC_finite_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.eightC_tail_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.seriesW_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.seriesJ_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.varianceNumeratorUser_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.stationF_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.eight_station_approx_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.eight_station_deriv_approx_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.hornerEval_wTrunc8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.hornerEval_eightF_of_numerator_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.eight_series_horner_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.eight_series_horner_deriv_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.eight_series_continuous_station' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.eight_station_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDEight.optimalRatioEight_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE LowEvenScalarBridgeGrouped
+'VarianceShellSeries.coef_six_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.coef_eight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.six_seriesW_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.eight_seriesW_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.six_seriesJ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.eight_seriesJ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.actualEvenStation_six_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.actualEvenStation_eight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.six_actual_station_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.eight_actual_station_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.six_evenC_abs_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.eight_evenC_abs_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE LowEvenHighCutoffDraft
+'VarianceMiddleEvenCut.lowEven_gamma_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleEvenCut.lowEven_cutoff_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleEvenCut.even_low_actual_shell_above_ball_space' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VarianceMiddleEvenCut.even_low_actual_shell_above_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE CanonicalLowEvenNativeFullGroupedDraft
+'VarianceShellSeries.low_even_actual_station_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.low_even_abs_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.low_even_normalized_optimal_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.low_even_normalized_benchmark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_dim_low_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE CanonicalMidOddNative
+'ShellCanonicalIso.canonicalShellAt_dim_middle_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE OddLowCertificates
+'MiddleZ.Odd.lowFactor5' does not depend on any axioms
+'MiddleZ.Odd.lowNorm5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.lowSign5' does not depend on any axioms
+'MiddleZ.Odd.lowEndpoints5' does not depend on any axioms
+'MiddleZ.Odd.lowRoot5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.lowFactor7' does not depend on any axioms
+'MiddleZ.Odd.lowNorm7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.lowSign7' does not depend on any axioms
+'MiddleZ.Odd.lowEndpoints7' does not depend on any axioms
+'MiddleZ.Odd.lowRoot7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.lowFactor9' does not depend on any axioms
+'MiddleZ.Odd.lowNorm9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.lowSign9' does not depend on any axioms
+'MiddleZ.Odd.lowEndpoints9' does not depend on any axioms
+'MiddleZ.Odd.lowRoot9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.lowFactor11' does not depend on any axioms
+'MiddleZ.Odd.lowNorm11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.Odd.lowSign11' does not depend on any axioms
+'MiddleZ.Odd.lowEndpoints11' does not depend on any axioms
+'MiddleZ.Odd.lowRoot11' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE CanonicalLowOddAndAllGroupedDraft
+'VarianceShellSeries.certify_low_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.low_odd_normalized_benchmark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_dim_low_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_dim_odd_5_31' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE UniqueDGe33Thick
+'DistanceVariancePolar.shell_variance_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.scalarShellVar_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.shell_potential_at_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.shell_radius_endpoint_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.shell_squaredRadius_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.moving_interval_quadratic_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.tinyRectangle_quadratic_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.strict_increment_of_replacement_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistanceVariancePolar.kernelWindow_diagonal_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.doubleBoundary_quadratic_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.boundaryIncrement_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.boundaryIncrement_tendsto_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.moving_variance_replacement_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.moving_variance_strict_from_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.curved_chord_volume_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.shell_strict_of_curvature_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.repaired_gap_scale_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.repaired_curvature_normalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VarianceQuantitativeConcavity.relative_gap_lower_thick_critical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistanceVariancePolar.shell_secondMoment_le_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.quantCurvature_rpow_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.power_radius_curvature_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.widen_curvature_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.thin_coth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.sinh_ratio_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.repaired_sinh_cosh_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.repaired_sinh_small_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.corrected_ratio_hyperbolic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.repaired_thick_factor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.sqrt_affine_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.sharper_angular_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.mixed_unit_sphere_gap_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.angularVolumeKernel_flux_gap_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.thick_stationary_shell_strict_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE UniqueThinGeometric
+'DistanceVariancePolar.norm_pair_commonWindow_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.angularVolumeKernel_commonWindow_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistanceVariancePolar.shell_pair_mean_thin_deriv_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.kernelWindow_diag_sub_le_separable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.upper_deriv_from_right_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.shell_pair_mean_thin_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.angularGapAverage_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.angularVolumeKernel_gap_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE UniqueDGe33Final
+'VarianceQuantitativeConcavity.radial_uniform_first_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.thin_radius_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.thin_radial_mean_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.thin_angular_square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceQuantitativeConcavity.thin_shell_slope_product_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.thin_stationary_excluded_of_window_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistanceVariancePolar.centered_normalized_optimal_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariancePolar.unique_centered_normalized_minimizer_of_strict_stationaries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistanceVariancePolar.shell_stationary_strict_local_dim_ge33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistanceVariancePolar.unique_centered_normalized_minimizer_dim_ge33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistanceVariancePolar.unique_positive_stationary_shell_parameter_dim_ge33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+MODULE UniqueDGe33Borel
+'VarianceCut.centered_minimizer_unique_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceCut.unique_centered_cap_minimizer_dim_ge33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVarianceSet.canonical_shell_finite_variance_dim_ge33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistanceVarianceSet.prescribed_volume_dim_ge33_canonical_shell_evariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+MODULE CanonicalGe33Native
+'ShellCanonicalIso.canonicalShellAt_dim_ge33' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE CanonicalShapeValue
+'ShellCanonicalIso.canonicalShapeAt_exact_value_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE CanonicalDilation
+'ShellCanonicalIso.pairExtendedVariance_map_dilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.volume_dilatedSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedUniform_dilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedValue_dilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE CanonicalScaleShape
+'ShellCanonicalIso.dilatedSet_squaredShell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.dilatedSet_inv_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShapeAt_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE CanonicalUnitShape
+'ShellCanonicalIso.canonicalShapeAt_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE CanonicalDilationSharp
+'ShellCanonicalIso.attained_fixedValue_scale_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE UnitSharpValue
+'ShellCanonicalIso.fixedSharpValue_eq_of_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpValue_scaling_of_canonical_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpValue_real_coefficient_of_canonical_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+MODULE CanonicalPositiveValue
+'ShellCanonicalIso.fixedUniform_extendedVariance_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE CanonicalCompletedMeasurable
+'ShellCanonicalIso.fixedUniform_borel_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShapeAt_completed_exact_value_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+MODULE UnitSharpCompleted
+'ShellCanonicalIso.fixedSharpCompletedValue_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpCompletedValue_pos_finite_of_canonical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShellCanonicalIso.fixedSharpCompletedValue_scale_of_canonical_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+MODULE CompletedMainFromUnit
+'ShellCanonicalIso.fixedVolumeCompletedMain_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE CanonicalOpenDomains
+'ShellCanonicalIso.openCanonicalRegion_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.annulus_pathConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.openCanonicalRegion_pathConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.openDomainAttainment_of_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE CanonicalDomainInfimum
+'ShellCanonicalIso.fixedDomainValue_eq_of_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE DimensionDispatch
+'ShellCanonicalIso.positive_dimension_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MODULE CanonicalAllDimensionsWithDomain
+'ShellCanonicalIso.fixedDomainValue_all_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShapeAt_all_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedVolumeCompletedMain_all_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+

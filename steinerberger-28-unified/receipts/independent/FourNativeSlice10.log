@@ -1,0 +1,10 @@
+'NativeLow.VarianceDFour.normalized_ball_four_unique_centered_minimizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFour.scaled_ball_four_unique_centered_minimizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFour.prescribed_volume_ball_four_centered_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceSet.explicit_sharp_evariance_four' depends on axioms: [propext, Classical.choice, Quot.sound]

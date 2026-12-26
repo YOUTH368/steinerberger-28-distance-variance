@@ -1,0 +1,2 @@
+'ShellCanonicalIso.translated_fixedValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShapeAt_of_dimension_cases' depends on axioms: [propext, Classical.choice, Quot.sound]

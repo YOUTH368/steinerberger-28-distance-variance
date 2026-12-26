@@ -1,0 +1,5 @@
+'MiddleZ.checks_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.checkFast_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.radixCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.rootFromIntegerRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleZ.rootFromExactRationalRow' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+'VarianceMiddleEvenCut.sphereMean_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleEvenCut.sphereGammaMean_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleEvenCut.sphereGammaMean_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleEvenCut.shellSecond_cut_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleEvenCut.shellVariance_ball_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleEvenCut.pairVariance_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleEvenCut.middleEven_gamma_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleEvenCut.middleEven_cutoff_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleEvenCut.even_middle_actual_shell_above_ball_space' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VarianceMiddleEvenCut.even_middle_actual_shell_above_ball' depends on axioms: [propext, Classical.choice, Quot.sound]

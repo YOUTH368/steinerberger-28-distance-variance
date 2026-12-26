@@ -1,0 +1,8 @@
+'NativeLow.VarianceDFour.regularized_inverse_cube_unit_ball_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFour.cap_restrict_balanced_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.absolute_competing_law_mean_deficit_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFour.ballProfileFour_quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]

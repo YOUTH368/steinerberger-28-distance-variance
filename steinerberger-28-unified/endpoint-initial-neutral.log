@@ -1,0 +1,3 @@
+'ShellCanonicalIso.fixedDomainValue_all_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShapeAt_all_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedVolumeCompletedMain_all_dim' depends on axioms: [propext, Classical.choice, Quot.sound]

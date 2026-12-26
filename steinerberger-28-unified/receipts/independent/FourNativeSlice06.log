@@ -1,0 +1,8 @@
+'NativeLow.VarianceDFour.volume_integral_unit_ball_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.vertical_integral_normalized_ball_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFour.integral_ball_homogeneous_eq_polar_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFour.scalar_sphere_mean_integral' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,18 @@
+'NativeLow.VarianceHole.center_le_boundary_of_sublevel_eq_unitBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFive.normalized_ball_five_not_minimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFive.five_centered_minimizer_shell_positive_hole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFive.centered_minimizer_shell_dim_five_positive_hole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceTail.capacity_replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceTail.no_increase_from_tail_moment_identities' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.pair_square_sub_centroid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.distancePotential_deviation_at_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.mean_replacement_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.capped_tail_variance_nonincrease' depends on axioms: [propext, Classical.choice, Quot.sound]

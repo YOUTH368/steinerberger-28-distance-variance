@@ -1,0 +1,29 @@
+'NativeLow.DistanceVarianceCoercive.distance_variance_controls_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceCoercive.uniform_distance_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceTight.compact_closure_of_uniform_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceTight.measure_cap_of_weak_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.DistanceVarianceTight.exists_compact_capped_variance_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceTight.exists_supported_capped_variance_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceTight.exists_supported_capped_variance_min_of_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceTight.exists_global_capped_variance_min_of_replacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceTight.exists_global_capped_variance_min_of_good_replacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceTight.secondMoment_of_compact_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DistanceVarianceTight.recenter_capped_variance' depends on axioms: [propext, Classical.choice, Quot.sound]

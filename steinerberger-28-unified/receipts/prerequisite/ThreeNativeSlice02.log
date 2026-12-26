@@ -1,0 +1,10 @@
+'NativeLow.VarianceDThree.normalized_ball_three_pair_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.shellProfile_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.shellProfile_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.shellA_le_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.shellB_le_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.normalized_annulus_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.three_mean_square_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.normalized_three_ball_strict_optimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

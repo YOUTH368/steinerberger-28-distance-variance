@@ -1,0 +1,12 @@
+'NativeLow.VarianceDThree.three_evariance_eq_extendedPairDistanceVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.three_finite_volume_set_ball_extended_variance_eq_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.normalized_ball_three_variance_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.three_finite_volume_set_sharp_evariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

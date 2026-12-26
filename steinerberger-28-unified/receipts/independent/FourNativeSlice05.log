@@ -1,0 +1,12 @@
+'NativeLow.VarianceDFour.rational_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.high_mean_excludes_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.spherical_mean_dominates_unit_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFour.quantitative_potential_concavity_of_bilaplacian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFour.outward_corrected_secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.comparison_excludes_strictly_larger_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,5 @@
+'VarianceShellSeries.even_coeff_rat_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.evenCoeffEnvelope_of_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.midpoint_jet_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.even_station_series_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.actualEvenStation_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]

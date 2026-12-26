@@ -1,0 +1,5 @@
+'VarianceDSix.binomial_sqrt_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.chord_sqrt_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.binCoeff_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.rawAngularCoeff_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.rawAngularCoeff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

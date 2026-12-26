@@ -1,0 +1,4 @@
+'VarianceShellSeries.thin_cutoff_middle_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.actualEvenStation_thick_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.actualEvenStation_thin_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.actualEvenStation_full_root' depends on axioms: [propext, Classical.choice, Quot.sound]

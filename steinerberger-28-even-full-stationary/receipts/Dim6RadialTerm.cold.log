@@ -1,0 +1,6 @@
+'VarianceDSix.radialJDTerm_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.radialWTerm_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.radialJTerm_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.radialWTerm_nonneg_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.radialJTerm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.radialJDTerm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

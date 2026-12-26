@@ -1,0 +1,12 @@
+'VarianceShellSeries.ratioWindow_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.normalizedRatio_ratioWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.ratioWindow_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.ratioWindow_deriv_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.actualEvenSeries_window_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.actualEvenStation_window_deriv_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.actualEvenStation_pos_iff_window_deriv_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VarianceShellSeries.actualEvenStation_zero_iff_window_deriv_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

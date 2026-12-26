@@ -1,0 +1,4 @@
+'VarianceRadialMonotonic.sinh_mul_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceRadialMonotonic.radialHyp_monotoneOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceRadialMonotonic.radialHyp_eq_pow_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceRadialMonotonic.radial_factor_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]

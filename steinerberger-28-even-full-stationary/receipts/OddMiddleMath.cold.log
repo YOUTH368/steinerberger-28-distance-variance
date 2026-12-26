@@ -1,0 +1,1 @@
+'MiddleZ.Odd.exactScalar_root' depends on axioms: [propext, Classical.choice, Quot.sound]

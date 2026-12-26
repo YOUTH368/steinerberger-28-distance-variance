@@ -1,0 +1,3 @@
+'GenericAngularODE.angular_integral_eq_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericAngularODE.normalized_angular_integral_eq_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericAngularODE.odd_angular_integral_eq_finset' depends on axioms: [propext, Classical.choice, Quot.sound]

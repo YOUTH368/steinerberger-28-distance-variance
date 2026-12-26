@@ -1,0 +1,3 @@
+'VarianceShellSeries.ratioWindow_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.ratioWindow_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.ratioWindow_deriv_pos' depends on axioms: [propext, Classical.choice, Quot.sound]

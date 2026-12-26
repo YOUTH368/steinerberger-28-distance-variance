@@ -1,0 +1,5 @@
+Nine native source modules were independently cold replayed, all 152 printed axiom checks standard.
+Fresh adapter independently replayed from exact source, using byte/hash-audited exact native/common prior artifacts.
+Adapter SHA256: b50ac5d6cd64dae6b3e5c5e5acf78126f8a6d56d45ec11563ea6d7120008a34f
+Independent strict exit 0
+'ShellCanonicalIso.canonicalShellAt_dim_ge33' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -133,3 +133,10 @@ R51 unconditional rank-one completed main, source exact SHA256: e76f4aeec89239c3
 exit: 0
 'ShellCanonicalIso.closedBall_volume_dim_one' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ShellCanonicalIso.fixedVolumeCompletedMain_dim_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+R52 complete open connected domain representative and attaining actual variance, exact source SHA256: c84ced118a874796dec1aa58b09a728185d48cafed4a180287d5f40243b09c22
+Independent strict exit: 0
+'ShellCanonicalIso.openCanonicalRegion_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.annulus_pathConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.openCanonicalRegion_pathConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.openDomainAttainment_of_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]

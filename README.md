@@ -545,3 +545,8 @@ The original fixed-volume minimizing-shape classification was already proved in 
 
 
 [Actual d≥33 canonical assembly](steinerberger-28-ge33-assembly/) now imports the native classification directly, with no native-case hypothesis. Nine original sources cold-replayed (152 standard axiom endpoints), and the new actual common Borel adapter separately independently source-replayed. The completed all-volume paper-main specialization has also passed independent exact strict replay: actual unconditional rank ≥33 completed-Lebesgue sharp infimum, positive coefficient and exact scaling, attained positive-hole shell and equality iff translated shell a.e., no convex representative. All three new endpoints use standard axioms. The all-dimensional import assembly is still pending.
+
+
+### R52: actual open and connected optimal domains
+
+[CanonicalOpenDomains](steinerberger-28-all-dimension-assembly/CanonicalOpenDomains.lean) independently verifies that the canonical open ball/annulus has the same actual Lebesgue uniform law as its closed shell, is path connected in the required dimension, and attains the same sharp extended variance against every completed-measurable competitor. The final attainment statement assumes the actual canonical shape classification, already available in separate native dimension branches; four fresh endpoint checks use standard axioms. This directly addresses the original problem's domain scope without claiming that the full single-environment dimensional import is complete.

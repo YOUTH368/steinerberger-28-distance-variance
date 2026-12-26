@@ -1,0 +1,169 @@
+{
+  "EvenTailMobius": {
+    "source_sha256": "0ee0614cbe4814d88d769659ac8aee5f06607d8765b2192d10662de0803128f0",
+    "exact_nonimport_body_sha256": "17203b2f99c4bbe60b71abb43d20accff2b3cf6a620180d285f864f981ed93ae",
+    "removed_imports": [
+      "Mathlib.Topology.Algebra.InfiniteSum.Real",
+      "Mathlib.Data.Rat.Cast.Order",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.Ring",
+      "Mathlib.Tactic.Positivity",
+      "Mathlib.Tactic.FieldSimp",
+      "Mathlib.Tactic.Push"
+    ],
+    "group": "ScalarD6Grouped",
+    "additional_section_closers": 0
+  },
+  "Dim6Uniform": {
+    "source_sha256": "ef25de27832b76854fb6236e5084e944c854f1f83beaf0339b958a09a3fca165",
+    "exact_nonimport_body_sha256": "c839f9a7129052fe7a51ad24d06fae5985ddb9c02d36d4ef0e50e11382b3a29a",
+    "removed_imports": [
+      "Dim6RadialTerm",
+      "Dim6Coeffs",
+      "EvenTailMobius"
+    ],
+    "group": "ScalarD6Grouped",
+    "additional_section_closers": 1
+  },
+  "Dim6FApprox": {
+    "source_sha256": "c307102862b9758a42809a46463d58ece5780d027d74f8cd7a6beea805f75ff2",
+    "exact_nonimport_body_sha256": "8a6db8d5c08747b0f7b94ec87c56c0b8432d01671d5e42993e11204e6feb3301",
+    "removed_imports": [
+      "Mathlib.Analysis.Calculus.Deriv.Pow",
+      "Mathlib.Analysis.Calculus.Deriv.Add",
+      "Mathlib.Analysis.Calculus.Deriv.Mul",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.Ring",
+      "Mathlib.Tactic.NormNum",
+      "Mathlib.Tactic.Positivity"
+    ],
+    "group": "ScalarD6Grouped",
+    "additional_section_closers": 1
+  },
+  "D6HornerCutoff": {
+    "source_sha256": "b52cdc85c8abd4af84ff495d8162d11e0c2b900b3a51147e2cf47e7083c413c1",
+    "exact_nonimport_body_sha256": "034ac12353159175a511d4fdfcc7d8d5efdcad8073bf743b1120b55618b05628",
+    "removed_imports": [
+      "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+      "Mathlib.Analysis.Real.Pi.Bounds",
+      "Mathlib.Data.Rat.Cast.Order",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.Ring",
+      "Mathlib.Tactic.NormNum",
+      "Mathlib.Tactic.Push"
+    ],
+    "group": "ScalarD6Grouped",
+    "additional_section_closers": 0
+  },
+  "Dim6HornerBridge": {
+    "source_sha256": "e5d6d7f823d152bac0f65838f7c6ecff193e607b2ccd28d774838d9f96cd648f",
+    "exact_nonimport_body_sha256": "5abcd2ea52ad3836ff13b31c7d5560dea8c7ac354b2f0b63e757fd88dd04f90a",
+    "removed_imports": [
+      "D6HornerCutoff"
+    ],
+    "group": "ScalarD6Grouped",
+    "additional_section_closers": 1
+  },
+  "Dim6HornerAssembly": {
+    "source_sha256": "6f11603ff6a72cd285ac832d6ccf9e66318b6cd876c9ef95a0936e7913446f3d",
+    "exact_nonimport_body_sha256": "243054a4b8056488a53eed2604998ea1dd324d75034f221634b4c00337e43b28",
+    "removed_imports": [
+      "Dim6Uniform",
+      "Dim6FApprox",
+      "Dim6HornerBridge"
+    ],
+    "group": "ScalarD6Grouped",
+    "additional_section_closers": 1
+  },
+  "Dim6RatioRoot": {
+    "source_sha256": "48d38b115bb4535313d4af2bc1059839539a88c9bcbc1682019b9db7a97892a3",
+    "exact_nonimport_body_sha256": "b404d8e1e22d6fd02ff0dee0c4c6d21a4a0c12a71165138933baf1d2b13d879a",
+    "removed_imports": [
+      "Dim6HornerAssembly"
+    ],
+    "group": "ScalarD6Grouped",
+    "additional_section_closers": 1
+  },
+  "Dim8RadialTerm": {
+    "source_sha256": "a474a97ec13dc6fc986f36037f8d235acd3075ed71ab26285d25e802ff2899cd",
+    "exact_nonimport_body_sha256": "05121236a53ea3a33c2468918ad0df2d5e9f730252f9e7b5759080e8f6677cd9",
+    "removed_imports": [
+      "Mathlib.Analysis.Calculus.Deriv.Pow",
+      "Mathlib.Analysis.Calculus.Deriv.Add",
+      "Mathlib.Analysis.Calculus.Deriv.Mul",
+      "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+      "Mathlib.Analysis.Calculus.SmoothSeries",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.Ring",
+      "Mathlib.Tactic.NormNum",
+      "Mathlib.Tactic.Positivity"
+    ],
+    "group": "ScalarD8Grouped",
+    "additional_section_closers": 1
+  },
+  "Dim8Coeffs": {
+    "source_sha256": "846bea8fd62e68b8dc5e48dd97254d7c551f6e1fa6cf819cd5b7d6f43e123256",
+    "exact_nonimport_body_sha256": "6c180975883a5ba982e3661c187117cfc6808f7f43f950fa67aeb2361cf705f3",
+    "removed_imports": [
+      "Dim6Coeffs"
+    ],
+    "group": "ScalarD8Grouped",
+    "additional_section_closers": 0
+  },
+  "Dim8Arithmetic": {
+    "source_sha256": "c19cb958741a2b1fe6746354a7ca11aa561e0c061a98e2a7fdd737d72aa004f6",
+    "exact_nonimport_body_sha256": "7243221d310fa90db8d66427cab0bb4a43ef010f3cb42bc52006cbe5bcb0e23b",
+    "removed_imports": [
+      "D6HornerCutoff",
+      "EvenTailMobius"
+    ],
+    "group": "ScalarD8Grouped",
+    "additional_section_closers": 0
+  },
+  "Dim8Uniform": {
+    "source_sha256": "738b010bd086932278b28719b5cd69c6067975ab904d7a7058ff3306e9c89c57",
+    "exact_nonimport_body_sha256": "aa6da42e3630afcd548a23edb54a938db9a9645334c080f9680a90b7192d8e35",
+    "removed_imports": [
+      "Dim8RadialTerm",
+      "Dim8Coeffs",
+      "Dim8Arithmetic"
+    ],
+    "group": "ScalarD8Grouped",
+    "additional_section_closers": 1
+  },
+  "Dim8FApprox": {
+    "source_sha256": "e3c78df638ee5ebc3f3f805da810fdd98a73f79fb568eacea34ae8d1d66f63ee",
+    "exact_nonimport_body_sha256": "300a7b6ffab173fc64929d5b0dbc29f25ccb0115d1e7a8d6414437fdeda36575",
+    "removed_imports": [
+      "Mathlib.Analysis.Calculus.Deriv.Pow",
+      "Mathlib.Analysis.Calculus.Deriv.Add",
+      "Mathlib.Analysis.Calculus.Deriv.Mul",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.Ring",
+      "Mathlib.Tactic.NormNum",
+      "Mathlib.Tactic.Positivity"
+    ],
+    "group": "ScalarD8Grouped",
+    "additional_section_closers": 1
+  },
+  "Dim8HornerAssembly": {
+    "source_sha256": "4589f899cd85d5a8f06c685f55accffc40e9944d29bb53bb137fdc77f4812e7b",
+    "exact_nonimport_body_sha256": "cb8b66118e1fe8e0002ab72f0b49b6a31ea06afc1e5f65b8661c4d26776eb645",
+    "removed_imports": [
+      "Dim8Uniform",
+      "Dim8FApprox",
+      "Dim6HornerBridge"
+    ],
+    "group": "ScalarD8Grouped",
+    "additional_section_closers": 1
+  },
+  "Dim8RatioRoot": {
+    "source_sha256": "4c716b9d9c7096427b12877aee89b395299b722c333136e9d377c97e7070d449",
+    "exact_nonimport_body_sha256": "b471fc11fc476cc4e03b272f78c862b6df08810f3f2e2ace860d6e109c1eafa5",
+    "removed_imports": [
+      "Dim8HornerAssembly"
+    ],
+    "group": "ScalarD8Grouped",
+    "additional_section_closers": 1
+  }
+}

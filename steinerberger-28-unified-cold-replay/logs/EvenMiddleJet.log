@@ -1,0 +1,6 @@
+'VarianceEvenMiddle.station_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceEvenMiddle.ratio_nonneg_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceEvenMiddle.coeff_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceEvenMiddle.reciprocal_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceEvenMiddle.coeff_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceEvenMiddle.angular_jet_truncation' depends on axioms: [propext, Classical.choice, Quot.sound]

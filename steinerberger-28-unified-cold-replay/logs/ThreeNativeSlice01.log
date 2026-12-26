@@ -1,0 +1,27 @@
+'NativeLow.VarianceCut.pairDistanceVariance_map_positive_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.planar_map_radius_to_unit_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.volume_integral_unit_ball_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.ball_axial_integral_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.weighted_radial_complex_ball_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.weighted_sqrt_planar_radius_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.ball_axis_potential_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.volume_ball_three_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDThree.radial_moment_normalized_ball_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.normalized_ball_three_axis_potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.vertical_integral_normalized_ball_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.vertical_moment_normalized_ball_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDThree.normalized_ball_three_potential' depends on axioms: [propext, Classical.choice, Quot.sound]

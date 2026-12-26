@@ -1,0 +1,2 @@
+'GenericAngularODE.angular_integral_eq_of_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericAngularODE.angular_integral_eq_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]

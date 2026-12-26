@@ -1,0 +1,4 @@
+'ShellCanonicalIso.fixedUniform_eq_threeNative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalBallAt_threeNative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalBallAt_dim_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShapeAt_dim_three' depends on axioms: [propext, Classical.choice, Quot.sound]

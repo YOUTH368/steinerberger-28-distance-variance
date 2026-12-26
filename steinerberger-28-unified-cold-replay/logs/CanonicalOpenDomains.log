@@ -1,0 +1,4 @@
+'ShellCanonicalIso.openCanonicalRegion_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.annulus_pathConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.openCanonicalRegion_pathConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.openDomainAttainment_of_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]

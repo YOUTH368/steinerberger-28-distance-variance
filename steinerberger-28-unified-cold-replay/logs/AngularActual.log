@@ -1,0 +1,5 @@
+'GenericAngularODE.angular_ibp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericAngularODE.angular_ode_kernels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericAngularODE.angular_hasDerivAt_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericAngularODE.angular_hasDerivAt_A₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericAngularODE.angular_ode' depends on axioms: [propext, Classical.choice, Quot.sound]

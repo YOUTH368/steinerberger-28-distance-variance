@@ -1,0 +1,16 @@
+'VarianceMiddleBorel.centered_optimal_map_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleBorel.map_scaled_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleBorel.volume_scale_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleBorel.exact_shell_benchmark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleBorel.canonical_shell_finite_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMiddleBorel.prescribed_volume_canonical_shell_evariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VarianceShellSeries.actual_odd_shell_variance_objective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.actual_odd_unique_centered_of_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VarianceShellSeries.middle_odd_normalized_benchmark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.prescribed_volume_middle_odd_canonical_shell_evariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

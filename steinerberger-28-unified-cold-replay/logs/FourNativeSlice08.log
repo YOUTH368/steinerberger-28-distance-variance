@@ -1,0 +1,15 @@
+'NativeLow.VarianceDFour.sphere_height_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.sphere_height_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.sphere_transverse_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.regularized_radial_density_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.normalized_sphere_four_pair_mean_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFour.variance_lower_from_sphere_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceDFour.integrable_polar_volume_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.sphere_height_abs_fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.normalized_ball_four_boundary_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

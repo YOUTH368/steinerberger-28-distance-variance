@@ -1,0 +1,5 @@
+'ShellCanonicalIso.fixedSharpValue_eq_of_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpValue_scaling_of_canonical_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpValue_real_coefficient_of_canonical_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

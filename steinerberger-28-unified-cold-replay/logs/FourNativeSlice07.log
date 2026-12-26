@@ -1,0 +1,6 @@
+'NativeLow.VarianceDFour.short_inward_ray_mem_unit_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.sphere_cubic_constant_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.projected_even_radical_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.sphere_moment_from_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.double_height_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceDFour.normalized_ball_four_pair_mean' depends on axioms: [propext, Classical.choice, Quot.sound]

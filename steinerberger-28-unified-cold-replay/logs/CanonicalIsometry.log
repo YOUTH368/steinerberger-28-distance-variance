@@ -1,0 +1,4 @@
+'ShellCanonicalIso.pairExtendedVariance_map_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.pairSecond_map_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_of_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_iff_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]

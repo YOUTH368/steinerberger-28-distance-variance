@@ -1,0 +1,28 @@
+/- SPDX-License-Identifier: MIT -/
+import MiddleEvenGeometric
+import CanonicalIsometry
+
+set_option warningAsError true
+noncomputable section
+open MeasureTheory Set Filter
+open scoped ENNReal
+
+namespace ShellCanonicalIso
+variable {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E]
+
+/-- Direct extraction of the actual canonical shell optimizer theorem
+in even dimensions 10 through 32 from the exact native proof. -/
+theorem canonicalShellAt_dim_middle_even
+    (v : ℝ≥0∞) (hv : v ≠ 0) (hvt : v ≠ ∞)
+    (hlo : 10 ≤ Module.finrank ℝ E) (hhi : Module.finrank ℝ E ≤ 32)
+    (he : Even (Module.finrank ℝ E)) :
+    CanonicalShellAt (E:=E) v := by
+  let _ : Nontrivial E := Module.nontrivial_of_finrank_pos (R:=ℝ) (by omega)
+  obtain ⟨_,_,_,a,b,ha,hab,_,_,hB,hmin,hclass⟩ :=
+    VarianceShellSeries.prescribed_volume_middle_even_canonical_shell_evariance
+      (E:=E) hlo hhi he rfl v hv hvt
+  exact ⟨a,b,ha,hab,hB,hmin,hclass⟩
+
+#print axioms canonicalShellAt_dim_middle_even
+end ShellCanonicalIso

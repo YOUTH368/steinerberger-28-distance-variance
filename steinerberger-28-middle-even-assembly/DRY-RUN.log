@@ -1,0 +1,66 @@
+CLOSURE_SHA256SUMS: OK
+COMMON-SOURCE-SHA256SUMS: OK
+CanonicalMidEvenNative.leanpart: OK
+LICENSE: OK
+MiddleEvenGeometricWithCanonical.lean: OK
+README.md: OK
+RECEIPT-SHA256SUMS: OK
+REVIEW.md: OK
+SOURCE-SHA256SUMS: OK
+audit-group.py: OK
+author-neutral-artifacts.tsv: OK
+author.exit: OK
+author.log: OK
+lakefile.toml: OK
+lean-toolchain: OK
+lean-version.txt: OK
+mathlib-commit.txt: OK
+modules.txt: OK
+neutral.exit: OK
+neutral.log: OK
+replay.sh: OK
+stage-sources.sh: OK
+MiddleEvenGeometricWithCanonical.lean: OK
+CanonicalMidEvenNative.leanpart: OK
+author.log: OK
+author.exit: OK
+neutral.log: OK
+neutral.exit: OK
+CanonicalIsometry.lean: OK
+BandBase.lean: OK
+GeFiveAll.lean: OK
+UniqueMomentBase.lean: OK
+UniqueSphereIsotropy.lean: OK
+UniqueVerifiedCoupledGamma.lean: OK
+GenericSphereHeight.lean: OK
+AngularActual.lean: OK
+AngularWronskian.lean: OK
+AngularSeriesJets.lean: OK
+AngularActualComparison.lean: OK
+AngularSeriesBridge.lean: OK
+AngularExplicitSeries.lean: OK
+AngularVolumeSeries.lean: OK
+MiddleShellGeometry.lean: OK
+EvenMiddleRaw.lean: OK
+EvenMiddleMath.lean: OK
+OddMiddleRaw.lean: OK
+OddMiddleData.lean: OK
+OddMiddleMath.lean: OK
+OddMiddleWrappers.lean: OK
+OddMiddleDerivative.lean: OK
+MiddleOddGeometric.lean: OK
+Dim6SphereHeight.lean: OK
+Dim6HighCutoff.lean: OK
+EvenMiddleData.lean: OK
+EvenMiddleWrappers.lean: OK
+EvenMiddleJet.lean: OK
+MiddleEvenRadial.lean: OK
+MiddleEvenStation.lean: OK
+MiddleEvenErrors.lean: OK
+MiddleEvenHighCutoff.lean: OK
+MiddleEvenGeometric.lean: OK
+MiddleEvenGeometric exact non-import/SPDX original body SHA cb37e310080e3c4fc4769f30e712e8cf740dff3eb3da0e1e23c0d99eb444cbf4
+CanonicalMidEvenNative exact non-import/SPDX original body SHA b587f724192a9bb5abdcdddccbf84b0fedb82fd7a33f15e524047f78c85b36bf
+Exact grouped body and import preservation verified.
+All 33 exact source modules have a verified serial import order.
+Source-only dry run PASSED; no Lean compilation.

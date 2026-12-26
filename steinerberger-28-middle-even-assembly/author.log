@@ -1,0 +1,6 @@
+'VarianceShellSeries.even_actual_station_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.middle_even_normalized_benchmark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.prescribed_volume_middle_even_canonical_shell_evariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShellCanonicalIso.canonicalShellAt_dim_middle_even' depends on axioms: [propext, Classical.choice, Quot.sound]

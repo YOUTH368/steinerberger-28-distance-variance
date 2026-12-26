@@ -1,0 +1,6 @@
+'NativeLow.VarianceRegularizedAverage.strictConcaveOn_kernelAverage_norm_squared_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceRegularizedAverage.bilaplacian_regularized_norm_average_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

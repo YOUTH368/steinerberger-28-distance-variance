@@ -1,0 +1,7 @@
+'NativeLow.DiskMeanProof.unitDisk_exact_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.DiskMeanProof.unitDisk_exact_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.DiskMeanProof.closedDisk_pairDistanceVariance_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.DiskMeanProof.sharp_planar_c2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.DiskMeanProof.planar_area_evariance_sharp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

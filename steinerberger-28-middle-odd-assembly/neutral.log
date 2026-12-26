@@ -1,0 +1,1 @@
+'ShellCanonicalIso.canonicalShellAt_dim_middle_odd' depends on axioms: [propext, Classical.choice, Quot.sound]

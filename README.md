@@ -556,3 +556,7 @@ The original fixed-volume minimizing-shape classification was already proved in 
 ### R53: interchangeable low-even scalar replay
 
 The [grouped six/eight-dimensional scalar certificates](steinerberger-28-low-even-grouped/) preserve the original proof bodies in two grouped modules. Fresh independent replay of both groups passed 69 explicit standard-axiom checks, including the exact stationary roots and brackets. This is a reproducibility improvement for the native scalar branches, not a new proof of full low-even geometric classification or the unconditional all-dimensional assembly.
+
+### R54: native planar and middle-odd assembly
+
+The [rank-two native canonical interface](steinerberger-28-planar-native/) is independently replayed in full: nine namespaced exact proof slices plus the new ambient adapter, 55 standard-axiom checkpoints. The [middle odd canonical interface](steinerberger-28-middle-odd-assembly/) has passed both author and independent strict replay at its exact source, and brings odd ranks 13–31 into the common optimizer assertion. Both are unconditional in their stated dimension ranges. Original exact sharp-ratio/value results remain in their separate native packages; the remaining all-dimension assembly is not asserted complete.

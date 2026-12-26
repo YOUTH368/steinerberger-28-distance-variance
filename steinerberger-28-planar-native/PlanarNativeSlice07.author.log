@@ -1,0 +1,12 @@
+'NativeLow.VarianceCut.planar_disk_centered_capped_of_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.planar_normalized_disk_centered_capped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.VarianceCut.center_capped_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.pairDistanceVariance_map_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeLow.VarianceCut.planar_normalized_disk_optimality_of_mean_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NativeLow.PlanarDiskMoments.actual_planar_disk_mean_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

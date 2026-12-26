@@ -14,7 +14,7 @@ for m in UniqueVerifiedCoupledGamma UniqueSphereIsotropy UniqueThinGeometric Uni
   cp "$Q/$m.lean" "$D/"
 done
 while read -r m; do cp "$C/$m.lean" "$D/"; done < modules-common.txt
-cp CanonicalGe33Native.lean CLOSURE_SHA256SUMS "$D/"
+cp CanonicalGe33Native.lean CanonicalGe33Completed.lean CLOSURE_SHA256SUMS "$D/"
 (cd "$D"; sha256sum -c CLOSURE_SHA256SUMS)
 # Exact pinned Lean/mathlib must already be installed as documented.
 lp="$(lake env printenv LEAN_PATH)"
@@ -22,6 +22,6 @@ lean_bin="$(lake env which lean)"
 cat modules-native.txt modules-common.txt | while read -r m; do
   LEAN_PATH="$D:$lp" "$lean_bin" -j1 -DElab.async=false -DwarningAsError=true --root="$D" -o "$D/$m.olean" "$D/$m.lean"
 done
-for m in CanonicalGe33Native; do
+for m in CanonicalGe33Native CanonicalGe33Completed; do
   LEAN_PATH="$D:$lp" "$lean_bin" -j1 -DElab.async=false -DwarningAsError=true --root="$D" -o "$D/$m.olean" "$D/$m.lean"
 done

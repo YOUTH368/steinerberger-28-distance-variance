@@ -1,1 +1,14 @@
 CanonicalIsometry
+CanonicalBallTransfer
+CanonicalBallIsometry
+CanonicalShapeMaster
+CanonicalShapeValue
+CanonicalDilation
+CanonicalDilationSharp
+CanonicalPositiveValue
+CanonicalCompletedMeasurable
+UnitSharpValue
+UnitSharpCompleted
+CanonicalScaleShape
+CanonicalUnitShape
+CompletedMainFromUnit

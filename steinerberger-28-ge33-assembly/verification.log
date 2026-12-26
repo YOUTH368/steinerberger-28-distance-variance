@@ -1,5 +1,8 @@
-Nine native source modules were independently cold replayed, all 152 printed axiom checks standard.
-Fresh adapter independently replayed from exact source, using byte/hash-audited exact native/common prior artifacts.
-Adapter SHA256: b50ac5d6cd64dae6b3e5c5e5acf78126f8a6d56d45ec11563ea6d7120008a34f
+Native 9-module exact cold replay strict PASS, 152 standard endpoints.
+CanonicalGe33Native exact source SHA256 b50ac5d6cd64dae6b3e5c5e5acf78126f8a6d56d45ec11563ea6d7120008a34f
 Independent strict exit 0
 'ShellCanonicalIso.canonicalShellAt_dim_ge33' depends on axioms: [propext, Classical.choice, Quot.sound]
+CanonicalGe33Completed exact source SHA256 fe084deda0c3fee34ec3cdd7a724169356b9ee18f87e6c394f576ec0e7618ab4
+Independent strict exit 0
+'ShellCanonicalIso.canonicalShapeAt_dim_ge33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedVolumeCompletedMain_dim_ge33' depends on axioms: [propext, Classical.choice, Quot.sound]

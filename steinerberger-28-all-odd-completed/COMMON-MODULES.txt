@@ -1,0 +1,15 @@
+CanonicalBallTransfer
+CanonicalBallIsometry
+CanonicalShapeMaster
+CanonicalShapeValue
+CanonicalDilation
+CanonicalScaleShape
+CanonicalUnitShape
+CanonicalDilationSharp
+UnitSharpValue
+CanonicalPositiveValue
+CanonicalCompletedMeasurable
+UnitSharpCompleted
+CompletedMainFromUnit
+CanonicalOpenDomains
+CanonicalDomainInfimum

@@ -550,3 +550,5 @@ The original fixed-volume minimizing-shape classification was already proved in 
 ### R52: actual open and connected optimal domains
 
 [CanonicalOpenDomains](steinerberger-28-all-dimension-assembly/CanonicalOpenDomains.lean) independently verifies that the canonical open ball/annulus has the same actual Lebesgue uniform law as its closed shell, is path connected in the required dimension, and attains the same sharp extended variance against every completed-measurable competitor. The final attainment statement assumes the actual canonical shape classification, already available in separate native dimension branches; four fresh endpoint checks use standard axioms. This directly addresses the original problem's domain scope without claiming that the full single-environment dimensional import is complete.
+
+[CanonicalDomainInfimum](steinerberger-28-all-dimension-assembly/CanonicalDomainInfimum.lean) independently verifies the literal open-connected-domain infimum equals the completed-Lebesgue infimum and is attained at every positive finite physical volume, conditional on actual canonical Borel classification. The one fresh strict check uses standard axioms.

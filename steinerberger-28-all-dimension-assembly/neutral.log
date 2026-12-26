@@ -140,3 +140,7 @@ Independent strict exit: 0
 'ShellCanonicalIso.annulus_pathConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ShellCanonicalIso.openCanonicalRegion_pathConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ShellCanonicalIso.openDomainAttainment_of_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+R52 literal original open-connected domain infimum bridge SHA256: d33dfb1df20bf75da9a5e56f537fdbe9ec33cae8c4de318573af4111838df9f0
+Independent strict exit: 0
+'ShellCanonicalIso.fixedDomainValue_eq_of_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]

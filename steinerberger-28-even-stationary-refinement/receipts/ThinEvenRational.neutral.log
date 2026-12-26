@@ -1,0 +1,2 @@
+'VarianceShellSeries.thinEven_rational_certificate_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.thinEven_rational_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]

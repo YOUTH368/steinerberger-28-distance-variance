@@ -1,0 +1,9 @@
+# R58 independent thin-even rational and real certificate review
+
+Exact copied author sources were checked against the author source/object/strict receipt manifest. No author target .olean in the isolated LEAN_PATH. ThinEvenRational imports only pinned Mathlib/Lean. ThinEvenRationalReal imports the freshly compiled independent first module and pinned Mathlib. Both ran with -j1 -DElab.async=false -DwarningAsError=true. Neutral exit 0 for both, object and log bitwise identical to author only after independent compilation. Five named standard-only endpoints; no unresolved goal or linter warning.
+
+Scope: even ranks d=6,8,...,32. Each exact c cutoff and δ=(1−c)/(1+c) satisfies positivity, c<1, δ<1 and 1−c^d>0, with the rational/real endpoint product inequality strictly <1. The domain restriction d≥6 and ≤32 and parity is explicit. Rank 6 has cutoff c=4/5, not the previous minimizer cutoff 3/4. The independent Fraction audit reads the exact table and verifies all 14 inequalities with no floating-point truth test; worst margin d10 >1/500.
+
+The angular factor g_d(x)=(1+x²)(1−[(1−x²)/(1+x²)]²/(8d))² is nondecreasing for real d≥1 and 0≤x≤y≤1. The first factor increases. The nonnegative ratio (1−x²)/(1+x²) decreases and lies in [0,1], so the second bracket is nonnegative and increases; squaring and multiplying preserves order. This elementary scalar monotonicity is correct. Real cutoff proof repeats exact finite interval cases, not an unsupported numerical cast.
+
+Important limitation: no actual shell expectation, mass-window derivative, radial factor monotonicity, all-t stationary exclusion, or optimizer theorem is established by these two files alone. They are exact certified ingredients for a future actual thin-window proof. No claim of new full-interval even stationary theorem, no publication or priority claim.

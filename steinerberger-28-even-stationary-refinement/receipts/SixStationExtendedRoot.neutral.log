@@ -1,0 +1,4 @@
+'VarianceDSix.six_horner_certificate_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.six_series_horner_approx_sharp_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.six_actual_station_positive_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceDSix.six_station_root_extended' depends on axioms: [propext, Classical.choice, Quot.sound]

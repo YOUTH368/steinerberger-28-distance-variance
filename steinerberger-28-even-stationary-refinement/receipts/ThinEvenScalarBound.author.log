@@ -1,0 +1,3 @@
+'VarianceShellSeries.thinEven_delta_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.thinEven_radial_factor_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.thinEven_scalar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

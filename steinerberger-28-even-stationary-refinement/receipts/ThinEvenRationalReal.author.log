@@ -1,0 +1,3 @@
+'VarianceShellSeries.thinEvenCutoff_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.thinEven_real_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceShellSeries.thinEven_angular_factor_mono' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+local	ThinEvenRational
+local	ThinEvenRationalReal
+local	ThinRadialMonotone
+local	ThinEvenScalarBound
+local	ThinEvenUnconditionalScalarBound
+local	ThinExactRadialFactor
+local	ThinSlopeAlgebra
+unified	Dim6RadialTerm
+unified	Dim6Coeffs
+unified	ScalarD6Grouped
+local	SixStationExtendedRoot

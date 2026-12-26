@@ -1,0 +1,7 @@
+'ShellCanonicalIso.planarSharpCoefficient_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.closedBall_volume_dim_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpValue_planar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpValue_dim_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpCompletedValue_dim_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.completed_unitSharpCoefficient_dim_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedVolumeCompletedMain_dim_two' depends on axioms: [propext, Classical.choice, Quot.sound]

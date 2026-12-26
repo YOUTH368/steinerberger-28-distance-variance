@@ -10,6 +10,12 @@ if [[ "${1:-}" == --dry-run ]]; then echo 'Source and retained receipt dry-run P
 test "$(cat lean-toolchain)" = leanprover/lean4:v4.33.1
 test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = "$(cat mathlib-commit.txt)"
 test "$(cat mathlib-commit.txt)" = 0df444a360eaa60ab8c11dca51a86af692955474
+# The exact transitive Git repositories used by the independently verified build.
+while IFS=$'\t' read -r p commit url state; do
+  [[ "$p" == package ]] && continue
+  test "$(git -C ".lake/packages/$p" rev-parse HEAD)" = "$commit"
+  test -z "$(git -C ".lake/packages/$p" status --porcelain --untracked-files=no)"
+done < EXTERNAL-REVISIONS.tsv
 B="$(mktemp -d)"
 trap 'rm -rf "$B"' EXIT
 mkdir "$B/logs"

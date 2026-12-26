@@ -57,3 +57,5 @@ Four independently source-replayed additional modules, nine standard-axiom endpo
 - **UnitSharpLine:** unconditional exact infimum for any rank-one real inner-product space of positive finite physical volume: v²/18, including completed Lebesgue-measurable competitors, and unit-volume coefficient 1/18. The actual native interval equality class was verified in the preceding line modules.
 
 The proof's unrestricted global geometry and uniqueness are covered by the separate dimension-specific native packages; this assembly makes the remaining unit-volume case dispatch explicit. It does not claim a human peer review or absolute originality.
+
+- **CompletedMainLine:** unconditional complete main theorem in arbitrary Euclidean dimension one, including actual ball/interval radius v/2, exact normalized physical-volume value v²/18, its attaining Borel witness, literal completed Lebesgue infimum, and equality iff the set agrees a.e. with a translated ball; no additional moment or shape premise. Independent strict source-first replay (two standard-axiom checkpoints).

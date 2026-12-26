@@ -128,3 +128,8 @@ exit: 0
 'ShellCanonicalIso.fixedSharpValue_dim_one' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ShellCanonicalIso.fixedSharpCompletedValue_dim_one' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ShellCanonicalIso.completed_unitSharpCoefficient_dim_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+R51 unconditional rank-one completed main, source exact SHA256: e76f4aeec89239c36512403432f928567e210b2c795ec3080b3ed3b6d04607af
+exit: 0
+'ShellCanonicalIso.closedBall_volume_dim_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedVolumeCompletedMain_dim_one' depends on axioms: [propext, Classical.choice, Quot.sound]

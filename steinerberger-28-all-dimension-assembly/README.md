@@ -46,3 +46,14 @@ Two more independently replayed R50 modules (seven standard-axiom endpoints):
 
 - **UnitSharpIsometry:** exact sharp extended infimum is invariant under linear isometry and identical in any two real finite-dimensional inner-product spaces of equal rank. This statement does not assume existence or classification of an optimizer. The real unit-volume coefficient is therefore dimension-only.
 - **UnitSharpCompleted:** the literal extended infimum over completed Lebesgue-measurable sets equals that over Borel sets unconditionally at every volume. With canonical classification at unit physical volume in positive dimension, the coefficient is positive, finite and yields an attained exact sharp value at every positive finite volume.
+
+## R51: single-unit-volume to all-volume completed-measurable main interface
+
+Four independently source-replayed additional modules, nine standard-axiom endpoint checks. The 20 public baseline sources (including the original line theorem) were cold-replayed again before the independent delta runs.
+
+- **CanonicalScaleShape:** transports the entire actual optimizer orbit by positive dilation, including scaled squared radii, sharp value, exact equality iff a.e. translated witness, and exclusion of convex representatives in high dimension. The premise is canonical classification at one volume.
+- **CanonicalUnitShape:** transports canonical classification at physical volume one to all positive finite volumes for any positive dimension.
+- **CompletedMainFromUnit:** states the paper's actual extended-variance inequality over all completed Lebesgue-measurable equal-volume competitors, the literal sharp infimum and attaining witness, c_d > 0 and the factor v^(2/d), zero inner radius exactly for d≤4, equality iff a.e. translated witness, and no convex representative for d≥5. The sole nontrivial optimization premise is canonical classification at unit volume; it must still be discharged by importing the native dimension-family proofs. It is not yet the unconditional all-dimensional theorem.
+- **UnitSharpLine:** unconditional exact infimum for any rank-one real inner-product space of positive finite physical volume: v²/18, including completed Lebesgue-measurable competitors, and unit-volume coefficient 1/18. The actual native interval equality class was verified in the preceding line modules.
+
+The proof's unrestricted global geometry and uniqueness are covered by the separate dimension-specific native packages; this assembly makes the remaining unit-volume case dispatch explicit. It does not claim a human peer review or absolute originality.

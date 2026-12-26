@@ -109,3 +109,22 @@ exit: 0
 'ShellCanonicalIso.fixedSharpCompletedValue_scale_of_canonical_unit' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+
+R51 fresh independent strict source-first checks:
+CanonicalScaleShape exact source SHA256: 770e84c0624332231cc50d80bfe0a3ac8da677f0d87cf9dfd3471b330c802ddd
+exit: 0
+'ShellCanonicalIso.dilatedSet_squaredShell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.dilatedSet_inv_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.canonicalShapeAt_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+CanonicalUnitShape exact source SHA256: 812f7b9020e42c7081cfcfba49a1b41de454f5ee78444832664bb45ce5bddb9d
+exit: 0
+'ShellCanonicalIso.canonicalShapeAt_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+CompletedMainFromUnit exact source SHA256: bdfe2f305e95846afc494f6bcc0ec4fb3a63534dd15d9b33053a8b9a9f9ec605
+exit: 0
+'ShellCanonicalIso.fixedVolumeCompletedMain_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnitSharpLine exact source SHA256: b78cbf7ac4fc8c17d4caaf7a1e0e2ebd026b437017932a0f8662c87947ba0286
+exit: 0
+'ShellCanonicalIso.fixedSharpValue_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpValue_dim_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpCompletedValue_dim_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.completed_unitSharpCoefficient_dim_one' depends on axioms: [propext, Classical.choice, Quot.sound]

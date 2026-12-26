@@ -1,0 +1,10 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+# Common canonical shell optimizer theorem for odd dimensions 5 through 31
+
+This package exposes the actual common native canonical shell optimizer assertion `ShellCanonicalIso.canonicalShellAt_dim_odd_5_31` in every real finite-dimensional inner-product ambient space of odd rank 5–31. At every positive finite prescribed volume it supplies an attaining positive-hole spherical shell, a sharp extended variance comparison against arbitrary Borel competitors, and classification of every optimizer up to translation and Haar-null equality, with no convex representative. There is no additional branch-classification hypothesis.
+
+It combines the previously published exact finite low-odd stationary root certificates with the exact middle-odd generic geometric argument and the common [middle-odd native adapter](../steinerberger-28-middle-odd-assembly/). The new grouping preserves both mathematical proof bodies; see GROUP-PROVENANCE. The filenames retain their original drafting names for exact byte preservation, not as a separate mathematical scope claim. The native earlier packages provide explicit stationary ratios and sharp values; the [common assembly](../steinerberger-28-all-dimension-assembly/) transfers the canonical optimizer statement to completed measurability and the open connected domain infimum. This package does not assert a single unconditional theorem for all positive dimensions or separately restate every explicit numerical coefficient.
+
+For replay, use pinned Lean 4.33.1 and Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. From this directory run `lake update`, `lake exe cache get`, and `sh replay.sh`. The script reconstructs the precise native closure from the sibling packages, then compiles the common adapter, exact low odd scalar certificates, and grouped module; the source-only reconstruction and all hashes were checked. It does not use prior project .olean artifacts.
+
+Code MIT. Proof prose CC BY 4.0. AI assistance was used. No human peer-review or absolute priority claim.

@@ -1,0 +1,6 @@
+'ShellCanonicalIso.threeSharpCoefficient_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpValue_threeNative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpValue_dim_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpCompletedValue_dim_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.completed_unitSharpCoefficient_dim_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedDomainValue_dim_three' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ShellCanonicalIso.explicitLowCoefficient_four_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.completed_unitSharpCoefficient_dim_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,4 @@
+'ShellCanonicalIso.fixedSharpValue_le_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpValue_eq_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpValue_eq_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.unitSharpCoefficient_eq_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]

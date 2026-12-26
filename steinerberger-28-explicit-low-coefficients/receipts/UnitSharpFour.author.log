@@ -1,0 +1,3 @@
+'ShellCanonicalIso.fixedSharpValue_fourNative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpValue_dim_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellCanonicalIso.fixedSharpCompletedValue_dim_four' depends on axioms: [propext, Classical.choice, Quot.sound]
